@@ -4,10 +4,10 @@
     "muniKey": "nc",
     "bodyKey": "planning",
     "town": "Town of North Castle",
-    "meetings": 107,
-    "cases": 409,
+    "meetings": 108,
+    "cases": 410,
     "themes": 17,
-    "memberPositions": 1077,
+    "memberPositions": 1084,
     "roster": [
       "Christopher Carthy",
       "Steven Sauro",
@@ -663,6 +663,12 @@
       "date": "2026-11-09",
       "cases": 6,
       "avgSentiment": 0.417,
+      "attributionCoverage": "partial"
+    },
+    {
+      "date": "2026-11-23",
+      "cases": 3,
+      "avgSentiment": -0.033,
       "attributionCoverage": "partial"
     }
   ],
@@ -1450,8 +1456,8 @@
     },
     {
       "theme": "Zoning & land use",
-      "meetings": 73,
-      "avgSentiment": 0.136,
+      "meetings": 74,
+      "avgSentiment": 0.132,
       "avgSalience": 0.451,
       "timeline": [
         {
@@ -1818,14 +1824,19 @@
           "date": "2026-10-26",
           "sentiment": 0.5,
           "salience": 0.25
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment": -0.2,
+          "salience": 0.5
         }
       ]
     },
     {
       "theme": "Parking, traffic & access",
-      "meetings": 68,
-      "avgSentiment": 0.027,
-      "avgSalience": 0.471,
+      "meetings": 69,
+      "avgSentiment": 0.021,
+      "avgSalience": 0.473,
       "timeline": [
         {
           "date": "2018-07-30",
@@ -2166,6 +2177,11 @@
           "date": "2026-11-09",
           "sentiment": 0.2,
           "salience": 0.5
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment": -0.4,
+          "salience": 0.6
         }
       ]
     },
@@ -2717,9 +2733,9 @@
     },
     {
       "theme": "Neighbor concerns & safety",
-      "meetings": 40,
-      "avgSentiment": -0.154,
-      "avgSalience": 0.453,
+      "meetings": 41,
+      "avgSentiment": -0.162,
+      "avgSalience": 0.449,
       "timeline": [
         {
           "date": "2021-02-08",
@@ -2919,6 +2935,11 @@
         {
           "date": "2026-11-09",
           "sentiment": 0.3,
+          "salience": 0.3
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment": -0.5,
           "salience": 0.3
         }
       ]
@@ -3123,9 +3144,9 @@
     },
     {
       "theme": "Time extensions & conditions",
-      "meetings": 29,
-      "avgSentiment": 0.198,
-      "avgSalience": 0.301,
+      "meetings": 30,
+      "avgSentiment": 0.208,
+      "avgSalience": 0.299,
       "timeline": [
         {
           "date": "2021-03-08",
@@ -3271,14 +3292,19 @@
           "date": "2026-11-09",
           "sentiment": 0.4,
           "salience": 0.3
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment": 0.5,
+          "salience": 0.25
         }
       ]
     },
     {
       "theme": "Process & procedure",
-      "meetings": 26,
+      "meetings": 27,
       "avgSentiment": 0.013,
-      "avgSalience": 0.439,
+      "avgSalience": 0.432,
       "timeline": [
         {
           "date": "2021-02-08",
@@ -3409,6 +3435,11 @@
           "date": "2026-11-09",
           "sentiment": 0.2,
           "salience": 0.6
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment": 0.0,
+          "salience": 0.25
         }
       ]
     },
@@ -3847,9 +3878,9 @@
     },
     {
       "theme": "Environmental review (SEQRA)",
-      "meetings": 4,
-      "avgSentiment": 0.1,
-      "avgSalience": 0.375,
+      "meetings": 5,
+      "avgSentiment": 0.16,
+      "avgSalience": 0.32,
       "timeline": [
         {
           "date": "2024-02-26",
@@ -3870,6 +3901,11 @@
           "date": "2026-10-15",
           "sentiment": 0.0,
           "salience": 0.5
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment": 0.4,
+          "salience": 0.1
         }
       ]
     }
@@ -5591,6 +5627,111 @@
       ]
     },
     {
+      "id": "154-lafayette-avenue",
+      "name": "154 Lafayette Avenue (Mistis Transport)",
+      "address": "154 Lafayette Avenue, North Castle, NY",
+      "applicationType": "site plan",
+      "applicant": "Michael Miele",
+      "themes": [
+        "Environmental review (SEQRA)",
+        "Neighbor concerns & safety",
+        "Other",
+        "Parking, traffic & access",
+        "Process & procedure",
+        "Retaining walls",
+        "Stormwater & drainage",
+        "Time extensions & conditions",
+        "Tree removal & screening",
+        "Zoning & land use"
+      ],
+      "appearances": 7,
+      "firstSeen": "2024-11-25",
+      "lastSeen": "2026-11-23",
+      "lastStatus": "public hearing opened and closed; negative declaration, preliminary and final subdivision resolutions adopted (approved)",
+      "avgSentiment": 0.129,
+      "trajectory": [
+        {
+          "date": "2024-11-25",
+          "sentiment": -0.2,
+          "status": "discussed"
+        },
+        {
+          "date": "2025-04-28",
+          "sentiment": -0.1,
+          "status": "discussed"
+        },
+        {
+          "date": "2025-06-23",
+          "sentiment": 0.1,
+          "status": "referred"
+        },
+        {
+          "date": "2025-09-25",
+          "sentiment": -0.1,
+          "status": "discussion only"
+        },
+        {
+          "date": "2025-11-10",
+          "sentiment": 0.1,
+          "status": "discussion only"
+        },
+        {
+          "date": "2026-03-09",
+          "sentiment": 0.6,
+          "status": "public hearing opened and closed; approved with conditions"
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment": 0.5,
+          "status": "public hearing opened and closed; negative declaration, preliminary and final subdivision resolutions adopted (approved)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-11-25",
+          "status": "discussed",
+          "sentiment": -0.2,
+          "summary": "First introduction of a proposal to legalize unpermitted work by converting a nonconforming single-family house in the industrial (INDA) district to office/storage use; the board asked the applicant to clean up the plan, consider consolidating the three lots he controls, address off-street parking (possibly via ZBA), and deal with the outstanding violations."
+        },
+        {
+          "date": "2025-04-28",
+          "status": "discussed",
+          "sentiment": -0.1,
+          "summary": "Discussion of converting a house to office use; the board pressed the applicant to address parking deficiencies comprehensively across three commonly owned Lafayette Avenue parcels rather than piecemeal, and to resolve multiple building-department notices of violation, directing a meeting with the chair and building inspector."
+        },
+        {
+          "date": "2025-06-23",
+          "status": "referred",
+          "sentiment": 0.1,
+          "summary": "The board reviewed a revised plan to remove a lot line and combine two of three properties, keep an existing non-conforming residence, convert a building to an office, store 16 commercial vehicles, and add parking, then referred the applicant to the ZBA and Town Board for the necessary variances and license."
+        },
+        {
+          "date": "2025-09-25",
+          "status": "discussion only",
+          "sentiment": -0.1,
+          "summary": "Discussion of a site plan for a business relying on outdoor truck storage (19 truck spaces in back). The Police Department objected to proposed front parking spaces that would sit partly in the right-of-way and require vehicles to back into the road, calling it a new hazardous condition rather than a memorialized existing one. The board explored alternatives at length: parallel parking in front, angle parking, stacking trucks, and having drivers park cars in the truck spaces they vacate, plus relocating ADA spaces nearer the accessible ramp. No decision was made; the applicant was asked to prepare a parallel-parking layout and a narrative (with distances to the pavement) to bring back, potentially for the Police, Zoning Board of Appeals, and Town Board."
+        },
+        {
+          "date": "2025-11-10",
+          "status": "discussion only",
+          "sentiment": 0.1,
+          "summary": "Discussion of a plan to establish an office, merge lots/move a lot line, and store US-mail delivery trucks. The applicant originally proposed perpendicular parking partly in the right-of-way, but the police department recommended against it and the town code prohibits it; the applicant returned with six parallel spaces. The board debated at length whether parallel (respecting the police) or perpendicular (which neighbors do under grandfathered variances) better serves the site, given early-morning (3-5am) truck turnover and a possible 'demolition derby' of drivers arriving at once. The owner spoke passionately, feeling singled out relative to neighbors who park outside. The board ultimately directed the applicant to move forward with the parallel-parking plan as presented and scheduled a public hearing, reasoning that pursuing perpendicular would require ZBA/town-board approvals and delay."
+        },
+        {
+          "date": "2026-03-09",
+          "status": "public hearing opened and closed; approved with conditions",
+          "sentiment": 0.6,
+          "summary": "Change of use of a legal non-conforming home to office use, treating three existing non-conforming parcels together by moving a property line, removing one dwelling and converting another to an office, plus commercial truck storage. The long-standing sticking point was parking; the board reaffirmed acceptance of six parallel spaces in front and required the plan to clearly show the nine off-street spaces needed for the office kept truck-free, with the balance available for overnight truck storage. It was determined ARB review was unnecessary (no exterior changes) and that whether ZBA approval is needed turns on a building-inspector determination of whether the nonconformity is increased. The board struck a condition, adopted the NegDec, the site-plan resolution, and the preliminary and final subdivision resolutions."
+        },
+        {
+          "date": "2026-11-23",
+          "status": "public hearing opened and closed; negative declaration, preliminary and final subdivision resolutions adopted (approved)",
+          "sentiment": 0.5,
+          "summary": "The notice described a lot line adjustment tied to a change of use of a legal non-conforming home to office and parking uses. The Town Planner explained that the board had approved two related applications: the lot line move and a site plan that removes some structures and additions and creates a parking area for truck storage. The subdivision resolution expired without an extension request, while the site plan resolution is still in effect, so the applicant needs the subdivision re-approved to proceed with the site plan. A member asked about the roughly ten items in the town engineer's memo; the answer was that they are conditions of the site plan resolution and have not yet been addressed, and the site plan does not come back to the board. Nobody from the public was present. The hearing was closed, and a negative declaration, the preliminary subdivision resolution and the final subdivision resolution were adopted on voice votes. The applicant was told not to let the approvals expire again."
+        }
+      ]
+    },
+    {
       "id": "76-virginia-road",
       "name": "76 Virginia Road (National Fire Sprinklers)",
       "address": "76 Virginia Road, North White Plains, NY",
@@ -6069,97 +6210,6 @@
           "status": "referred",
           "sentiment": 0.1,
           "summary": "The town board sent back draft language to rezone the property to CBB instead of GB (to bar the more intensive warehouse/self-storage use), and the Planning Board discussed whether narrowing permitted uses could have unintended consequences before making a positive referral back to the town board, 3-0."
-        }
-      ]
-    },
-    {
-      "id": "154-lafayette-avenue",
-      "name": "154 Lafayette Avenue (Mistis Transport)",
-      "address": "154 Lafayette Avenue, North Castle, NY",
-      "applicationType": "site plan",
-      "applicant": "Michael Miele",
-      "themes": [
-        "Neighbor concerns & safety",
-        "Other",
-        "Parking, traffic & access",
-        "Retaining walls",
-        "Stormwater & drainage",
-        "Tree removal & screening",
-        "Zoning & land use"
-      ],
-      "appearances": 6,
-      "firstSeen": "2024-11-25",
-      "lastSeen": "2026-03-09",
-      "lastStatus": "public hearing opened and closed; approved with conditions",
-      "avgSentiment": 0.067,
-      "trajectory": [
-        {
-          "date": "2024-11-25",
-          "sentiment": -0.2,
-          "status": "discussed"
-        },
-        {
-          "date": "2025-04-28",
-          "sentiment": -0.1,
-          "status": "discussed"
-        },
-        {
-          "date": "2025-06-23",
-          "sentiment": 0.1,
-          "status": "referred"
-        },
-        {
-          "date": "2025-09-25",
-          "sentiment": -0.1,
-          "status": "discussion only"
-        },
-        {
-          "date": "2025-11-10",
-          "sentiment": 0.1,
-          "status": "discussion only"
-        },
-        {
-          "date": "2026-03-09",
-          "sentiment": 0.6,
-          "status": "public hearing opened and closed; approved with conditions"
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2024-11-25",
-          "status": "discussed",
-          "sentiment": -0.2,
-          "summary": "First introduction of a proposal to legalize unpermitted work by converting a nonconforming single-family house in the industrial (INDA) district to office/storage use; the board asked the applicant to clean up the plan, consider consolidating the three lots he controls, address off-street parking (possibly via ZBA), and deal with the outstanding violations."
-        },
-        {
-          "date": "2025-04-28",
-          "status": "discussed",
-          "sentiment": -0.1,
-          "summary": "Discussion of converting a house to office use; the board pressed the applicant to address parking deficiencies comprehensively across three commonly owned Lafayette Avenue parcels rather than piecemeal, and to resolve multiple building-department notices of violation, directing a meeting with the chair and building inspector."
-        },
-        {
-          "date": "2025-06-23",
-          "status": "referred",
-          "sentiment": 0.1,
-          "summary": "The board reviewed a revised plan to remove a lot line and combine two of three properties, keep an existing non-conforming residence, convert a building to an office, store 16 commercial vehicles, and add parking, then referred the applicant to the ZBA and Town Board for the necessary variances and license."
-        },
-        {
-          "date": "2025-09-25",
-          "status": "discussion only",
-          "sentiment": -0.1,
-          "summary": "Discussion of a site plan for a business relying on outdoor truck storage (19 truck spaces in back). The Police Department objected to proposed front parking spaces that would sit partly in the right-of-way and require vehicles to back into the road, calling it a new hazardous condition rather than a memorialized existing one. The board explored alternatives at length: parallel parking in front, angle parking, stacking trucks, and having drivers park cars in the truck spaces they vacate, plus relocating ADA spaces nearer the accessible ramp. No decision was made; the applicant was asked to prepare a parallel-parking layout and a narrative (with distances to the pavement) to bring back, potentially for the Police, Zoning Board of Appeals, and Town Board."
-        },
-        {
-          "date": "2025-11-10",
-          "status": "discussion only",
-          "sentiment": 0.1,
-          "summary": "Discussion of a plan to establish an office, merge lots/move a lot line, and store US-mail delivery trucks. The applicant originally proposed perpendicular parking partly in the right-of-way, but the police department recommended against it and the town code prohibits it; the applicant returned with six parallel spaces. The board debated at length whether parallel (respecting the police) or perpendicular (which neighbors do under grandfathered variances) better serves the site, given early-morning (3-5am) truck turnover and a possible 'demolition derby' of drivers arriving at once. The owner spoke passionately, feeling singled out relative to neighbors who park outside. The board ultimately directed the applicant to move forward with the parallel-parking plan as presented and scheduled a public hearing, reasoning that pursuing perpendicular would require ZBA/town-board approvals and delay."
-        },
-        {
-          "date": "2026-03-09",
-          "status": "public hearing opened and closed; approved with conditions",
-          "sentiment": 0.6,
-          "summary": "Change of use of a legal non-conforming home to office use, treating three existing non-conforming parcels together by moving a property line, removing one dwelling and converting another to an office, plus commercial truck storage. The long-standing sticking point was parking; the board reaffirmed acceptance of six parallel spaces in front and required the plan to clearly show the nine off-street spaces needed for the office kept truck-free, with the balance available for overnight truck storage. It was determined ARB review was unnecessary (no exterior changes) and that whether ZBA approval is needed turns on a building-inspector determination of whether the nonconformity is increased. The board struck a condition, adopted the NegDec, the site-plan resolution, and the preliminary and final subdivision resolutions."
         }
       ]
     },
@@ -9737,6 +9787,64 @@
       ]
     },
     {
+      "id": "6-sterling-road-south",
+      "name": "6 Sterling Road South",
+      "address": "6 Sterling Road South, North Castle, NY",
+      "applicationType": "site plan",
+      "applicant": "Hudson Engineering (James German / Nicholas Shri) for the property owner",
+      "themes": [
+        "Other",
+        "Parking, traffic & access",
+        "Process & procedure",
+        "Septic & water supply",
+        "Steep slopes & rock removal",
+        "Stormwater & drainage",
+        "Zoning & land use"
+      ],
+      "appearances": 3,
+      "firstSeen": "2026-04-13",
+      "lastSeen": "2026-11-23",
+      "lastStatus": "public hearing reopened and adjourned; applicant to revise plans for code compliance",
+      "avgSentiment": 0.0,
+      "trajectory": [
+        {
+          "date": "2026-04-13",
+          "sentiment": 0.0,
+          "status": "tabled/adjourned"
+        },
+        {
+          "date": "2026-05-11",
+          "sentiment": 0.2,
+          "status": "discussion only (to ARB, then public hearing)"
+        },
+        {
+          "date": "2026-11-23",
+          "sentiment": -0.2,
+          "status": "public hearing reopened and adjourned; applicant to revise plans for code compliance"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-04-13",
+          "status": "tabled/adjourned",
+          "sentiment": 0.0,
+          "summary": "Discussion of a proposed detached garage with a guest bedroom plus a mudroom addition. The board wrestled with whether the structure is a permissible accessory structure, since code bars an accessory structure from combining a garage with living space, and questioned whether it should instead be characterized as an apartment with a garage (though it lacks a kitchen). The planner considered it a straightforward application with only technical comments outstanding, but proposed gross land coverage exceeds what is permitted, pointing toward a possible ZBA referral. With no applicant or representative present, the board took no action and held the matter for the next meeting."
+        },
+        {
+          "date": "2026-05-11",
+          "status": "discussion only (to ARB, then public hearing)",
+          "sentiment": 0.2,
+          "summary": "The applicant proposed improvements to a single-family residence on a three-acre lot: removing the attached garage and building a larger three-car garage with a small living space/bedroom (going from five to six bedrooms), reshaping the driveway, and adding a mudroom, with a net decrease in impervious area and a new infiltration practice. The applicant addressed a septic concern by showing the 2004 system was designed for eight bedrooms. The main open item is a code provision barring living quarters in a garage, to be confirmed with the building inspector. The board directed the project to the ARB before returning for a public hearing."
+        },
+        {
+          "date": "2026-11-23",
+          "status": "public hearing reopened and adjourned; applicant to revise plans for code compliance",
+          "sentiment": -0.2,
+          "summary": "Ruisi read the notice: site plan and special use permit approvals for a detached garage with a bedroom, a new mudroom addition and a new carport (rendered \"carpet\"). The engineer said the ZBA lot-coverage variance had been granted and the ARB had approved the project, and that all engineering questions had been answered, so they were waiting for a decision. Asked by the presiding member to explain the ADU's size relative to the house, the Town Planner said the code has two limits that both apply: accessory structures cannot exceed 25% of the main dwelling's floor area, and accessory apartments have their own sliding limit. The applicant had run the apartment calculation but not the 25% one. Ruisi said the application itself shows the garage, golf simulator and bedroom at about 2,200 sq ft against a house of about 5,500 sq ft, \"more like 40% rather than 25%\". A member then questioned why the board would adopt a resolution it knew did not comply and leave it to the building inspector. The Planner said the resolution requires a compliance calculation before the plans can be signed, and that whether the building is a garage or an accessory apartment is the building department's call; it had ruled an earlier version on this property an apartment. Reading the plans, the first and second floors came to 3,956 and 1,652 sq ft against 2,273 sq ft for the accessory building. The engineer said lot coverage was the only variance they had sought. The board agreed the 18 ft garage height (15 ft limit, which the board can authorize up to 22 ft, as stated) was acceptable. The presiding member said he would rather the applicant fix the plans and come back than be referred to the ZBA for a 40%-versus-25% variance, which Ruisi called significant; members agreed. The hearing was adjourned on a voice vote."
+        }
+      ]
+    },
+    {
       "id": "909-north-broadway-cigar-club",
       "name": "909 North Broadway Cigar / Membership Club (Sir John's Plaza)",
       "address": "909 North Broadway, North Castle, NY",
@@ -12846,52 +12954,6 @@
           "status": "approved with conditions",
           "sentiment": 0.7,
           "summary": "The applicant proposed a detached 810-square-foot accessory garage; any accessory structure over 800 sq ft requires a special use permit, and the property sits along a scenic road. Thomas Crispi read the notice of public hearing. The ARB had approved the plan and the planner and engineer flagged only minor items (soil testing, cut/fill verification). With no public present and no objections, the board closed the hearing and adopted the draft resolution with conditions."
-        }
-      ]
-    },
-    {
-      "id": "6-sterling-road-south",
-      "name": "6 Sterling Road South",
-      "address": "6 Sterling Road South, North Castle, NY",
-      "applicationType": "site plan",
-      "applicant": "Hudson Engineering (James German / Nicholas Shri) for the property owner",
-      "themes": [
-        "Other",
-        "Parking, traffic & access",
-        "Septic & water supply",
-        "Steep slopes & rock removal",
-        "Stormwater & drainage",
-        "Zoning & land use"
-      ],
-      "appearances": 2,
-      "firstSeen": "2026-04-13",
-      "lastSeen": "2026-05-11",
-      "lastStatus": "discussion only (to ARB, then public hearing)",
-      "avgSentiment": 0.1,
-      "trajectory": [
-        {
-          "date": "2026-04-13",
-          "sentiment": 0.0,
-          "status": "tabled/adjourned"
-        },
-        {
-          "date": "2026-05-11",
-          "sentiment": 0.2,
-          "status": "discussion only (to ARB, then public hearing)"
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-04-13",
-          "status": "tabled/adjourned",
-          "sentiment": 0.0,
-          "summary": "Discussion of a proposed detached garage with a guest bedroom plus a mudroom addition. The board wrestled with whether the structure is a permissible accessory structure, since code bars an accessory structure from combining a garage with living space, and questioned whether it should instead be characterized as an apartment with a garage (though it lacks a kitchen). The planner considered it a straightforward application with only technical comments outstanding, but proposed gross land coverage exceeds what is permitted, pointing toward a possible ZBA referral. With no applicant or representative present, the board took no action and held the matter for the next meeting."
-        },
-        {
-          "date": "2026-05-11",
-          "status": "discussion only (to ARB, then public hearing)",
-          "sentiment": 0.2,
-          "summary": "The applicant proposed improvements to a single-family residence on a three-acre lot: removing the attached garage and building a larger three-car garage with a small living space/bedroom (going from five to six bedrooms), reshaping the driveway, and adding a mudroom, with a net decrease in impervious area and a new infiltration practice. The applicant addressed a septic concern by showing the 2004 system was designed for eight bedrooms. The main open item is a code provision barring living quarters in a garage, to be confirmed with the building inspector. The board directed the project to the ARB before returning for a public hearing."
         }
       ]
     },
@@ -21551,16 +21613,48 @@
           "summary": "The applicant proposes a formal 18-space parking lot on a vacant lot for an office building across the street, which it owns, where people now park haphazardly. The plan has its own stormwater mitigation, lighting and walls, and a lighting plan has not yet been submitted. Adam Kaufman said a parking lot on its own is a permitted use in the district, so the applicant does not have to show a parking shortfall. Members asked what is next door: three recently approved properties, a multifamily building behind, and a two-family house. Their main question was pedestrian safety crossing a 30 mph commercial town road, since no crosswalk is proposed. Kaufman will send the plan to the town's traffic engineer and the police department, and the board will decide on any crosswalk once their recommendations are in. A member suggested the applicant might pay for the striping, since the cost is minimal. The engineering reviewer pointed to their memo: comments will be mostly about stormwater, the lot should show lighting and landscaping if they fit, and a highway department curb cut permit is needed. A member said no negative comments had been heard from the board."
         }
       ]
+    },
+    {
+      "id": "636-north-broadway",
+      "name": "636 North Broadway \u2014 Change of use from office to place of worship (church)",
+      "address": "636 North Broadway (Route 22)",
+      "applicationType": "change of use / site plan (discussion)",
+      "applicant": "A Spanish-speaking church now located near White Plains Hospital (name rendered \"Igletia, Paminato\"), represented by its pastor and an engineer rendered \"Michael Mache\"",
+      "themes": [
+        "Neighbor concerns & safety",
+        "Parking, traffic & access",
+        "Zoning & land use"
+      ],
+      "appearances": 1,
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23",
+      "lastStatus": "discussion only; applicant to return with a parking plan",
+      "avgSentiment": -0.4,
+      "trajectory": [
+        {
+          "date": "2026-11-23",
+          "sentiment": -0.4,
+          "status": "discussion only; applicant to return with a parking plan"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-23",
+          "status": "discussion only; applicant to return with a parking plan",
+          "sentiment": -0.4,
+          "summary": "The engineer proposed converting the existing office building to general assembly use for a church. The lot is too small for the required parking, so the client leased spaces for 40 cars at a restaurant about 1,200 feet up the road (rendered \"Casa de Mary\"), against a need he put at about 18. The Town Planner explained the code's two place-of-worship parking standards: one space per 100 sq ft of gross floor area without fixed seating, or one per three seats with fixed pews. This church has movable chairs, so it falls under one per 100, but the floor plan shows 140 seats, and the Planner questioned whether on-site and leased parking would serve that many. Asked whether the board could treat it as fixed seating, he said probably not, but that it is a valid site plan issue for the applicant to address. He said off-site spaces can be counted only within 250 feet of the property and must be in excess of the host site's own requirement, which the applicant had not shown. The presiding member said that, much as the board wanted to entertain the application, there was no feasible parking plan, that it would go to the police department, and that he was concerned about congregants walking from the leased lot across the Westchester Expressway (as rendered; I-287) area or parking on residential streets. The pastor said about 80 to 100 people attend, including children, that only about 20% drive, that the church has a 12-seat van, and that services run Sunday 10 a.m. to 12:30 p.m. plus a monthly 7 p.m. evening service. Members said the board could not codify or enforce a shuttle arrangement, and one member said he was not buying the idea that parking need only cover the 20% who drive. The engineer offered to cut the plan to about 100 seats and to ask another client who owns property about 150 feet away (on Seneca Avenue, as heard) about parking; he estimated 25 cars for 100 people in families of four. The board suggested using the building's rear lot as a drop-off and shuttle area. No vote was taken."
+        }
+      ]
     }
   ],
   "members": [
     {
       "member": "Christopher Carthy",
-      "totalPositions": 420,
-      "avgSentiment": 0.214,
+      "totalPositions": 422,
+      "avgSentiment": 0.212,
       "confidenceMix": {
         "high": 282,
-        "medium": 125,
+        "medium": 127,
         "low": 13
       },
       "byTheme": [
@@ -21571,13 +21665,13 @@
         },
         {
           "theme": "Zoning & land use",
-          "count": 99,
-          "avgSentiment": 0.255
+          "count": 100,
+          "avgSentiment": 0.251
         },
         {
           "theme": "Parking, traffic & access",
-          "count": 96,
-          "avgSentiment": 0.237
+          "count": 97,
+          "avgSentiment": 0.23
         },
         {
           "theme": "Wetlands & buffers",
@@ -21591,8 +21685,8 @@
         },
         {
           "theme": "Neighbor concerns & safety",
-          "count": 49,
-          "avgSentiment": 0.136
+          "count": 50,
+          "avgSentiment": 0.123
         },
         {
           "theme": "Stormwater & drainage",
@@ -21605,14 +21699,14 @@
           "avgSentiment": 0.083
         },
         {
+          "theme": "Process & procedure",
+          "count": 39,
+          "avgSentiment": -0.013
+        },
+        {
           "theme": "Time extensions & conditions",
           "count": 39,
           "avgSentiment": 0.269
-        },
-        {
-          "theme": "Process & procedure",
-          "count": 38,
-          "avgSentiment": -0.011
         },
         {
           "theme": "Retaining walls",
@@ -22045,6 +22139,11 @@
           "caseId": "1-east-middle-patent-road",
           "count": 2,
           "avgSentiment": 0.525
+        },
+        {
+          "caseId": "6-sterling-road-south",
+          "count": 2,
+          "avgSentiment": -0.1
         },
         {
           "caseId": "355-main-street",
@@ -22797,11 +22896,6 @@
           "avgSentiment": 0.15
         },
         {
-          "caseId": "6-sterling-road-south",
-          "count": 1,
-          "avgSentiment": -0.1
-        },
-        {
           "caseId": "extensions-of-time-procedure",
           "count": 1,
           "avgSentiment": 0.4
@@ -22850,6 +22944,11 @@
           "caseId": "4-cedar-hill-road",
           "count": 1,
           "avgSentiment": 0.7
+        },
+        {
+          "caseId": "636-north-broadway",
+          "count": 1,
+          "avgSentiment": -0.5
         }
       ],
       "evidence": [
@@ -28277,17 +28376,43 @@
           ],
           "evidence": "Presiding: \"let's schedule the public hearing for October 15th. I look forward to moving along,\" and moved \"to grant the extension of time.\"",
           "confidence": "high"
+        },
+        {
+          "date": "2026-11-23",
+          "case": "6 Sterling Road South",
+          "caseId": "6-sterling-road-south",
+          "stance": "accepts the extra height but wants compliant plans brought back rather than a ZBA referral",
+          "score": -0.1,
+          "themes": [
+            "Process & procedure",
+            "Zoning & land use"
+          ],
+          "evidence": "\"I think we probably agree that we can get past the 15 and go to the 18 that's on the map\" (00:09:59\u201300:10:02), then \"We'd rather see them address the concern and bring it forward to the planning board\u2026 instead of just sending it to the ZBA where it's non-compliant\" (00:13:55\u201300:14:03). Credited as the presiding member, identified at medium confidence.",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-11-23",
+          "case": "636 North Broadway \u2014 Change of use from office to place of worship (church)",
+          "caseId": "636-north-broadway",
+          "stance": "sympathetic to the church but sees no viable parking plan and is worried about pedestrian safety on Route 22",
+          "score": -0.5,
+          "themes": [
+            "Neighbor concerns & safety",
+            "Parking, traffic & access"
+          ],
+          "evidence": "\"we have absolutely no feasible parking plan\" (00:24:56); \"I have to admit, I'm generally concerned that the town of North Castle would be putting itself at risk here in that we would be setting up a plan where people could walk through a very busy intersection\" (00:36:44\u201300:36:54); \"I agree with Larry. I don't think it's viable.\" (00:37:20). Credited as the presiding member, identified at medium confidence.",
+          "confidence": "medium"
         }
       ]
     },
     {
       "member": "Lawrence Ruisi",
-      "totalPositions": 199,
-      "avgSentiment": 0.057,
+      "totalPositions": 201,
+      "avgSentiment": 0.052,
       "confidenceMix": {
-        "medium": 84,
+        "medium": 85,
         "high": 94,
-        "low": 21
+        "low": 22
       },
       "byTheme": [
         {
@@ -28297,13 +28422,13 @@
         },
         {
           "theme": "Parking, traffic & access",
-          "count": 50,
-          "avgSentiment": 0.025
+          "count": 51,
+          "avgSentiment": 0.019
         },
         {
           "theme": "Zoning & land use",
-          "count": 28,
-          "avgSentiment": 0.209
+          "count": 29,
+          "avgSentiment": 0.188
         },
         {
           "theme": "Neighbor concerns & safety",
@@ -28317,8 +28442,8 @@
         },
         {
           "theme": "Process & procedure",
-          "count": 22,
-          "avgSentiment": -0.005
+          "count": 23,
+          "avgSentiment": -0.022
         },
         {
           "theme": "Wetlands & buffers",
@@ -29021,6 +29146,16 @@
           "caseId": "873-north-broadway",
           "count": 1,
           "avgSentiment": 0.0
+        },
+        {
+          "caseId": "6-sterling-road-south",
+          "count": 1,
+          "avgSentiment": -0.4
+        },
+        {
+          "caseId": "636-north-broadway",
+          "count": 1,
+          "avgSentiment": -0.3
         }
       ],
       "evidence": [
@@ -31543,6 +31678,31 @@
             "Bonding & maintenance"
           ],
           "evidence": "\"Have you looked at flow through material?\" \"No, we have not.\" was followed by \"Thanks, Larry\" (00:36:52\u201300:37:00). Which member raised the earlier cover and maintenance questions is not clear.",
+          "confidence": "low"
+        },
+        {
+          "date": "2026-11-23",
+          "case": "6 Sterling Road South",
+          "caseId": "6-sterling-road-south",
+          "stance": "concerned the accessory building is about 40% of the house against a 25% limit; sees it as a significant variance",
+          "score": -0.4,
+          "themes": [
+            "Process & procedure",
+            "Zoning & land use"
+          ],
+          "evidence": "\"And the house is like 5500\u2026 And that's more like 40% rather than 25%.\" (00:04:29\u201300:04:41), after which the presiding member said \"I don't think we've gotten to the bottom of Larry's concerns yet\" (00:06:00). Later \"40% versus 25% of it. That's a significant variance.\" was answered \"Right. I agree with you, Larry.\" (00:11:34\u201300:11:41).",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-11-23",
+          "case": "636 North Broadway \u2014 Change of use from office to place of worship (church)",
+          "caseId": "636-north-broadway",
+          "stance": "finds the application difficult as presented",
+          "score": -0.3,
+          "themes": [
+            "Parking, traffic & access"
+          ],
+          "evidence": "\"Larry, do you want anything else before I go in?\" followed by \"No, it's tough. It's a tough one.\" (00:28:39\u201300:28:42); the presiding member later said \"I agree with Larry. I don't think it's viable.\" (00:37:20).",
           "confidence": "low"
         }
       ]
@@ -36474,10 +36634,10 @@
     },
     {
       "member": "Steven Sauro",
-      "totalPositions": 132,
+      "totalPositions": 134,
       "avgSentiment": 0.228,
       "confidenceMix": {
-        "medium": 63,
+        "medium": 65,
         "high": 57,
         "low": 12
       },
@@ -36489,8 +36649,8 @@
         },
         {
           "theme": "Parking, traffic & access",
-          "count": 22,
-          "avgSentiment": 0.314
+          "count": 23,
+          "avgSentiment": 0.304
         },
         {
           "theme": "Tree removal & screening",
@@ -36508,14 +36668,14 @@
           "avgSentiment": 0.406
         },
         {
+          "theme": "Zoning & land use",
+          "count": 16,
+          "avgSentiment": 0.25
+        },
+        {
           "theme": "Neighbor concerns & safety",
           "count": 15,
           "avgSentiment": 0.1
-        },
-        {
-          "theme": "Zoning & land use",
-          "count": 15,
-          "avgSentiment": 0.247
         },
         {
           "theme": "Steep slopes & rock removal",
@@ -37088,6 +37248,16 @@
           "caseId": "1-troy-lane",
           "count": 1,
           "avgSentiment": 0.3
+        },
+        {
+          "caseId": "6-sterling-road-south",
+          "count": 1,
+          "avgSentiment": 0.3
+        },
+        {
+          "caseId": "636-north-broadway",
+          "count": 1,
+          "avgSentiment": 0.1
         }
       ],
       "evidence": [
@@ -38748,16 +38918,40 @@
           ],
           "evidence": "A member raised whether the board would hold up \"the reapproval of a mail\" application because of the traffic question, saying \"That was my concern.\" The reply was addressed to him: \"Steve, when we signed off on that, we signed off on the facts and circumstances that existed at that point in time\" (00:15:43), after which he said he did not want to be \"muddying the waters\". The turn boundaries in the recording are loose.",
           "confidence": "low"
+        },
+        {
+          "date": "2026-11-23",
+          "case": "6 Sterling Road South",
+          "caseId": "6-sterling-road-south",
+          "stance": "no issue with the 18 ft height",
+          "score": 0.3,
+          "themes": [
+            "Zoning & land use"
+          ],
+          "evidence": "\"Steve?\" followed by \"I have no issues with that.\" (00:10:08\u201300:10:09).",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-11-23",
+          "case": "636 North Broadway \u2014 Change of use from office to place of worship (church)",
+          "caseId": "636-north-broadway",
+          "stance": "open to the application if closer parking can be found",
+          "score": 0.1,
+          "themes": [
+            "Parking, traffic & access"
+          ],
+          "evidence": "A member asked whether there is \"an opening if he finds a hole closer?\" and was answered \"That's a game changer Steve.\" (00:37:46\u201300:38:00).",
+          "confidence": "medium"
         }
       ]
     },
     {
       "member": "Thomas Crispi",
-      "totalPositions": 36,
-      "avgSentiment": 0.092,
+      "totalPositions": 37,
+      "avgSentiment": 0.097,
       "confidenceMix": {
         "low": 6,
-        "medium": 20,
+        "medium": 21,
         "high": 10
       },
       "byTheme": [
@@ -38787,6 +38981,11 @@
           "avgSentiment": -0.212
         },
         {
+          "theme": "Zoning & land use",
+          "count": 4,
+          "avgSentiment": 0.25
+        },
+        {
           "theme": "Neighbor concerns & safety",
           "count": 3,
           "avgSentiment": 0.15
@@ -38800,11 +38999,6 @@
           "theme": "Tree removal & screening",
           "count": 3,
           "avgSentiment": 0.133
-        },
-        {
-          "theme": "Zoning & land use",
-          "count": 3,
-          "avgSentiment": 0.233
         },
         {
           "theme": "Stormwater & drainage",
@@ -38992,6 +39186,11 @@
           "caseId": "60-cox-avenue-breezemont",
           "count": 1,
           "avgSentiment": 0.4
+        },
+        {
+          "caseId": "6-sterling-road-south",
+          "count": 1,
+          "avgSentiment": 0.3
         }
       ],
       "evidence": [
@@ -39437,6 +39636,18 @@
             "Time extensions & conditions"
           ],
           "evidence": "\"Tom Crispies going to be the notice of public hearing\" (00:30:35) and \"Thank you, Tom\" after it (00:31:12). After the hearing closed: \"And Tommy, want to take it from here? Sure. Make a motion to approve\u2026 the draft resolution as drafted for, sorry, 60 Cox\" (00:32:51\u201300:33:06).",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-11-23",
+          "case": "6 Sterling Road South",
+          "caseId": "6-sterling-road-south",
+          "stance": "no issue with the 18 ft height",
+          "score": 0.3,
+          "themes": [
+            "Zoning & land use"
+          ],
+          "evidence": "\"Okay, Tom?\" followed by \"That's fine.\" (00:10:10\u201300:10:11).",
           "confidence": "medium"
         }
       ]
@@ -72771,6 +72982,188 @@
       ],
       "attributionCoverage": "partial",
       "attributionNote": "This is an unverified machine (ASR) transcript with no speaker labels. It is not the minutes. No roll call was taken, and every vote was a voice vote, so no individual votes are credited and seconders are not attributed. The presiding member is never named. He was addressed once as \"Mr. Chairman\" but carries no positions here, consistent with the October 26 record. Michael Pollack (4 Cedar Hill), Lawrence Ruisi (22 Nethermont) and Thomas Crispi (60 Cox) are each credited because the presiding member named them to read the notice and then handed them the motion by name. Crispi is also credited on the ethics question, because he was called on by name just before it. Ruisi's 873 North Broadway position is low confidence and rests on a \"Thanks, Larry\" after one question. No member is credited on 160 Lafayette Avenue, where the questioners are not identifiable. Steven Sauro and Christopher Carthy are not named anywhere in the recording."
+    },
+    {
+      "date": "2026-11-23",
+      "meetingSummary": "A short pre-Thanksgiving meeting with three agenda items. The minutes of November 9, 2026 were approved, with Steven Sauro abstaining. The public hearing on 6 Sterling Road South (a detached garage with a bedroom, which the applicant called an ADU, plus a mudroom addition and driveway changes) was reopened now that the ZBA lot-coverage variance and ARB approval are in hand, but it was adjourned again without a vote. Lawrence Ruisi pointed out that the applicant's own figures put the accessory building at about 2,200 sq ft against a house of about 5,500 sq ft, roughly 40% rather than the 25% the code allows for accessory structures. The Town Planner said the draft resolution only required a compliance calculation before the plans could be signed. The board agreed the extra garage height (18 ft against a 15 ft limit, which the board can raise) was acceptable, but told the applicant to rework the plans to comply rather than be referred to the ZBA, and to get the building department's view on whether the structure is a garage or an accessory apartment. 154 Lafayette Avenue got re-approval of its lot line adjustment, which had expired while the companion site plan for office use and truck storage is still valid: the hearing was opened and closed with nobody from the public, and a negative declaration and the preliminary and final subdivision resolutions were adopted on voice votes. Last came a first discussion of a change of use at 636 North Broadway from office to a place of worship for a Spanish-speaking church now near White Plains Hospital. The site has room for only a few cars, and the applicant offered a lease on 40 spaces at a restaurant about 1,200 feet up Route 22. The Town Planner said off-site spaces can only be counted within 250 feet of the property and must be surplus to the host site's own requirement. The presiding member said he saw no viable parking plan and was worried about congregants crossing near the Cross Westchester Expressway (I-287, rendered \"Westchester Expressway\") on a busy road, and members discussed drop-off, shuttling with the church's 12-seat van, and how many cars families would bring. The applicant's engineer said he would ask another client who owns property about 150 feet away about parking. No vote was taken and the applicant will come back.",
+      "durationNote": "The recording runs about 43 minutes (2,597 seconds), from the opening at 00:00:16 to the motion to close at 00:42:48. No roll call was taken and every vote was a voice vote. The presiding member is credited as Christopher Carthy at medium confidence: someone says \"Okay, Christopher\" (00:00:16) immediately before the presiding voice opens the meeting, and the 6 Sterling engineer addresses him as \"Mr. Chairman\" (00:02:06). Lawrence Ruisi (\"Larry Ruiz\", as rendered) read the 6 Sterling notice and is named repeatedly. Steven Sauro is named (\"Steve\") on the minutes abstention, on the height question and on the 636 North Broadway parking question; the 154 Lafayette notice reader is introduced as \"Steve Charles\" (as rendered), probably Sauro, but that is not relied on. Thomas Crispi answers once after \"Tom?\". Michael Pollack is not clearly named (\"Mike\" at 00:19:20 is ambiguous) and carries no positions. Town Planner Adam Kaufman took part throughout. Applicant representatives: Nicholas Shariah (as rendered; \"Nicholas Shri\" in earlier records) of Hudson Engineering for 6 Sterling Road South, and an engineer rendered \"Michael Mache\" plus the church's pastor for 636 North Broadway. The church's name is rendered \"Igletia, Paminato\" and the restaurant lot \"Casa de Mary\" / \"Casa de Manic\"; neither is reconstructed.",
+      "cases": [
+        {
+          "id": "6-sterling-road-south",
+          "name": "6 Sterling Road South \u2014 Detached garage with bedroom (ADU) and mudroom addition",
+          "address": "6 Sterling Road South (tax lot \"108.2.02-1-30\", as read; R-2A district)",
+          "applicationType": "site plan and special use permit",
+          "applicant": "Property owner, represented by Nicholas Shariah (as rendered) of Hudson Engineering",
+          "status": "public hearing reopened and adjourned; applicant to revise plans for code compliance",
+          "summary": "Ruisi read the notice: site plan and special use permit approvals for a detached garage with a bedroom, a new mudroom addition and a new carport (rendered \"carpet\"). The engineer said the ZBA lot-coverage variance had been granted and the ARB had approved the project, and that all engineering questions had been answered, so they were waiting for a decision. Asked by the presiding member to explain the ADU's size relative to the house, the Town Planner said the code has two limits that both apply: accessory structures cannot exceed 25% of the main dwelling's floor area, and accessory apartments have their own sliding limit. The applicant had run the apartment calculation but not the 25% one. Ruisi said the application itself shows the garage, golf simulator and bedroom at about 2,200 sq ft against a house of about 5,500 sq ft, \"more like 40% rather than 25%\". A member then questioned why the board would adopt a resolution it knew did not comply and leave it to the building inspector. The Planner said the resolution requires a compliance calculation before the plans can be signed, and that whether the building is a garage or an accessory apartment is the building department's call; it had ruled an earlier version on this property an apartment. Reading the plans, the first and second floors came to 3,956 and 1,652 sq ft against 2,273 sq ft for the accessory building. The engineer said lot coverage was the only variance they had sought. The board agreed the 18 ft garage height (15 ft limit, which the board can authorize up to 22 ft, as stated) was acceptable. The presiding member said he would rather the applicant fix the plans and come back than be referred to the ZBA for a 40%-versus-25% variance, which Ruisi called significant; members agreed. The hearing was adjourned on a voice vote.",
+          "themes": [
+            "Process & procedure",
+            "Zoning & land use"
+          ],
+          "overallSentiment": "concerned",
+          "sentimentScore": -0.2,
+          "publicComment": "No public comment.",
+          "memberPositions": [
+            {
+              "member": "Lawrence Ruisi",
+              "stance": "concerned the accessory building is about 40% of the house against a 25% limit; sees it as a significant variance",
+              "score": -0.4,
+              "themes": [
+                "zoning & land use",
+                "process & procedure"
+              ],
+              "evidence": "\"And the house is like 5500\u2026 And that's more like 40% rather than 25%.\" (00:04:29\u201300:04:41), after which the presiding member said \"I don't think we've gotten to the bottom of Larry's concerns yet\" (00:06:00). Later \"40% versus 25% of it. That's a significant variance.\" was answered \"Right. I agree with you, Larry.\" (00:11:34\u201300:11:41).",
+              "confidence": "medium"
+            },
+            {
+              "member": "Christopher Carthy",
+              "stance": "accepts the extra height but wants compliant plans brought back rather than a ZBA referral",
+              "score": -0.1,
+              "themes": [
+                "zoning & land use",
+                "process & procedure"
+              ],
+              "evidence": "\"I think we probably agree that we can get past the 15 and go to the 18 that's on the map\" (00:09:59\u201300:10:02), then \"We'd rather see them address the concern and bring it forward to the planning board\u2026 instead of just sending it to the ZBA where it's non-compliant\" (00:13:55\u201300:14:03). Credited as the presiding member, identified at medium confidence.",
+              "confidence": "medium"
+            },
+            {
+              "member": "Steven Sauro",
+              "stance": "no issue with the 18 ft height",
+              "score": 0.3,
+              "themes": [
+                "zoning & land use"
+              ],
+              "evidence": "\"Steve?\" followed by \"I have no issues with that.\" (00:10:08\u201300:10:09).",
+              "confidence": "medium"
+            },
+            {
+              "member": "Thomas Crispi",
+              "stance": "no issue with the 18 ft height",
+              "score": 0.3,
+              "themes": [
+                "zoning & land use"
+              ],
+              "evidence": "\"Okay, Tom?\" followed by \"That's fine.\" (00:10:10\u201300:10:11).",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "id": "154-lafayette-avenue",
+          "name": "154 Lafayette Avenue \u2014 Lot line adjustment re-approval (office and truck parking)",
+          "address": "154 Lafayette Avenue (IND-A district, as read)",
+          "applicationType": "subdivision (lot line adjustment) re-approval",
+          "applicant": "Property owner (Mistis Transport per earlier records); representative not named",
+          "status": "public hearing opened and closed; negative declaration, preliminary and final subdivision resolutions adopted (approved)",
+          "summary": "The notice described a lot line adjustment tied to a change of use of a legal non-conforming home to office and parking uses. The Town Planner explained that the board had approved two related applications: the lot line move and a site plan that removes some structures and additions and creates a parking area for truck storage. The subdivision resolution expired without an extension request, while the site plan resolution is still in effect, so the applicant needs the subdivision re-approved to proceed with the site plan. A member asked about the roughly ten items in the town engineer's memo; the answer was that they are conditions of the site plan resolution and have not yet been addressed, and the site plan does not come back to the board. Nobody from the public was present. The hearing was closed, and a negative declaration, the preliminary subdivision resolution and the final subdivision resolution were adopted on voice votes. The applicant was told not to let the approvals expire again.",
+          "themes": [
+            "Environmental review (SEQRA)",
+            "Process & procedure",
+            "Time extensions & conditions"
+          ],
+          "overallSentiment": "positive",
+          "sentimentScore": 0.5,
+          "publicComment": "No members of the public present.",
+          "memberPositions": []
+        },
+        {
+          "id": "636-north-broadway-church",
+          "name": "636 North Broadway \u2014 Change of use from office to place of worship (church)",
+          "address": "636 North Broadway (Route 22)",
+          "applicationType": "change of use / site plan (discussion)",
+          "applicant": "A Spanish-speaking church now located near White Plains Hospital (name rendered \"Igletia, Paminato\"), represented by its pastor and an engineer rendered \"Michael Mache\"",
+          "status": "discussion only; applicant to return with a parking plan",
+          "summary": "The engineer proposed converting the existing office building to general assembly use for a church. The lot is too small for the required parking, so the client leased spaces for 40 cars at a restaurant about 1,200 feet up the road (rendered \"Casa de Mary\"), against a need he put at about 18. The Town Planner explained the code's two place-of-worship parking standards: one space per 100 sq ft of gross floor area without fixed seating, or one per three seats with fixed pews. This church has movable chairs, so it falls under one per 100, but the floor plan shows 140 seats, and the Planner questioned whether on-site and leased parking would serve that many. Asked whether the board could treat it as fixed seating, he said probably not, but that it is a valid site plan issue for the applicant to address. He said off-site spaces can be counted only within 250 feet of the property and must be in excess of the host site's own requirement, which the applicant had not shown. The presiding member said that, much as the board wanted to entertain the application, there was no feasible parking plan, that it would go to the police department, and that he was concerned about congregants walking from the leased lot across the Westchester Expressway (as rendered; I-287) area or parking on residential streets. The pastor said about 80 to 100 people attend, including children, that only about 20% drive, that the church has a 12-seat van, and that services run Sunday 10 a.m. to 12:30 p.m. plus a monthly 7 p.m. evening service. Members said the board could not codify or enforce a shuttle arrangement, and one member said he was not buying the idea that parking need only cover the 20% who drive. The engineer offered to cut the plan to about 100 seats and to ask another client who owns property about 150 feet away (on Seneca Avenue, as heard) about parking; he estimated 25 cars for 100 people in families of four. The board suggested using the building's rear lot as a drop-off and shuttle area. No vote was taken.",
+          "themes": [
+            "Neighbor concerns & safety",
+            "Parking, traffic & access",
+            "Zoning & land use"
+          ],
+          "overallSentiment": "skeptical",
+          "sentimentScore": -0.4,
+          "publicComment": "No public comment; this was not a public hearing.",
+          "memberPositions": [
+            {
+              "member": "Christopher Carthy",
+              "stance": "sympathetic to the church but sees no viable parking plan and is worried about pedestrian safety on Route 22",
+              "score": -0.5,
+              "themes": [
+                "parking, traffic & access",
+                "neighbor concerns & safety"
+              ],
+              "evidence": "\"we have absolutely no feasible parking plan\" (00:24:56); \"I have to admit, I'm generally concerned that the town of North Castle would be putting itself at risk here in that we would be setting up a plan where people could walk through a very busy intersection\" (00:36:44\u201300:36:54); \"I agree with Larry. I don't think it's viable.\" (00:37:20). Credited as the presiding member, identified at medium confidence.",
+              "confidence": "medium"
+            },
+            {
+              "member": "Lawrence Ruisi",
+              "stance": "finds the application difficult as presented",
+              "score": -0.3,
+              "themes": [
+                "parking, traffic & access"
+              ],
+              "evidence": "\"Larry, do you want anything else before I go in?\" followed by \"No, it's tough. It's a tough one.\" (00:28:39\u201300:28:42); the presiding member later said \"I agree with Larry. I don't think it's viable.\" (00:37:20).",
+              "confidence": "low"
+            },
+            {
+              "member": "Steven Sauro",
+              "stance": "open to the application if closer parking can be found",
+              "score": 0.1,
+              "themes": [
+                "parking, traffic & access"
+              ],
+              "evidence": "A member asked whether there is \"an opening if he finds a hole closer?\" and was answered \"That's a game changer Steve.\" (00:37:46\u201300:38:00).",
+              "confidence": "medium"
+            }
+          ]
+        }
+      ],
+      "themes": [
+        {
+          "theme": "Parking, traffic & access",
+          "salience": 0.6,
+          "sentiment": -0.4,
+          "note": "A church at 636 North Broadway has little on-site parking and a leased lot about 1,200 feet away, beyond the 250-foot limit for counting off-site spaces. The board saw no viable plan yet and raised drop-off and shuttle logistics on Route 22."
+        },
+        {
+          "theme": "Zoning & land use",
+          "salience": 0.5,
+          "sentiment": -0.2,
+          "note": "6 Sterling Road South's accessory building is about 40% of the house against a 25% limit for accessory structures; the board sent the applicant back to make the plans comply instead of referring a large variance to the ZBA."
+        },
+        {
+          "theme": "Neighbor concerns & safety",
+          "salience": 0.3,
+          "sentiment": -0.5,
+          "note": "Pedestrian safety for congregants walking from the leased lot across the Westchester Expressway (as rendered; I-287), and the risk of parking on residential streets."
+        },
+        {
+          "theme": "Time extensions & conditions",
+          "salience": 0.25,
+          "sentiment": 0.5,
+          "note": "154 Lafayette Avenue's lapsed lot line adjustment was re-approved so its still-valid site plan can go ahead."
+        },
+        {
+          "theme": "Process & procedure",
+          "salience": 0.25,
+          "sentiment": 0.0,
+          "note": "Members questioned adopting a resolution that leaves a known code shortfall to a pre-signing calculation and the building inspector's determination."
+        },
+        {
+          "theme": "Environmental review (SEQRA)",
+          "salience": 0.1,
+          "sentiment": 0.4,
+          "note": "A negative declaration was adopted for the 154 Lafayette Avenue lot line adjustment."
+        }
+      ],
+      "staffInput": [
+        {
+          "person": "Adam Kaufman",
+          "role": "Town Planner",
+          "summary": "On 6 Sterling Road South, explained the two size limits that both apply (25% of the main dwelling's floor area for accessory structures, and the separate accessory-apartment formula), said the draft resolution required a compliance calculation before plans could be signed, and that the building department decides whether the structure is a garage or an accessory apartment. Explained the 154 Lafayette Avenue history: the subdivision resolution expired while the site plan resolution is still valid. On 636 North Broadway, set out the place-of-worship parking standards (one per 100 sq ft without fixed seating, one per three seats with fixed seating), flagged the 140 seats shown on the floor plan, and said off-site parking can be counted only within 250 feet and only if surplus to the host site's requirement."
+        }
+      ],
+      "attributionCoverage": "partial",
+      "attributionNote": "This is an unverified machine (ASR) transcript with no speaker labels. It is not the minutes. No roll call was taken and every vote was a voice vote, so no individual votes are credited and movers and seconders are not attributed. The presiding member is credited as Christopher Carthy at medium confidence, because \"Okay, Christopher\" (00:00:16) comes immediately before the presiding voice opens the meeting and he is addressed as \"Mr. Chairman\" (00:02:06); this differs from the October 26 and November 9 records, where he is never named. Lawrence Ruisi is credited on 6 Sterling Road South because the presiding member refers to \"Larry's concerns\" and answers \"I agree with you, Larry\" right after the 40% remarks, and at low confidence on 636 North Broadway from \"Larry, do you want anything else\" and a later \"I agree with Larry\". Steven Sauro and Thomas Crispi are credited only where they answer directly after being called on by name (\"Steve?\", \"Tom?\"), and Sauro on 636 North Broadway from \"That's a game changer Steve\". Sauro's abstention on the November 9 minutes (he was not named at that meeting) is noted but not scored. Michael Pollack is not clearly named and carries no positions. Left unattributed: the member who asked about the town engineer's memo on 154 Lafayette Avenue; the remarks on families of four and 25 cars on 636 North Broadway, which come from the applicant's engineer; and the suggestion to use the rear lot as a shuttle area. ASR renderings kept as heard: \"Nicholas Shariah\" (Hudson Engineering), \"Michael Mache\", \"Igletia, Paminato\" (the church), \"Casa de Mary\"/\"Casa de Manic\" (the leased restaurant lot), \"Steve Charles\" (the 154 Lafayette notice reader), \"RPRC\" and \"Seneca\". Resolved: \"Larry Ruiz\"/\"Lara\" \u2192 Lawrence Ruisi; \"ER2 starting district\" \u2192 R-2A; \"INDA\" \u2192 IND-A; \"neck deck\" \u2192 negative declaration."
     }
   ]
 }
