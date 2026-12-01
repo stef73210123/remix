@@ -6,6 +6,7 @@ import { pollsFor, liveLinks, MIN_VOTES_TO_SHOW, type ReaderPoll } from '@/lib/m
 import { track } from '@/lib/analytics'
 
 type Vote = 'support' | 'oppose'
+const BOARD_LABEL: Record<string, string> = { town_board: 'Town Board', planning: 'Planning Board' }
 interface PollState { open: boolean; myVote: Vote | null; total?: number; support?: number; oppose?: number }
 
 /**
@@ -97,7 +98,7 @@ function PollCard({ poll, state, onState }: { poll: ReaderPoll; state: PollState
 
   return (
     <div className="card poll-card">
-      <div className="poll-kicker">{closed ? 'Reader poll · closed' : 'Reader poll'}</div>
+      <div className="poll-kicker">Reader poll · {BOARD_LABEL[poll.body] ?? 'Town'}{closed ? ' · closed' : ''}</div>
       <div className="poll-q">{poll.question}</div>
       <div className="muted poll-context">{poll.context}</div>
       {closed && poll.outcome && <div className="poll-outcome"><strong>Outcome:</strong> {poll.outcome}</div>}
