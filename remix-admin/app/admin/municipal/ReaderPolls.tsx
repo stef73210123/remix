@@ -50,6 +50,24 @@ function PollCard({ poll, state, onState }: { poll: ReaderPoll; state: PollState
   const [error, setError] = useState('')
   const [changing, setChanging] = useState(false)
 
+  async function withdraw() {
+    if (sending) return
+    setError('')
+    try {
+      const res = await fetch('/admin/api/municipal/poll', {
+        method: 'DELETE',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ key: poll.key }),
+      })
+      const d = (await res.json().catch(() => ({}))) as { poll?: PollState; error?: string }
+      if (!res.ok || !d.poll) throw new Error(d.error || 'Something went wrong. Please try again.')
+      onState(d.poll)
+      setChanging(false)
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Something went wrong. Please try again.')
+    }
+  }
+
   async function vote(v: Vote) {
     if (sending) return
     setSending(v)
@@ -98,7 +116,12 @@ function PollCard({ poll, state, onState }: { poll: ReaderPoll; state: PollState
       {voted && (
         <div className="muted poll-fine">
           You voted <strong>{state!.myVote === 'support' ? 'Support' : 'Oppose'}</strong>
-          {!closed && <> · <button type="button" className="poll-link" onClick={() => setChanging(true)}>change</button></>}
+          {!closed && (
+            <>
+              {' · '}<button type="button" className="poll-link" onClick={() => setChanging(true)}>change</button>
+              {' · '}<button type="button" className="poll-link" onClick={withdraw}>remove</button>
+            </>
+          )}
         </div>
       )}
       {showButtons && (

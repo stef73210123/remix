@@ -7,6 +7,7 @@
  *     closed): results appear after you vote.
  *
  *   POST /admin/api/municipal/poll  { key, vote: 'support' | 'oppose' }
+ *   DELETE /admin/api/municipal/poll { key }  — withdraw this device's vote
  *     → same shape for that one poll.
  *
  * One vote per device: a random id in an httpOnly cookie, stored only as a
@@ -119,6 +120,27 @@ export async function POST(req: Request) {
       res.cookies.set(COOKIE, vid, { httpOnly: true, sameSite: 'lax', secure: true, path: '/', maxAge: 60 * 60 * 24 * 400 })
     }
     return res
+  } catch (e) {
+    return unavailable(e)
+  }
+}
+
+/** DELETE { key } — withdraw this device's vote on a poll. */
+export async function DELETE(req: Request) {
+  if (!isOncFlavor) return NextResponse.json({ error: 'Not found' }, { status: 404 })
+  let body: { key?: unknown }
+  try { body = await req.json() } catch { return NextResponse.json({ error: 'Bad request' }, { status: 400 }) }
+  const key = typeof body.key === 'string' ? body.key : ''
+  const poll = getPoll(key)
+  if (!poll) return NextResponse.json({ error: 'Bad request' }, { status: 400 })
+  if (!isOpenPoll(poll)) return NextResponse.json({ error: 'This poll has closed.' }, { status: 409 })
+  const vid = (await cookies()).get(COOKIE)?.value
+  if (!vid) return NextResponse.json({ poll: { open: true, myVote: null } })
+  try {
+    const sql = await db()
+    const voterHash = sha256(vid)
+    await sql`DELETE FROM reader_poll_vote WHERE poll_key = ${key} AND voter_hash = ${voterHash}`
+    return NextResponse.json({ poll: await stateFor(key, voterHash) })
   } catch (e) {
     return unavailable(e)
   }
