@@ -3,6 +3,7 @@
 import AdminNav from '@/app/admin/AdminNav'
 import CivicActions from '@/app/admin/municipal/CivicActions'
 import { BRAND, isOpen } from '@/lib/flavor'
+import SubscribeBumper from '@/app/admin/municipal/newsletter/SubscribeBumper'
 
 /**
  * Shared municipal page header. Flavor-aware: the dark Remix app shows the Remix
@@ -16,6 +17,7 @@ export default function MuniHeader({ userName }: { userName?: string }) {
   if (isOpen) {
     return (
       <>
+        <SubscribeBumper />
         <header className="muni-header">
           <a href="/" style={{ display: 'block', lineHeight: 0, margin: '0 auto' }} aria-label={`${BRAND.name} — Dashboard`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -23,6 +23,8 @@ export interface BudgetCycle {
   /** Key dates, ISO. */
   receivedOn: string
   hearingOn: string
+  /** Set when the Board keeps the hearing open to a later meeting. */
+  hearingContinuesOn?: string
   /** Statutory/charter adoption deadline per the Town's budget calendar. */
   adoptBy: string
   adoptedOn?: string
@@ -38,6 +40,8 @@ export const NC_2027_BUDGET_CYCLE: BudgetCycle = {
   status: 'preliminary',
   receivedOn: '2026-11-04',
   hearingOn: '2026-11-18',
+  // Nov 18: hearing kept open to Dec 9; the cap-override hearing was postponed 4–1.
+  hearingContinuesOn: '2026-12-09',
   adoptBy: '2026-12-20',
   overridePassed: null,
   packetUrl: 'https://northcastleny.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2639,plainText=false)',
