@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import { ThumbsUp, ThumbsDown } from 'lucide-react'
-import { pollsFor, MIN_VOTES_TO_SHOW, type ReaderPoll } from '@/lib/municipal/polls'
+import { pollsFor, liveLinks, MIN_VOTES_TO_SHOW, type ReaderPoll } from '@/lib/municipal/polls'
 import { track } from '@/lib/analytics'
 
 type Vote = 'support' | 'oppose'
@@ -93,12 +93,14 @@ function PollCard({ poll, state, onState }: { poll: ReaderPoll; state: PollState
   const voted = !!state?.myVote && !changing
   const closed = state ? !state.open : false
   const showButtons = !closed && (!state?.myVote || changing)
+  const links = closed ? [] : liveLinks(poll)
 
   return (
     <div className="card poll-card">
       <div className="poll-kicker">{closed ? 'Reader poll · closed' : 'Reader poll'}</div>
       <div className="poll-q">{poll.question}</div>
       <div className="muted poll-context">{poll.context}</div>
+      {closed && poll.outcome && <div className="poll-outcome"><strong>Outcome:</strong> {poll.outcome}</div>}
 
       {showButtons && (
         <div className="poll-btns">
@@ -131,15 +133,17 @@ function PollCard({ poll, state, onState }: { poll: ReaderPoll; state: PollState
       )}
 
       <div className="poll-spacer" />
-      <div className="poll-cta">
-        <strong>Make it count.</strong>{' '}
-        {poll.makeItCount.map((l, i) => (
-          <span key={l.href}>
-            {i > 0 && ' · '}
-            <a href={l.href} target={l.href.startsWith('mailto:') ? undefined : '_blank'} rel="noopener noreferrer">{l.label} →</a>
-          </span>
-        ))}
-      </div>
+      {links.length > 0 && (
+        <div className="poll-cta">
+          <strong>Make it count.</strong>{' '}
+          {links.map((l, i) => (
+            <span key={l.href}>
+              {i > 0 && ' · '}
+              <a href={l.href} target={l.href.startsWith('mailto:') ? undefined : '_blank'} rel="noopener noreferrer">{l.label} →</a>
+            </span>
+          ))}
+        </div>
+      )}
     </div>
   )
 }
