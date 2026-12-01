@@ -183,6 +183,16 @@ export default function MuniTabs({ muni, active }: { muni: string; active: 'dash
         Town Code
       </a>
       <TabDropdownGroups muni={muni} active={active} />
+      {/* Archive of the monthly recap emails. On phones it shares the search
+          row (see .tab-recaps in opennorthcastle.css) so the first row keeps
+          to four tabs. */}
+      <a
+        href="/recaps"
+        className={`tab-recaps ${active === 'recaps' ? 'btn' : 'btn secondary'}`}
+        style={{ padding: '6px 12px', fontSize: 13, textDecoration: 'none', whiteSpace: 'nowrap' }}
+      >
+        <span className="lbl-long">Monthly recaps</span><span className="lbl-short">Recaps</span>
+      </a>
       <SiteSearch muni={muni} />
     </div>
   )
