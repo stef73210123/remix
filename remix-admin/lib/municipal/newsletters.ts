@@ -60,6 +60,9 @@ const ISSUES: NewsletterIssue[] = [
       'Planning Board approved 5 projects and pushed back on parking for a proposed church at 636 North Broadway.',
       '6 Sterling Rd: the ZBA granted a variance 3–0, then the Planning Board found a second size issue.',
     ],
+    corrections: [
+      'The Planning Board’s first December meeting is **Mon, Dec 7**, not Dec 14 ([agenda](https://northcastleny.portal.civicclerk.com/event/2080/files)). Its agenda doesn’t list 6 Sterling Rd, 636 North Broadway or 160 Lafayette Ave.',
+    ],
     stats: [
       { value: '+5.71%', label: 'townwide tax rate', accent: true },
       { value: '$1.7M', label: 'over the state cap', accent: true },

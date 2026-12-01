@@ -11,6 +11,7 @@ import CaseExplorer, { type MeetingDoc } from './CaseExplorer'
 import ParksMap from './ParksMap'
 import BoardStaffCards from './BoardStaffCards'
 import BoardContactActions from './BoardContactActions'
+import ReaderPolls from '../ReaderPolls'
 import { track } from '@/lib/analytics'
 import BoardKeyDocs from './BoardKeyDocs'
 import DeptTimeline from '../DeptTimeline'
@@ -261,6 +262,9 @@ export default function BoardClient({ userName }: { userName: string }) {
 
           {/* Write to the board, or to the office that keeps its file. */}
           <BoardContactActions muni={muni} body={body} />
+
+          {/* Informal Support/Oppose on this board's hand-picked open policy questions. */}
+          <ReaderPolls muni={muni} body={body} />
 
           {/* Board members — at the very top of the page. Where a transcript-analysis
               dataset exists, this renders the sentiment-scored cards (same data
