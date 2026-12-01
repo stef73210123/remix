@@ -3,7 +3,18 @@ import { Resend } from 'resend'
 
 export const runtime = 'nodejs'
 
-const CONTACT_TO = 'sm@remix.properties'
+/**
+ * Every message from the site's contact form goes to the OpenNorthCastle
+ * inbox. (Links that email the Town, a board or an official are plain
+ * mailto: links to those addresses and never pass through here.)
+ */
+const CONTACT_TO = process.env.CONTACT_TO || 'info@opennorthcastle.com'
+/**
+ * Sender must be on a domain verified in Resend — remix.properties is; the
+ * resend.dev test sender can only deliver to the Resend account owner.
+ * Visitors never see this address, and Reply goes to the visitor (replyTo).
+ */
+const CONTACT_FROM = process.env.RESEND_FROM || 'OpenNorthCastle <noreply@remix.properties>'
 
 export async function POST(req: Request) {
   let body: { recipient?: string; name?: string; email?: string; message?: string }
@@ -31,7 +42,7 @@ export async function POST(req: Request) {
   try {
     const resend = new Resend(apiKey)
     await resend.emails.send({
-      from: process.env.RESEND_FROM || 'OpenNorthCastle <onboarding@resend.dev>',
+      from: CONTACT_FROM,
       to: CONTACT_TO,
       replyTo: email,
       subject: `OpenNorthCastle contact form — ${recipient}`,
