@@ -13,6 +13,8 @@ import {
   WESTCHESTER_MEDIANS_SOURCE,
   type QuarterStat,
 } from '@/lib/municipal/sales'
+import { impliedValues, changeBetween, NC_RAR, NC_RAR_SOURCE, NC_REFERENCE_ASSESSMENT, type ValuePoint } from '@/lib/municipal/marketIndex'
+import { HelpToggle, HelpPanel, useHelpToggle } from './HelpToggle'
 import { fmtDateShort } from '@/lib/municipal/date'
 
 function fmtUSDshort(n: number): string {
@@ -132,7 +134,7 @@ function QuarterChart({ quarters, partial }: { quarters: QuarterStat[]; partial:
   )
 }
 
-export default function MarketTrends({ muniKey }: { muniKey: string }) {
+function SalesPanel({ muniKey }: { muniKey: string }) {
   const data = useMemo(() => getSales(muniKey), [muniKey])
   const [showAll, setShowAll] = useState(false)
 
@@ -165,8 +167,7 @@ export default function MarketTrends({ muniKey }: { muniKey: string }) {
   const county = WESTCHESTER_MEDIANS[WESTCHESTER_MEDIANS.length - 1]
 
   return (
-    <div id="market" style={{ marginBottom: 30 }}>
-      <h2 style={{ fontSize: 16, margin: '0 0 12px' }}>Home sales</h2>
+    <>
       <div className="card" style={{ padding: 16, display: 'flex', flexDirection: 'column', gap: 18 }}>
         <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
           <Stat
@@ -242,6 +243,109 @@ export default function MarketTrends({ muniKey }: { muniKey: string }) {
           was {fmtUSDshort(county.median)} (<a href={WESTCHESTER_MEDIANS_SOURCE} target="_blank" rel="noreferrer">ORPTS</a>).
         </div>
       </div>
+    </>
+  )
+}
+
+/** Implied value of a home with an unchanged assessment, by rate year (SVG line). */
+function ValueTrendChart({ points }: { points: ValuePoint[] }) {
+  const [hover, setHover] = useState<number | null>(null)
+  const W = 640, H = 200, PL = 8, PR = 8, PT = 16, PB = 24
+  const min = Math.min(...points.map((p) => p.value)) * 0.9
+  const max = Math.max(...points.map((p) => p.value)) * 1.04
+  const x = (i: number) => PL + (i / (points.length - 1)) * (W - PL - PR)
+  const y = (v: number) => PT + (1 - (v - min) / (max - min)) * (H - PT - PB)
+  const path = points.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.value).toFixed(1)}`).join(' ')
+  const area = `${path} L${x(points.length - 1).toFixed(1)},${H - PB} L${x(0).toFixed(1)},${H - PB} Z`
+  const shown = points[hover ?? points.length - 1]
+  const labelYears = new Set([points[0].year, 2008, 2016, 2021, points[points.length - 1].year])
+  return (
+    <div>
+      <div style={{ fontSize: 12, minHeight: 18, marginBottom: 4 }}>
+        <strong>{shown.year}</strong>
+        <span className="muted"> · {fmtUSD(shown.value)}</span>
+      </div>
+      <svg
+        viewBox={`0 0 ${W} ${H}`}
+        style={{ width: '100%', height: 'auto', display: 'block', touchAction: 'pan-y' }}
+        role="img"
+        aria-label={`Implied value of a typical North Castle home, ${points[0].year} to ${points[points.length - 1].year}`}
+        onMouseLeave={() => setHover(null)}
+        onPointerMove={(e) => {
+          const r = (e.currentTarget as SVGSVGElement).getBoundingClientRect()
+          const fx = ((e.clientX - r.left) / r.width) * W
+          const i = Math.round(((fx - PL) / (W - PL - PR)) * (points.length - 1))
+          setHover(Math.max(0, Math.min(points.length - 1, i)))
+        }}
+      >
+        <path d={area} fill="var(--primary)" opacity={0.08} />
+        <path d={path} fill="none" stroke="var(--primary)" strokeWidth={2.5} strokeLinejoin="round" />
+        {points.map((p, i) => (
+          <circle key={p.year} cx={x(i)} cy={y(p.value)} r={hover === i || (hover == null && i === points.length - 1) ? 4.5 : 0} fill="var(--primary)" />
+        ))}
+        {points.map((p, i) => labelYears.has(p.year) ? (
+          <text key={`t${p.year}`} x={x(i)} y={H - 6} fontSize={12} textAnchor={i === 0 ? 'start' : i === points.length - 1 ? 'end' : 'middle'} fill="var(--muted)">{p.year}</text>
+        ) : null)}
+      </svg>
+    </div>
+  )
+}
+
+/** Long-run value trend from the State's residential assessment ratio. */
+function ValueTrend() {
+  const help = useHelpToggle()
+  const points = useMemo(() => impliedValues(), [])
+  const latest = points[points.length - 1]
+  const c5 = changeBetween(points, latest.year - 5, latest.year)
+  const c10 = changeBetween(points, latest.year - 10, latest.year)
+  const pct = (v: number | null) => (v == null ? '—' : `${v >= 0 ? '+' : '−'}${Math.abs(v * 100).toFixed(0)}%`)
+  return (
+    <div className="card" style={{ padding: 16, display: 'flex', flexDirection: 'column', gap: 14, marginBottom: 12 }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+        <div className="muted" style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+          What a typical home is worth
+        </div>
+        <HelpToggle {...help} label="How this is calculated" />
+      </div>
+      <HelpPanel open={help.open} id={help.id}>
+        North Castle hasn&apos;t revalued in decades, so a home&apos;s assessment stays the same while its market
+        value moves. Each year New York State measures, from actual sales, what share of market value the
+        Town&apos;s assessments represent — {(NC_RAR[NC_RAR.length - 1].rar * 100).toFixed(2)}% for {latest.year}.
+        Dividing the Town&apos;s own median-home assessment ({fmtUSD(NC_REFERENCE_ASSESSMENT)}) by that share gives
+        the home&apos;s implied market value. When the share falls, values have risen. Each year&apos;s figure
+        reflects sales from the year or two before, and it describes a typical home, not any particular one.
+      </HelpPanel>
+      <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
+        <Stat label={`Implied value, ${latest.year}`} value={fmtUSDshort(latest.value)} sub="a home assessed at $19,800" />
+        <Stat label="Last 5 years" value={pct(c5)} sub={`since ${latest.year - 5}`} />
+        <Stat label="Last 10 years" value={pct(c10)} sub={`since ${latest.year - 10}`} />
+      </div>
+      <ValueTrendChart points={points} />
+      <div className="muted" style={{ fontSize: 11, lineHeight: 1.5 }}>
+        Source: NYS Tax &amp; Finance residential assessment ratios (<a href={NC_RAR_SOURCE} target="_blank" rel="noreferrer">data.ny.gov</a>),
+        applied to the Town&apos;s median-home assessment. An estimate, not an appraisal.
+      </div>
+    </div>
+  )
+}
+
+/**
+ * Home values and sales. The value trend (from the State's assessment ratios)
+ * shows for North Castle now; the parcel-level sales panel joins it once a
+ * Sales Web export has been imported (scripts/municipal/import-sales.mjs).
+ */
+export default function MarketTrends({ muniKey }: { muniKey: string }) {
+  const hasSales = useMemo(() => getSales(muniKey) != null, [muniKey])
+  if (muniKey !== 'nc' && !hasSales) return null
+  return (
+    <div id="market" style={{ marginBottom: 30 }}>
+      <h2 style={{ fontSize: 16, margin: '0 0 12px' }}>Home values &amp; sales</h2>
+      {muniKey === 'nc' && <ValueTrend />}
+      {hasSales ? (
+        <SalesPanel muniKey={muniKey} />
+      ) : (
+        <div className="muted" style={{ fontSize: 12 }}>Recent individual sales and quarterly medians are coming soon.</div>
+      )}
     </div>
   )
 }

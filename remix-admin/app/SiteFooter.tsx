@@ -38,6 +38,9 @@ export default function SiteFooter() {
         </button>{' '}
         and we&apos;ll correct it.
       </p>
+      <p style={{ fontSize: 12.5, margin: '12px auto 0' }}>
+        <a href="/recaps" style={{ color: 'var(--primary-light)', textDecoration: 'underline' }}>Monthly email recaps — read past issues or subscribe</a>
+      </p>
       {contactOpen && <ContactLightbox onClose={() => setContactOpen(false)} />}
     </footer>
   )

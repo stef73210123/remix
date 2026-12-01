@@ -263,11 +263,7 @@ export default function TownCodeClient({ userName }: { userName: string }) {
       {data && (
         <>
           <div className="muted" style={{ fontSize: 13, lineHeight: 1.6, maxWidth: 760, marginBottom: 8 }}>
-            The {data.meta.town} municipal code is the Town&apos;s book of local laws — what you can build,
-            how businesses operate, what the rules are. It runs to hundreds of pages, so this page reads
-            through it chapter by chapter and summarizes each one in plain language: what it covers, when it
-            was last updated, and where it looks out of date or unclear compared with how other New York
-            towns typically write the same rules. Source: {data.meta.source}.
+            Plain-language summaries of each chapter. Source: {data.meta.source}.
           </div>
           <div
             className="card"

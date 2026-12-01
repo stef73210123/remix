@@ -305,14 +305,22 @@ export default function CaseExplorer({
 
   useEffect(() => { if (openId) reveal(openId) }, [openId, reveal])
 
+  // A new filter or grouping starts the list box back at the top.
+  useEffect(() => {
+    if (listRef.current) listRef.current.scrollTop = 0
+  }, [filtered, group])
+
   // Jumping to a heading can need rows that aren't rendered yet, so the scroll
   // waits for the render that the raised limit triggers.
   useEffect(() => {
     const id = pendingJump.current
     if (!id) return
-    const el = listRef.current?.querySelector(`[data-group="${cssEscape(id)}"]`)
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    const box = listRef.current
+    const el = box?.querySelector(`[data-group="${cssEscape(id)}"]`) as HTMLElement | null
+    if (box && el) {
+      // Scroll inside the fixed-height list, and bring the list itself into view.
+      box.scrollTo({ top: el.offsetTop, behavior: 'smooth' })
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
       pendingJump.current = null
     }
   }, [visible])
@@ -346,7 +354,6 @@ export default function CaseExplorer({
     setLimit(PAGE)
   }
 
-  const unplaced = filtered.length - markers.length
 
   return (
     <div style={{ marginBottom: 30 }}>
@@ -433,9 +440,7 @@ export default function CaseExplorer({
       )}
 
       <div className="muted" style={{ fontSize: 11.5, lineHeight: 1.5, marginBottom: 8, maxWidth: 760 }}>
-        Pin colour shows whether the board&apos;s recorded discussion read critical or supportive —
-        it is not a decision. {markers.length} of these {filtered.length} sit at an address we could
-        place{unplaced > 0 ? `; the other ${unplaced} have no street address in the record` : ''}.
+        Pin colour is the tone of discussion, not the decision.
       </div>
       <JurisdictionMap
         muni={muni}
@@ -453,7 +458,10 @@ export default function CaseExplorer({
         <JumpBar sections={sections} onJump={jumpTo} />
       )}
 
-      <div ref={listRef} className="card" style={{ padding: 0, marginTop: group === 'none' ? 14 : 8 }}>
+      {/* Fixed-height list with its own scrollbar, so a long board history
+          doesn't push the rest of the page miles down. Group headings stick
+          to the top of this box. */}
+      <div ref={listRef} className="card case-list-scroll" style={{ padding: 0, marginTop: group === 'none' ? 14 : 8 }}>
         {shownCount === 0 ? (
           <div className="muted" style={{ padding: 16, fontSize: 13 }}>
             Nothing matches. {activeCount > 0 || query ? 'Try clearing a filter.' : ''}
@@ -490,16 +498,18 @@ export default function CaseExplorer({
             </div>
           ))
         )}
+        {filtered.length > shownCount && (
+          <div style={{ padding: 10, borderTop: '1px solid var(--border)' }}>
+            <button
+              className="btn secondary"
+              onClick={() => setLimit((n) => n + PAGE * 2)}
+              style={{ padding: '5px 11px', fontSize: 12.5 }}
+            >
+              Show {Math.min(PAGE * 2, filtered.length - shownCount)} more of {filtered.length - shownCount}
+            </button>
+          </div>
+        )}
       </div>
-      {filtered.length > shownCount && (
-        <button
-          className="btn secondary"
-          onClick={() => setLimit((n) => n + PAGE * 2)}
-          style={{ marginTop: 10, padding: '5px 11px', fontSize: 12.5 }}
-        >
-          Show {Math.min(PAGE * 2, filtered.length - shownCount)} more of {filtered.length - shownCount}
-        </button>
-      )}
 
       {openCase && (
         <CaseProfile

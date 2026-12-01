@@ -100,10 +100,6 @@ export default function MeetingTimelineChart({ data }: { data: AnalysisDataset }
         </div>
       </div>
 
-      <div className="muted" style={{ fontSize: 12, marginBottom: 8, maxWidth: 640, lineHeight: 1.5 }}>
-        One column per meeting, newest on the right. Taller columns had more discussion; hover or tap a
-        block to see what it was about.
-      </div>
 
       {/* Hover readout (updates as you move across the columns) */}
       <div style={{ fontSize: 12, minHeight: 20, marginBottom: 6 }}>

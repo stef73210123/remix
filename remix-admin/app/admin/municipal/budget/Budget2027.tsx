@@ -33,6 +33,9 @@ function statusLine(): string {
   if (CYCLE.status === 'adopted') {
     return `Adopted ${CYCLE.adoptedOn ? fmtDay(CYCLE.adoptedOn) : ''}${CYCLE.adoptionVote ? ` · vote ${CYCLE.adoptionVote}` : ''}`
   }
+  if (CYCLE.hearingContinuesOn && new Date(CYCLE.hearingContinuesOn + 'T23:59:59') >= new Date()) {
+    return `Hearing opened ${fmtDay(CYCLE.hearingOn)}, continues ${fmtDay(CYCLE.hearingContinuesOn)} · Board must adopt by ${fmtDay(CYCLE.adoptBy)}`
+  }
   const hearingPast = new Date(CYCLE.hearingOn + 'T23:59:59') < new Date()
   return hearingPast
     ? `Public hearing held ${fmtDay(CYCLE.hearingOn)} · Board must adopt by ${fmtDay(CYCLE.adoptBy)}`

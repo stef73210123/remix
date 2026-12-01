@@ -34,6 +34,7 @@ export type EventName =
   // --- exploration: how people work the data ---
   | 'search'              // count only, never the query string
   | 'search_result_click' // which kind of site-search result got picked
+  | 'newsletter_subscribe' // monthly-recap signup (props: source)
   | 'filter_apply'
   | 'group_change'
   | 'sort_change'

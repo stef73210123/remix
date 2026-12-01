@@ -537,6 +537,7 @@ export default function MunicipalClient({
                   {town === 'nc' && <a href="#sec-budget">2027 budget</a>}
                   <a href="#sec-elections">Elections</a>
                   <a href="#sec-issues">Issues</a>
+                  {town === 'nc' && <a href="#market">Home values</a>}
                   <a href="#sec-town">Town &amp; schools</a>
                   <a href="#sec-community">Events &amp; news</a>
                 </nav>
@@ -604,7 +605,7 @@ export default function MunicipalClient({
           <div id="sec-town" />
           {board === 'ALL' && town !== 'ALL' && <Demographics muniKey={town} />}
 
-          {/* Home sales & market trends — renders nothing until a Sales Web import lands. */}
+          {/* Home values (State assessment ratios) and, once imported, parcel-level sales. */}
           {board === 'ALL' && town !== 'ALL' && <MarketTrends muniKey={town} />}
 
           {/* School district context — Dashboard tab only. */}

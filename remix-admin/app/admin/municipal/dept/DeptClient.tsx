@@ -108,11 +108,6 @@ export default function DeptClient({ userName }: { userName: string }) {
                 Water &amp; sewer districts
               </div>
               <JurisdictionMap muni={muni} showIssues={false} height={380} simultaneousLayers={['water_dist', 'sewer_dist']} />
-              <div className="muted" style={{ fontSize: 11, marginTop: 8, lineHeight: 1.5, maxWidth: 760 }}>
-                Sewer districts are drawn from the county&rsquo;s own dataset, which doesn&rsquo;t record which
-                town each district sits in — that layer is clipped to the map&rsquo;s view instead of an exact
-                town-line filter, unlike Water Districts.
-              </div>
             </div>
           )}
 

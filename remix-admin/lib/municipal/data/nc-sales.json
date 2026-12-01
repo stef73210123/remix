@@ -2,7 +2,7 @@
   "muniKey": "nc",
   "asOf": null,
   "coveredThrough": null,
-  "levelOfAssessment": 0.0165,
-  "levelOfAssessmentNote": "Implied by the Town's median-home example (assessed $19,800 on a $1.2M home). Replace with the ORPTS final equalization rate for the roll year when confirmed.",
+  "levelOfAssessment": 0.0148,
+  "levelOfAssessmentNote": "NYS residential assessment ratio for rate year 2026 (1.48%), data.ny.gov dataset bsmp-6um6. Update each year.",
   "sales": []
 }

@@ -542,3 +542,11 @@ code {
   border: 1px solid rgba(199, 107, 42, 0.3);
 }
 a.budget-snapshot:hover { border-color: var(--primary); }
+
+/* Board case list (CaseExplorer): fixed height with its own scrollbar. */
+.case-list-scroll {
+  position: relative; /* offsetParent for jump-to-group scrolling */
+  max-height: min(560px, 70vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}

@@ -18,7 +18,7 @@ const RECIPIENTS = [
 /**
  * Contact form lightbox — same visual/interaction shell as Lightbox.tsx and
  * EventLightbox.tsx (dark backdrop, rounded panel, ✕/backdrop/Escape to
- * close). All submissions route to a single inbox (sm@remix.properties);
+ * close). All submissions route to a single inbox (info@opennorthcastle.com);
  * the department/board dropdown is just routing context in the message
  * itself, since OpenNorthCastle is an independent tool, not an official
  * Town channel.
