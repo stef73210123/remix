@@ -37,6 +37,7 @@ import MeetingTimeline, { type TimelineItem } from './MeetingTimeline'
 import MeetingList from './MeetingList'
 import TownBackground from './TownBackground'
 import { BudgetSnapshot } from './budget/Budget2027'
+import ReaderPolls from './ReaderPolls'
 
 
 interface Body {
@@ -535,6 +536,7 @@ export default function MunicipalClient({
                 <nav className="section-jump" aria-label="Jump to section">
                   <a href="#sec-meetings">Meetings</a>
                   {town === 'nc' && <a href="#sec-budget">2027 budget</a>}
+                  {town === 'nc' && <a href="#weigh-in">Weigh in</a>}
                   <a href="#sec-elections">Elections</a>
                   <a href="#sec-issues">Issues</a>
                   {town === 'nc' && <a href="#market">Home values</a>}
@@ -584,6 +586,7 @@ export default function MunicipalClient({
           {/* Timely items right under Meetings: the budget cycle in progress and
               the latest town election. */}
           {board === 'ALL' && town === 'nc' && isOpen && <BudgetSnapshot muni={town} />}
+          {board === 'ALL' && town !== 'ALL' && isOpen && <ReaderPolls muni={town} />}
           {board === 'ALL' && town !== 'ALL' && <div id="sec-elections"><ElectionResults muniKey={town} /></div>}
 
           {/* Consolidated per-board sentiment spectrums — Dashboard tab only. */}

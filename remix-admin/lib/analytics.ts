@@ -35,6 +35,7 @@ export type EventName =
   | 'search'              // count only, never the query string
   | 'search_result_click' // which kind of site-search result got picked
   | 'newsletter_subscribe' // monthly-recap signup (props: source)
+  | 'poll_vote'           // a reader-poll vote was cast (props: poll — never which way)
   | 'filter_apply'
   | 'group_change'
   | 'sort_change'
