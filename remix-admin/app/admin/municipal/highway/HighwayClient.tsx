@@ -94,8 +94,7 @@ function RoadMilesChart({ miles }: { miles: Record<string, number> }) {
         </div>
       )}
       <div className="muted" style={{ fontSize: 10.5, marginTop: 12 }}>
-        Straight-line distance summed from the same public road data as the map above, within its current view —
-        an estimate, not the Town's official mileage inventory.
+        Estimate from public road data in the map&apos;s current view — not the Town&apos;s official mileage.
       </div>
     </div>
   )
@@ -142,10 +141,6 @@ export default function HighwayClient({ userName }: { userName: string }) {
 
       <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap', margin: '0 0 12px' }}>
         <h2 style={{ fontSize: 16, margin: 0 }}>Roads by jurisdiction</h2>
-        <span className="muted" style={{ fontSize: 12.5 }}>
-          Who maintains a road determines who to call about it — private roads and driveways are the owner's
-          responsibility, not the Town's.
-        </span>
       </div>
       {muni && (
         <JurisdictionMap
@@ -159,11 +154,7 @@ export default function HighwayClient({ userName }: { userName: string }) {
         />
       )}
       <p className="muted" style={{ fontSize: 11.5, marginTop: 8, marginBottom: 26 }}>
-        Categorized automatically from public road data — a best-effort read, not the Town's official jurisdiction
-        map. Federal and county classes will read empty in areas with none of that road type nearby. Public parking
-        pins cover downtown Armonk's Town-owned lots, Main Street's on-street spaces, and the Armonk Square
-        shopping-center lot, per the Town's Nelson\Nygaard parking study and the parking district work that
-        followed — not every lot's exact space count is published by the Town.
+        Categorized automatically from public road data — not the Town&apos;s official jurisdiction map.
       </p>
 
       <RoadMilesChart miles={roadMiles} />

@@ -134,10 +134,7 @@ export function BondSimulator() {
       </div>
 
       <div className="muted" style={{ fontSize: 11, marginTop: 14, lineHeight: 1.5 }}>
-        Estimate only. Assumes the project is entirely financed with a level-payment general-obligation bond, and
-        that the new debt service is layered onto the townwide tax levy and shared across taxpayers the same way
-        the existing levy is today. Actual bond structuring, market interest rates, and how a specific project's
-        cost is allocated may differ.
+        Estimate only — assumes a level-payment bond spread across the townwide levy.
       </div>
 
       <div style={{ marginTop: 14, borderTop: '1px solid var(--border)', paddingTop: 10 }}>

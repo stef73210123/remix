@@ -256,10 +256,6 @@ export default function CaseProfile({
                 )
               })}
             </div>
-            <div className="muted" style={{ fontSize: 10.5, marginTop: 12, lineHeight: 1.5, maxWidth: 680 }}>
-              Document links open the whole agenda packet or minutes for that meeting — the Town
-              publishes one file per meeting rather than one per submittal.
-            </div>
           </section>
         </div>
       </div>

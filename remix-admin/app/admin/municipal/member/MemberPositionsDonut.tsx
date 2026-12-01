@@ -120,10 +120,7 @@ export default function MemberPositionsDonut({ profile }: { profile: MemberProfi
 
       {mode === 'vote' && (
         <div className="muted" style={{ fontSize: 11, marginBottom: 12, lineHeight: 1.5, maxWidth: 560 }}>
-          {recordedVotes} of {total} remarks have an actual vote (aye, no, abstain or recusal) spoken aloud in the
-          recording. Most items are decided by voice vote or by consensus, with no name-by-name roll call read into
-          the record, so &ldquo;Not recorded&rdquo; is the usual outcome here — it does not mean the member was absent
-          or silent. The Town&apos;s minutes are the place to look up how a vote was formally recorded.
+          {recordedVotes} of {total} have a vote spoken aloud. &ldquo;Not recorded&rdquo; usually means a voice vote — check the Town&apos;s minutes.
         </div>
       )}
 

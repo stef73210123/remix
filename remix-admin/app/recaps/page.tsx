@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { isOpen } from '@/lib/flavor'
-import { NewsletterIndex } from '@/app/admin/municipal/newsletter/NewsletterViews'
+import RecapsArchive from '@/app/admin/municipal/newsletter/NewsletterViews'
 
 export const metadata: Metadata = {
   title: 'Monthly recaps · OpenNorthCastle',
@@ -11,5 +11,5 @@ export const metadata: Metadata = {
 /** Public archive of the monthly recap emails (OpenNorthCastle only). */
 export default function RecapsPage() {
   if (!isOpen) notFound()
-  return <NewsletterIndex />
+  return <RecapsArchive />
 }

@@ -22,11 +22,11 @@ const COLLAPSED = 5
 export default function DeptTimeline({
   muni,
   deptKey,
-  label,
 }: {
   muni: string
   deptKey: string
-  label: string
+  /** Department name; accepted for callers, not currently shown. */
+  label?: string
 }) {
   const [entries, setEntries] = useState<StaffTimelineEntry[] | null>(null)
   const [expanded, setExpanded] = useState(false)
@@ -58,11 +58,7 @@ export default function DeptTimeline({
         At the podium
         <span style={{ textTransform: 'none', letterSpacing: 0 }}> · {entries.length}</span>
       </div>
-      <div className="muted" style={{ fontSize: 11.5, lineHeight: 1.5, marginBottom: 14, maxWidth: 700 }}>
-        Every time {people.length === 1 ? people[0] : `${label} staff`} spoke at a public meeting,
-        newest first — {span}. Drawn from the meeting transcripts; each entry links back to the
-        meeting it came from.
-      </div>
+      <div className="muted" style={{ fontSize: 11.5, lineHeight: 1.5, marginBottom: 14 }}>{span}</div>
 
       <div style={{ display: 'flex', flexDirection: 'column' }}>
         {visible.map((e, i) => (

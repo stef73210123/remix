@@ -48,11 +48,7 @@ export default function RecreationStats({ muni }: { muni: string }) {
         Programmes &amp; facilities
         <span style={{ textTransform: 'none', letterSpacing: 0 }}> · {meta.firstYear}–{meta.lastYear}</span>
       </div>
-      <div className="muted" style={{ fontSize: 11.5, lineHeight: 1.5, marginBottom: 14, maxWidth: 700 }}>
-        Every recreation section the Town ran and every facility booking it took, from the
-        department&apos;s own records. Section-level only — the released reports carry no
-        registrant names.
-      </div>
+      <div style={{ height: 10 }} />
 
       <div style={{ display: 'flex', gap: 22, flexWrap: 'wrap', marginBottom: 16 }}>
         <Stat value={summary.totalSections.toLocaleString()} label="sections run" />
@@ -80,9 +76,7 @@ export default function RecreationStats({ muni }: { muni: string }) {
       </div>
 
       <div className="muted" style={{ fontSize: 10.5, lineHeight: 1.5, marginTop: 14, maxWidth: 720 }}>
-        Released under FOIL request 26-580. {meta.partialYear} is a partial year and is excluded
-        from the totals above. A section counts as under-enrolled when it ran below the minimum the
-        department set for it.
+        Released under FOIL request 26-580. {meta.partialYear} is a partial year, excluded from totals.
       </div>
     </div>
   )

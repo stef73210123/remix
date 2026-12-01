@@ -414,19 +414,94 @@ html[data-flavor='opennorthcastle'] body {
 }
 
 /* ── Recap archive (/recaps) ─────────────────────────────────────────────── */
-.nl-card {
-  display: block;
-  padding: 16px;
-  color: inherit;
-  text-decoration: none;
+.recaps-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
 }
-.nl-card:hover { border-color: var(--primary); }
-.nl-article { max-width: 680px; }
+.recaps-aside {
+  position: sticky;
+  top: var(--recaps-top, 140px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.recaps-signup { padding: 14px; }
+.recaps-signup .subscribe-form .input { flex-basis: 100%; }
+.recaps-signup .subscribe-form .btn { width: 100%; justify-content: center; }
+.recaps-months {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-left: 2px solid var(--border);
+}
+.recaps-months a {
+  display: block;
+  padding: 7px 12px;
+  margin-left: -2px;
+  border-left: 2px solid transparent;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+}
+.recaps-months a:hover { color: #0b1a8c; }
+.recaps-months a.active {
+  border-left-color: #e02b2b;
+  color: #0b1a8c;
+  font-weight: 700;
+  background: var(--panel-2);
+}
+.recaps-note { font-size: 11.5px; line-height: 1.5; margin: 0; }
+.recaps-issues { min-width: 0; }
+.recaps-issues > .nl-article + .nl-article {
+  border-top: 3px solid #0b1a8c;
+  margin-top: 40px;
+  padding-top: 28px;
+}
+.nl-article { max-width: 720px; scroll-margin-top: var(--recaps-top, 140px); }
 .nl-title {
   font-size: 28px;
   line-height: 1.2;
-  margin: 10px 0 4px;
+  margin: 0 0 4px;
   color: #0b1a8c;
+}
+/* Phones/tablets: stack. Signup first, then a sticky row of month chips. */
+@media (max-width: 860px) {
+  .recaps-layout { grid-template-columns: 1fr; gap: 18px; }
+  /* display: contents lifts the month row into the grid so it can stay
+     sticky while the issues scroll past, not just within the sidebar. */
+  .recaps-aside { display: contents; }
+  .recaps-signup { order: 0; }
+  .recaps-signup .subscribe-form .input { flex-basis: auto; }
+  .recaps-signup .subscribe-form .btn { width: auto; }
+  .recaps-months {
+    position: sticky;
+    align-self: start;
+    top: var(--recaps-top, 120px);
+    z-index: 5;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 6px;
+    border-left: none;
+    padding: 6px 0;
+    background: rgba(251, 250, 246, 0.95);
+    scrollbar-width: none;
+  }
+  .recaps-months::-webkit-scrollbar { display: none; }
+  .recaps-months a {
+    flex-shrink: 0;
+    margin-left: 0;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 13px;
+    background: var(--panel);
+  }
+  .recaps-months a.active { border-color: #0b1a8c; background: #0b1a8c; color: #fff; }
+  .recaps-note { display: none; }
+  /* Leave room for the sticky month row when jumping to an issue. */
+  .nl-article { scroll-margin-top: calc(var(--recaps-top, 120px) + 56px); }
 }
 .nl-summary {
   background: #0b1a8c;

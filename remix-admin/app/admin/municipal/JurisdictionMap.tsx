@@ -1188,7 +1188,7 @@ function BasemapToggle({ mode, onToggle }: { mode: 'light' | 'hybrid'; onToggle:
       type="button"
       onClick={onToggle}
       title={mode === 'light' ? 'Switch to satellite imagery' : 'Switch to light map'}
-      style={{ ...pillStyle, position: 'absolute', bottom: 10, left: 10, zIndex: 1200 }}
+      style={{ ...pillStyle, position: 'absolute', bottom: 10, left: 10, zIndex: 1100 }}
     >
       {mode === 'light' ? <>🛰 Satellite</> : <>🗺 Map</>}
     </button>
@@ -1208,7 +1208,7 @@ function FullscreenButton({ isFullscreen, onToggle }: { isFullscreen: boolean; o
       aria-label={isFullscreen ? 'Exit fullscreen' : 'View fullscreen'}
       title={isFullscreen ? 'Exit fullscreen' : 'View fullscreen'}
       style={{
-        ...pillStyle, position: 'absolute', bottom: 10, right: 10, zIndex: 1200,
+        ...pillStyle, position: 'absolute', bottom: 10, right: 10, zIndex: 1100,
         width: 34, height: 34, padding: 0, justifyContent: 'center', fontSize: 16,
       }}
     >
