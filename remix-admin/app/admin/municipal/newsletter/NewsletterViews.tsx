@@ -21,13 +21,6 @@ function IssueContent({ issue }: { issue: NewsletterIssue }) {
       <h2 className="nl-title">{issue.title}</h2>
       <div className="muted" style={{ fontSize: 13.5, marginBottom: 16 }}>Sent {fmtSent(issue.sentOn)}</div>
 
-      {issue.corrections && issue.corrections.length > 0 && (
-        <div className="nl-corrections">
-          <strong>Corrections since this was sent</strong>
-          <ul>{issue.corrections.map((c, i) => <li key={i}><Inline text={c} /></li>)}</ul>
-        </div>
-      )}
-
       <div className="nl-summary">
         <div className="nl-summary-kicker">The 30-second version</div>
         <ul>{issue.summary.map((s, i) => <li key={i}><Inline text={s} /></li>)}</ul>
@@ -45,6 +38,13 @@ function IssueContent({ issue }: { issue: NewsletterIssue }) {
       )}
 
       <NewsletterBody markdown={issue.body} />
+
+      {issue.corrections && issue.corrections.length > 0 && (
+        <div className="nl-corrections">
+          <strong>Corrections</strong>
+          <ul>{issue.corrections.map((c, i) => <li key={i}><Inline text={c} /></li>)}</ul>
+        </div>
+      )}
     </article>
   )
 }
