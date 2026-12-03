@@ -2,7 +2,8 @@
  * Archive of the OpenNorthCastle monthly recap emails.
  *
  * Each issue is the email as sent, re-published as a web page. When adding one:
- *   - Copy the text as sent. Don't rewrite it; corrections go in `corrections`.
+ *   - Copy the text as sent. If a fact turns out wrong, fix it in the body and
+ *     log the fix in `corrections` (shown below the issue).
  *   - Resolve every link to its real destination. Never paste the email
  *     platform's click-tracking redirect, the open-tracking pixel, the
  *     "view in browser" mirror link, or the unsubscribe link (that one is tied
@@ -42,7 +43,7 @@ export interface NewsletterIssue {
   /** "By the numbers" strip. */
   stats: NewsletterStat[]
   body: string
-  /** Errors found after sending, shown at the top of the archived copy. */
+  /** Errors fixed after sending, listed below the archived copy. */
   corrections?: string[]
 }
 
@@ -61,7 +62,7 @@ const ISSUES: NewsletterIssue[] = [
       '6 Sterling Rd: the ZBA granted a variance 3–0, then the Planning Board found a second size issue.',
     ],
     corrections: [
-      'The Planning Board’s first December meeting is **Mon, Dec 7**, not Dec 14 ([agenda](https://northcastleny.portal.civicclerk.com/event/2080/files)). Its agenda doesn’t list 6 Sterling Rd, 636 North Broadway or 160 Lafayette Ave.',
+      'Dec 3: the Dec 1 email listed the Planning Board’s first December meeting as Dec 14 and said 6 Sterling Rd, 636 North Broadway and 160 Lafayette Ave may return. The meeting is Mon, Dec 7 ([agenda](https://northcastleny.portal.civicclerk.com/event/2080/files)), and its agenda doesn’t list those three. Fixed above.',
     ],
     stats: [
       { value: '+5.71%', label: 'townwide tax rate', accent: true },
@@ -129,13 +130,13 @@ Special meeting: sports complex scoping session. Tell the town what the environm
 Monthly meeting.
 [Agenda →](https://northcastleny.portal.civicclerk.com/event/1941/files)
 
+**Planning Board · Mon, Dec 7, 7:00 p.m. · Town Hall**
+First December meeting. 6 Sterling Rd, 636 North Broadway and 160 Lafayette Ave aren’t on this agenda.
+[Agenda →](https://northcastleny.portal.civicclerk.com/event/2080/files)
+
 **Town Board · Wed, Dec 9, 7:30 p.m. · Town Hall**
 Budget hearing continues, plus the rooster-ban hearing. **You can speak.**
 [Agenda →](https://northcastleny.portal.civicclerk.com/event/2096/files)
-
-**Planning Board · Mon, Dec 14, 7:00 p.m. · Town Hall**
-6 Sterling Rd, 636 North Broadway and 160 Lafayette Ave may return.
-[Agenda →](https://northcastleny.portal.civicclerk.com/event/2080/files)
 
 **Planning Board · Mon, Dec 28, 7:00 p.m. · Town Hall**
 Second December meeting.
