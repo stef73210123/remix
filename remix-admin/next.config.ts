@@ -19,7 +19,40 @@ import path from 'path'
  * ~/Projects/remix/ marketing app, which pulls in an unrelated
  * middleware.ts that references files not in this app.
  */
+const isOpenFlavor = process.env.NEXT_PUBLIC_APP_FLAVOR === 'opennorthcastle'
+
+/**
+ * Short public links for the OpenNorthCastle site (used by the email recaps), e.g.
+ *   /case/planning/6-sterling-road-south   → that case's profile on the board page
+ *   /property/636-north-broadway           → the property page
+ *   /meeting/town-board/2026-11-18         → that meeting on the board page
+ *   /board/zba, /budget                    → board page, finance page
+ * Temporary redirects (not rewrites) so the pages read their normal query
+ * params unchanged. Next passes the incoming query string (utm_* tags) through.
+ * Board slugs accept the friendly `town-board` / `townboard` for `town_board`.
+ */
+const BOARD_ALIASES: Record<string, string> = { 'town-board': 'town_board', townboard: 'town_board' }
+async function openRedirects() {
+  const out: { source: string; destination: string; permanent: boolean }[] = []
+  for (const [alias, key] of Object.entries(BOARD_ALIASES)) {
+    out.push(
+      { source: `/case/${alias}/:id`, destination: `/admin/municipal/board?muni=nc&body=${key}&case=:id`, permanent: false },
+      { source: `/meeting/${alias}/:date`, destination: `/admin/municipal/board?muni=nc&body=${key}&date=:date`, permanent: false },
+      { source: `/board/${alias}`, destination: `/admin/municipal/board?muni=nc&body=${key}`, permanent: false },
+    )
+  }
+  out.push(
+    { source: '/case/:body/:id', destination: '/admin/municipal/board?muni=nc&body=:body&case=:id', permanent: false },
+    { source: '/meeting/:body/:date', destination: '/admin/municipal/board?muni=nc&body=:body&date=:date', permanent: false },
+    { source: '/board/:body', destination: '/admin/municipal/board?muni=nc&body=:body', permanent: false },
+    { source: '/property/:id', destination: '/admin/municipal/property?muni=nc&id=:id', permanent: false },
+    { source: '/budget', destination: '/admin/municipal/finance?muni=nc', permanent: false },
+  )
+  return out
+}
+
 const nextConfig: NextConfig = {
+  ...(isOpenFlavor ? { redirects: openRedirects } : {}),
   // The dark Remix app is proxied under remixcre.com/admin, so its assets load
   // cross-origin from this app's own Vercel domain. The public OpenNorthCastle
   // deployment is served at its own domain root, so it needs no asset prefix.
