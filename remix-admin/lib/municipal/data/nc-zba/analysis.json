@@ -4,10 +4,10 @@
     "muniKey": "nc",
     "bodyKey": "zba",
     "town": "Town of North Castle",
-    "meetings": 46,
-    "cases": 126,
+    "meetings": 47,
+    "cases": 127,
     "themes": 8,
-    "memberPositions": 361,
+    "memberPositions": 364,
     "roster": [
       "Ray Rodriguez",
       "Ed Lashins",
@@ -300,14 +300,20 @@
       "cases": 3,
       "avgSentiment": 0.4,
       "attributionCoverage": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "cases": 1,
+      "avgSentiment": 0.2,
+      "attributionCoverage": "partial"
     }
   ],
   "themes": [
     {
       "theme": "Land use, zoning & special permits",
-      "meetings": 40,
-      "avgSentiment": 0.467,
-      "avgSalience": 0.71,
+      "meetings": 41,
+      "avgSentiment": 0.459,
+      "avgSalience": 0.717,
       "timeline": [
         {
           "date": "2022-01-06",
@@ -507,6 +513,11 @@
         {
           "date": "2026-09-03",
           "sentiment": 0.4,
+          "salience": 1.0
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": 0.1,
           "salience": 1.0
         }
       ]
@@ -784,9 +795,9 @@
     },
     {
       "theme": "Environment & conservation",
-      "meetings": 11,
-      "avgSentiment": 0.173,
-      "avgSalience": 0.409,
+      "meetings": 12,
+      "avgSentiment": 0.15,
+      "avgSalience": 0.4,
       "timeline": [
         {
           "date": "2022-08-04",
@@ -842,6 +853,11 @@
           "date": "2026-08-06",
           "sentiment": 0.4,
           "salience": 0.4
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": -0.1,
+          "salience": 0.3
         }
       ]
     },
@@ -956,13 +972,18 @@
     },
     {
       "theme": "Budget, taxes & finance",
-      "meetings": 1,
-      "avgSentiment": 0.2,
+      "meetings": 2,
+      "avgSentiment": 0.25,
       "avgSalience": 0.35,
       "timeline": [
         {
           "date": "2026-09-03",
           "sentiment": 0.2,
+          "salience": 0.35
+        },
+        {
+          "date": "2026-12-03",
+          "sentiment": 0.3,
           "salience": 0.35
         }
       ]
@@ -5141,22 +5162,54 @@
           "summary": "The roughly 3,500-square-foot building on a 0.2-acre CB-A-2 corner lot at Main and Kent, formerly Cherry Blossom market, has seven on-site spaces. Converting retail to a 66-seat daytime cafe (open about 6 a.m. to 4 p.m., heavy takeout and DoorDash, no alcohol) requires a change-of-use site plan from the Planning Board, which cannot act until parking relief is granted. Under the greater-of rule the cafe needs 47 spaces (1 per 75 sq ft of gross floor area) versus 22 by seat count, so the applicant sought a 40-space variance. Counsel argued: (1) the 1-per-75 standard has no rationale because it counts freezers, bathrooms and back-of-house space; (2) the Town Board in June approved a Main Street parking district (about 15 west-side properties) now awaiting State Comptroller approval, expected in three to four months, and once it is in effect members are deemed to meet their parking requirements, making this a temporary \"bridge\" variance; (3) the district adds roughly 15\u201316 spaces through restriping and will impose 1\u20132-hour limits up front, with owners and employees pushed to the Verizon lot; (4) the town's parking study showed 70\u201385% peak occupancy behind the west side of Main Street. The owner of Make Believe Books, which is moving next door to 381 Main Street, spoke in support, saying two months of time-stamped photos never showed the rear lots near 75% full. Alex Bacon, a former ARB chairman, said the use felt \"too much\". He argued that 10 a.m.\u20134 p.m. is the hamlet's peak, not an off-peak, and asked for numbers showing how 66 seats fit the parking district's map, plan and report. He also raised spillover onto neighbors' front spaces and DoorDash double-parking. Kristen Wilson, attorney for a neighboring property owner who submitted a letter that afternoon, called the request substantial and self-created. She asked about the prior tenant's approvals and called summer photo surveys unrepresentative. She urged the board to pause until the district's rules are known and to consider fewer seats. Board members questioned the hours, seating, delivery traffic and the timing of the district. The chairman agreed parking should track seats rather than square footage and asked about reducing seats, though counsel noted the square-footage figure would still govern. Other members stressed supporting established businesses and the tax base, and one complained about receiving the objection letter at the last minute. Offered the option of waiting for a full board, the applicant chose to proceed. The variance was granted by the three members voting. A member asked the operator to pull seats if parking becomes a problem, and the operator agreed to work with the town."
         }
       ]
+    },
+    {
+      "id": "22-school-street-armonk",
+      "name": "22 School Street \u2014 Seven Area Variances for a Two-Lot Subdivision (Positive Recommendation to the Planning Board)",
+      "address": "22 School Street, Armonk (tax lot 34)",
+      "applicationType": "area variances (subdivision) / recommendation to Planning Board",
+      "applicant": "Owner identified as \"Nick Gangly\" (as rendered); presented by \"Joseph Daniel\" (as rendered), a long-time Armonk resident and builder, with an engineer from the office of engineer of record \"Greg Hachapoli\" (as rendered)",
+      "themes": [
+        "Budget, taxes & finance",
+        "Environment & conservation",
+        "Land use, zoning & special permits"
+      ],
+      "appearances": 1,
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "lastStatus": "positive recommendation sent to the Planning Board on a 3\u20131 roll call; variances not yet granted, pending the Planning Board's SEQRA determination as lead agency",
+      "avgSentiment": 0.2,
+      "trajectory": [
+        {
+          "date": "2026-12-03",
+          "sentiment": 0.2,
+          "status": "positive recommendation sent to the Planning Board on a 3\u20131 roll call; variances not yet granted, pending the Planning Board's SEQRA determination as lead agency"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "status": "positive recommendation sent to the Planning Board on a 3\u20131 roll call; variances not yet granted, pending the Planning Board's SEQRA determination as lead agency",
+          "sentiment": 0.2,
+          "summary": "The applicant wants to split the lot, which now holds a roughly 1,000-square-foot rented cottage with a two-car garage, into two 50-by-150-foot lots (7,500 square feet each) and build two new houses of about 3,000 square feet on two floors. The applicant's team described them as relatively affordable housing for young families, and said they would raise taxes from about $8,000 to perhaps $50,000\u2013$60,000. The property is zoned R-10. The applicant needs seven variances, which it described as layered on one another. It also wants to build to R-5 side-yard setbacks, because R-10 setbacks would leave only a 20-foot-wide house on a 50-foot lot; the side-yard relief for the second lot cannot be sought until that lot exists and a house is designed. A plot plan showed many neighbouring School Street properties as nonconforming (by frontage, area or multifamily use), with several 48\u201350-foot lots and shared driveways. The applicant said the street \"feels like R5\" and that it must have been up-zoned at some point. A neighbour to the rear had offered to sell 50 more feet, which would make the lots about 10,000 square feet but still 50 feet wide. That land is mostly wet, and the applicant was reluctant because it would add a lot line adjustment and other downstream steps. Board members asked whether the white fence encroaches on 24 School Street (the applicant said it is entirely on 22), about lot widths up and down the street, the likely sale prices, and the pond and wetlands to the rear; one member warned that a wetlands issue would bring the applicant back for more relief. The presiding member ran through the five factors. The applicant conceded the hardship is self-created and said \"this is not a hardship case\". The presiding member summed up \"three that are kind of against what we look for\" and two that are acceptable. Board counsel said the board could not vote on the variances themselves because the subdivision is a Type I action and the Planning Board, as SEQRA lead agency, must first issue its determination. The board could send a recommendation back or deny the application. A member moved a positive recommendation and another seconded (neither identified). The roll call was 3\u20131. The applicant can return to finalise the variances after the Planning Board's SEQRA determination, and no re-notice is needed."
+        }
+      ]
     }
   ],
   "members": [
     {
       "member": "Robert Greer",
-      "totalPositions": 85,
-      "avgSentiment": 0.506,
+      "totalPositions": 86,
+      "avgSentiment": 0.505,
       "confidenceMix": {
-        "high": 61,
+        "high": 62,
         "medium": 17,
         "low": 7
       },
       "byTheme": [
         {
           "theme": "Other",
-          "count": 42,
+          "count": 43,
           "avgSentiment": 0.407
         },
         {
@@ -5585,6 +5638,11 @@
           "caseId": "379-main-street",
           "count": 1,
           "avgSentiment": 0.7
+        },
+        {
+          "caseId": "22-school-street-armonk",
+          "count": 1,
+          "avgSentiment": 0.4
         }
       ],
       "evidence": [
@@ -6616,6 +6674,18 @@
           ],
           "evidence": "Questioned why nothing had been built in three years despite a housing shortage (\"I just don't get it\") and asked about the gap in property-tax payments. Another member then said \"as Bob had mentioned, nothing has happened in the last couple of years\". Voted yes on roll call.",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-03",
+          "case": "22 School Street \u2014 Seven Area Variances for a Two-Lot Subdivision (Positive Recommendation to the Planning Board)",
+          "caseId": "22-school-street-armonk",
+          "stance": "voted yes on the positive recommendation to the Planning Board",
+          "score": 0.4,
+          "themes": [
+            "Other"
+          ],
+          "evidence": "Roll call: \"Bob Greer. Yes.\" (00:24:47). Asked \"So Bob, do you have any more questions?\", he answered \"I don't\" (00:17:27\u201300:17:30).",
+          "confidence": "high"
         }
       ]
     },
@@ -8721,23 +8791,23 @@
     },
     {
       "member": "Ray Rodriguez",
-      "totalPositions": 50,
-      "avgSentiment": 0.452,
+      "totalPositions": 51,
+      "avgSentiment": 0.435,
       "confidenceMix": {
         "high": 22,
-        "medium": 25,
+        "medium": 26,
         "low": 3
       },
       "byTheme": [
         {
           "theme": "Other",
-          "count": 38,
-          "avgSentiment": 0.426
+          "count": 39,
+          "avgSentiment": 0.405
         },
         {
           "theme": "Land use, zoning & special permits",
-          "count": 20,
-          "avgSentiment": 0.505
+          "count": 21,
+          "avgSentiment": 0.462
         },
         {
           "theme": "Environment & conservation",
@@ -8990,6 +9060,11 @@
           "caseId": "379-main-street",
           "count": 1,
           "avgSentiment": 0.4
+        },
+        {
+          "caseId": "22-school-street-armonk",
+          "count": 1,
+          "avgSentiment": -0.4
         }
       ],
       "evidence": [
@@ -9611,6 +9686,19 @@
             "Other"
           ],
           "evidence": "Presided. Asked counsel to opine on whether this was a new application, ran the public hearing, and asked counsel to walk through the variance criteria for the resolution. Voted yes on roll call.",
+          "confidence": "medium"
+        },
+        {
+          "date": "2026-12-03",
+          "case": "22 School Street \u2014 Seven Area Variances for a Two-Lot Subdivision (Positive Recommendation to the Planning Board)",
+          "caseId": "22-school-street-armonk",
+          "stance": "skeptical; found three of the five area-variance factors weighed against the application and voted no",
+          "score": -0.4,
+          "themes": [
+            "Land use, zoning & special permits",
+            "Other"
+          ],
+          "evidence": "Presiding voice (opens the meeting, asks \"Lori, can we start with roll call please?\", and calls on \"John\", \"Bob\" and \"Ed\" for questions). It led the five-factor walk-through (00:16:01\u201300:17:24) and said \"What I'm here is we have three that are kind of against what we look for. We got two that are okay.\" The roll call then reads \"Ray Rodriguez. No.\" (00:24:47). The vote is credited at medium confidence because it rests on a single ASR word.",
           "confidence": "medium"
         }
       ]
@@ -10425,10 +10513,10 @@
     },
     {
       "member": "Ed Lashins",
-      "totalPositions": 32,
-      "avgSentiment": 0.203,
+      "totalPositions": 33,
+      "avgSentiment": 0.209,
       "confidenceMix": {
-        "high": 20,
+        "high": 21,
         "medium": 9,
         "low": 3
       },
@@ -10440,8 +10528,8 @@
         },
         {
           "theme": "Other",
-          "count": 14,
-          "avgSentiment": -0.014
+          "count": 15,
+          "avgSentiment": 0.013
         },
         {
           "theme": "Environment & conservation",
@@ -10617,6 +10705,11 @@
         },
         {
           "caseId": "45-bedford-road-armonk-ny",
+          "count": 1,
+          "avgSentiment": 0.4
+        },
+        {
+          "caseId": "22-school-street-armonk",
           "count": 1,
           "avgSentiment": 0.4
         }
@@ -11013,6 +11106,18 @@
           ],
           "evidence": "Pressed for any grant to be tied specifically to the 2023-approved plan, so a changed site plan could not be grandfathered under the variances. A resident later said \"Ed's brought them up\" in reference to the plan issue. Voted yes on roll call.",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-03",
+          "case": "22 School Street \u2014 Seven Area Variances for a Two-Lot Subdivision (Positive Recommendation to the Planning Board)",
+          "caseId": "22-school-street-armonk",
+          "stance": "voted yes on the positive recommendation to the Planning Board",
+          "score": 0.4,
+          "themes": [
+            "Other"
+          ],
+          "evidence": "Roll call: \"Ed Lassians.\" / \"Yes.\" (00:24:45\u201300:24:47). Asked by the chair whether he had questions (\"Ed?\"), he answered \"No\" (00:17:32).",
+          "confidence": "high"
         }
       ]
     },
@@ -19854,6 +19959,111 @@
       ],
       "attributionCoverage": "partial",
       "attributionNote": "The recording has no speaker labels. Member positions rest mainly on the roll-call votes. They are supplemented where a member was addressed or referred to by name: \"Bob\" (Greer) on 379 Main Street and 45 Bedford Road, \"Ed\" (Lashins) on 45 Bedford Road, \"John\" (Stipo) on both contested items, and \"you, Chairman\" (Rodriguez) for the seat-reduction suggestion. Those remark-level attributions are medium confidence. The motions and seconds on 379 Main Street and 45 Bedford Road were not made by identifiable members and are left unattributed. The 379 Main Street recusal is assigned to Ed Lashins by elimination (the chair said one member was recused and one absent, and Lashins is the only member present at roll call but not polled), not by name. Scott Stopnik has no positions; he appears to have been absent all evening. ASR manglings resolved: \"Ed Lations\"/\"Ed Lassians\"/\"Ed Laskins\" = Ed Lashins; \"Scott Stopnick\" = Scott Stopnik; \"John Steepo\"/\"John Seeple\" = John Stipo; \"Bonkrier\" = Bob Greer; \"Corey Salomer\"/\"Mr. Solomon\" from \"Zarinen Stuymans\" = Zarin & Steinmetz counsel (surname unclear in the recording) of Zarin & Steinmetz (spelling per earlier entries); \"Jeff Bus\"/\"Smith Bus and Jacobs\" = Jeff Buss of Smith, Buss & Jacobs; \"Armancun\"/\"Armunk\"/\"Armock\" = Armonk; \"CBA-2\" = CB-A-2 district; \"Mary\" = board counsel, taken to be Town Counsel Mary Desmond per the README (surname not spoken). Left as heard because they could not be confidently reconstructed: the porch builder's name and firm (\"Norm Yance,\" \"Westchester Majula Construction\"); the bookstore owner's surname (\"Tippolsky\"); the Bobo's owner (\"Glenn Bernardi\"); the objector (\"Mike Ferrari\"); and the resident \"Mr. Wood\". These are unverified machine transcripts, not official minutes."
+    },
+    {
+      "date": "2026-12-03",
+      "meetingSummary": "A short meeting (about 00:01:41 to 00:26:26) with a single application: a proposal to subdivide 22 School Street in Armonk into two 50-foot-wide lots and build two new houses, which needs seven layered area variances. The roll call captured \"here\" for Ed Lashins, Robert Greer, John Stipo and Ray Rodriguez. Scott Stopnik's name was read with no response captured. The prior minutes were moved and seconded by voices that are not identified. The applicant's team said the existing cottage pays about $8,000 a year in taxes, against an estimated $50,000\u2013$60,000 for two new houses of about 3,000 square feet each. They showed a plot plan on which many neighbouring lots are nonconforming, and argued that their side of School Street is zoned R-10 although it looks and functions like the R-5 side across the street. The presiding member (the chair, Ray Rodriguez) walked the applicant through the five area-variance factors. The applicant conceded the hardship is self-created and that the request is \"seven variances tacked on top of each other\". Wetlands near a pond behind the lots were raised as a likely future issue. Board counsel (addressed as \"Mary\") advised that the board could not grant the variances that night: the subdivision is a Type I action and the Planning Board, as SEQRA lead agency, must first make its determination. The board could only send a recommendation back to the Planning Board or deny the application. On a roll call the board voted 3\u20131 to send a positive recommendation to the Planning Board. The applicant is to return to the ZBA to finalise the variances after the Planning Board's SEQRA determination, without re-noticing.",
+      "durationNote": "The audio file is about 26.5 minutes long (1,593 seconds); the transcript runs from 00:01:41 to 00:26:26. Roll call captured \"here\" for Ed Lashins (\"Ed Lassians\"), Robert Greer, John Stipo (\"John Steepo\") and Ray Rodriguez. Scott Stopnik's name was read with no answer captured, and he was not called on the vote, so he appears to have been absent. On the recommendation vote, \"Ed Lassians. Yes.\" is followed by an unnamed \"Yes.\", then \"Bob Greer. Yes.\" and \"Ray Rodriguez. No.\", and a voice said \"We have three.\" The unnamed yes is not credited to anyone.",
+      "cases": [
+        {
+          "id": "22-school-street-two-lot-subdivision-variances",
+          "name": "22 School Street \u2014 Seven Area Variances for a Two-Lot Subdivision (Positive Recommendation to the Planning Board)",
+          "address": "22 School Street, Armonk (tax lot 34)",
+          "applicationType": "area variances (subdivision) / recommendation to Planning Board",
+          "applicant": "Owner identified as \"Nick Gangly\" (as rendered); presented by \"Joseph Daniel\" (as rendered), a long-time Armonk resident and builder, with an engineer from the office of engineer of record \"Greg Hachapoli\" (as rendered)",
+          "status": "positive recommendation sent to the Planning Board on a 3\u20131 roll call; variances not yet granted, pending the Planning Board's SEQRA determination as lead agency",
+          "summary": "The applicant wants to split the lot, which now holds a roughly 1,000-square-foot rented cottage with a two-car garage, into two 50-by-150-foot lots (7,500 square feet each) and build two new houses of about 3,000 square feet on two floors. The applicant's team described them as relatively affordable housing for young families, and said they would raise taxes from about $8,000 to perhaps $50,000\u2013$60,000. The property is zoned R-10. The applicant needs seven variances, which it described as layered on one another. It also wants to build to R-5 side-yard setbacks, because R-10 setbacks would leave only a 20-foot-wide house on a 50-foot lot; the side-yard relief for the second lot cannot be sought until that lot exists and a house is designed. A plot plan showed many neighbouring School Street properties as nonconforming (by frontage, area or multifamily use), with several 48\u201350-foot lots and shared driveways. The applicant said the street \"feels like R5\" and that it must have been up-zoned at some point. A neighbour to the rear had offered to sell 50 more feet, which would make the lots about 10,000 square feet but still 50 feet wide. That land is mostly wet, and the applicant was reluctant because it would add a lot line adjustment and other downstream steps. Board members asked whether the white fence encroaches on 24 School Street (the applicant said it is entirely on 22), about lot widths up and down the street, the likely sale prices, and the pond and wetlands to the rear; one member warned that a wetlands issue would bring the applicant back for more relief. The presiding member ran through the five factors. The applicant conceded the hardship is self-created and said \"this is not a hardship case\". The presiding member summed up \"three that are kind of against what we look for\" and two that are acceptable. Board counsel said the board could not vote on the variances themselves because the subdivision is a Type I action and the Planning Board, as SEQRA lead agency, must first issue its determination. The board could send a recommendation back or deny the application. A member moved a positive recommendation and another seconded (neither identified). The roll call was 3\u20131. The applicant can return to finalise the variances after the Planning Board's SEQRA determination, and no re-notice is needed.",
+          "themes": [
+            "Budget, taxes & finance",
+            "Environment & conservation",
+            "Land use, zoning & special permits"
+          ],
+          "overallSentiment": "mixed",
+          "sentimentScore": 0.2,
+          "publicComment": "No members of the public appeared. The applicant said 21 neighbours had been notified; the board noted no one was present to oppose.",
+          "memberPositions": [
+            {
+              "member": "Ray Rodriguez",
+              "stance": "skeptical; found three of the five area-variance factors weighed against the application and voted no",
+              "score": -0.4,
+              "themes": [
+                "five-factor area variance test",
+                "nonconforming lots"
+              ],
+              "evidence": "Presiding voice (opens the meeting, asks \"Lori, can we start with roll call please?\", and calls on \"John\", \"Bob\" and \"Ed\" for questions). It led the five-factor walk-through (00:16:01\u201300:17:24) and said \"What I'm here is we have three that are kind of against what we look for. We got two that are okay.\" The roll call then reads \"Ray Rodriguez. No.\" (00:24:47). The vote is credited at medium confidence because it rests on a single ASR word.",
+              "confidence": "medium"
+            },
+            {
+              "member": "Ed Lashins",
+              "stance": "voted yes on the positive recommendation to the Planning Board",
+              "score": 0.4,
+              "themes": [
+                "recommendation to Planning Board"
+              ],
+              "evidence": "Roll call: \"Ed Lassians.\" / \"Yes.\" (00:24:45\u201300:24:47). Asked by the chair whether he had questions (\"Ed?\"), he answered \"No\" (00:17:32).",
+              "confidence": "high"
+            },
+            {
+              "member": "Robert Greer",
+              "stance": "voted yes on the positive recommendation to the Planning Board",
+              "score": 0.4,
+              "themes": [
+                "recommendation to Planning Board"
+              ],
+              "evidence": "Roll call: \"Bob Greer. Yes.\" (00:24:47). Asked \"So Bob, do you have any more questions?\", he answered \"I don't\" (00:17:27\u201300:17:30).",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "themes": [
+        {
+          "theme": "Land use, zoning & special permits",
+          "salience": 1.0,
+          "sentiment": 0.1,
+          "note": "One application: seven layered area variances to split 22 School Street into two 50-by-150-foot lots in an R-10 zone, with R-5 side yards wanted later. The board voted 3\u20131 to send a positive recommendation to the Planning Board, which must first make its SEQRA determination as lead agency for a Type I subdivision. The question of why this side of School Street is zoned R-10 when many existing lots are R-5-sized came up repeatedly; one voice called a zoning review \"more master planning\" and not the ZBA's job."
+        },
+        {
+          "theme": "Budget, taxes & finance",
+          "salience": 0.35,
+          "sentiment": 0.3,
+          "note": "The applicant's tax argument: about $8,000 a year now against an estimated $50,000\u2013$60,000 from two new houses. One voice at the table said it handles assessments."
+        },
+        {
+          "theme": "Environment & conservation",
+          "salience": 0.3,
+          "sentiment": -0.1,
+          "note": "A pond and wet ground behind the lots. A member warned that a wetlands problem would bring the applicant back for further relief; the applicant said the lots themselves have no wetlands."
+        }
+      ],
+      "staffInput": [
+        {
+          "person": "Lori J. Zawacki",
+          "role": "Board Secretary/Clerk",
+          "summary": "Addressed as \"Lori\". Called the opening roll call and polled the roll-call vote on the recommendation.",
+          "cases": [
+            "22-school-street-two-lot-subdivision-variances"
+          ]
+        },
+        {
+          "person": "Mary Desmond",
+          "role": "Town Counsel / ZBA Counsel",
+          "summary": "Addressed as \"Mary\" (surname not spoken; identified as in earlier ZBA entries). The voice that answered next advised that the board could not vote on the variances because the Planning Board, as SEQRA lead agency for a Type I subdivision, has not made its determination. The board could send a recommendation or deny the application. The same voice said the applicant could come back after the SEQRA determination, possibly without appearing again, and need not re-notice. Credited at medium confidence because the answering voice is not named.",
+          "cases": [
+            "22-school-street-two-lot-subdivision-variances"
+          ]
+        },
+        {
+          "person": "Adam Kaufman",
+          "role": "Town Planner",
+          "summary": "Did not speak. The applicant said \"Adam\" had decided that the side-yard variances for the second lot could not be requested until that lot exists.",
+          "cases": [
+            "22-school-street-two-lot-subdivision-variances"
+          ]
+        }
+      ],
+      "attributionCoverage": "partial",
+      "attributionNote": "This is an unverified machine (ASR) transcript with no speaker labels. It is not the official minutes. The presiding voice is credited to the chair, Ray Rodriguez. It opens the meeting, asks Lori for the roll call, calls on \"John\", \"Bob\" and \"Ed\" by name, and leads the five-factor walk-through. Ed Lashins and Robert Greer are credited from the named roll call. Ray Rodriguez's \"No\" rests on one ASR word after his name and is medium confidence. The \"Yes.\" between Lashins and Greer has no name in the audio and is not credited; John Stipo answered the roll call but is not credited with a vote or a position (he replied \"No, I'm.\" when asked for questions). Scott Stopnik has no positions; no answer to his name was captured. The movers and seconders of the minutes and of the recommendation are not identified. The members who asked about the fence, the pond, lot depth and sale prices, the one who mentioned handling assessments, and the one who said a zoning review is \"more master planning\" are left unattributed. ASR renderings resolved: \"Ed Lassians\" = Ed Lashins; \"John Steepo\" = John Stipo; \"Bob Greer\" = Robert Greer; \"Executive Board of Appeal\" = Zoning Board of Appeals; \"Armont\"/\"almond\" = Armonk; \"CEQRA\"/\"Seacraft\"/\"secret determination\" = SEQRA determination; \"our five\"/\"our 10\" = R-5/R-10. Kept as rendered: \"Joseph Daniel\", \"Nick Gangly\", \"Amu Kepov and Shelley\", \"Greg Hachapoli\", \"Dave Landers\" and \"Donley\"."
     }
   ]
 }

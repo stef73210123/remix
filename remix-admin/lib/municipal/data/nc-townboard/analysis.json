@@ -4,10 +4,10 @@
     "muniKey": "nc",
     "bodyKey": "town_board",
     "town": "Town of North Castle",
-    "meetings": 117,
+    "meetings": 118,
     "cases": 770,
     "themes": 18,
-    "memberPositions": 1617,
+    "memberPositions": 1619,
     "roster": [
       "Joseph Rende",
       "Michael Schiliro",
@@ -726,6 +726,12 @@
       "cases": 15,
       "avgSentiment": 0.177,
       "attributionCoverage": "good"
+    },
+    {
+      "date": "2026-12-02",
+      "cases": 2,
+      "avgSentiment": 0.05,
+      "attributionCoverage": "partial"
     }
   ],
   "themes": [
@@ -1194,9 +1200,9 @@
     },
     {
       "theme": "Land use, zoning & special permits",
-      "meetings": 88,
-      "avgSentiment": 0.206,
-      "avgSalience": 0.338,
+      "meetings": 89,
+      "avgSentiment": 0.199,
+      "avgSalience": 0.345,
       "timeline": [
         {
           "date": "2022-01-12",
@@ -1637,14 +1643,19 @@
           "date": "2026-11-04",
           "sentiment": -0.26,
           "salience": 0.95
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": -0.45,
+          "salience": 1.0
         }
       ]
     },
     {
       "theme": "Budget, taxes & finance",
-      "meetings": 66,
-      "avgSentiment": 0.254,
-      "avgSalience": 0.253,
+      "meetings": 67,
+      "avgSentiment": 0.249,
+      "avgSalience": 0.254,
       "timeline": [
         {
           "date": "2022-01-12",
@@ -1975,14 +1986,19 @@
           "date": "2026-11-18",
           "sentiment": -0.29,
           "salience": 1.0
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": -0.1,
+          "salience": 0.3
         }
       ]
     },
     {
       "theme": "Open government & procedure",
-      "meetings": 58,
-      "avgSentiment": 0.061,
-      "avgSalience": 0.227,
+      "meetings": 59,
+      "avgSentiment": 0.062,
+      "avgSalience": 0.229,
       "timeline": [
         {
           "date": "2022-05-04",
@@ -2273,14 +2289,19 @@
           "date": "2026-11-18",
           "sentiment": -0.14,
           "salience": 0.3
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": 0.1,
+          "salience": 0.35
         }
       ]
     },
     {
       "theme": "Public safety & police",
-      "meetings": 57,
-      "avgSentiment": 0.423,
-      "avgSalience": 0.19,
+      "meetings": 58,
+      "avgSentiment": 0.412,
+      "avgSalience": 0.192,
       "timeline": [
         {
           "date": "2022-02-16",
@@ -2566,6 +2587,284 @@
           "date": "2026-11-18",
           "sentiment": -0.12,
           "salience": 0.3
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": -0.2,
+          "salience": 0.3
+        }
+      ]
+    },
+    {
+      "theme": "Water & sewer districts",
+      "meetings": 53,
+      "avgSentiment": 0.447,
+      "avgSalience": 0.198,
+      "timeline": [
+        {
+          "date": "2022-05-24",
+          "sentiment": 0.1,
+          "salience": 0.4
+        },
+        {
+          "date": "2022-11-30",
+          "sentiment": 0.5,
+          "salience": 0.5
+        },
+        {
+          "date": "2023-10-25",
+          "sentiment": 0.1,
+          "salience": 0.25
+        },
+        {
+          "date": "2023-11-29",
+          "sentiment": 0.1,
+          "salience": 0.2
+        },
+        {
+          "date": "2024-01-10",
+          "sentiment": 0.4,
+          "salience": 0.2
+        },
+        {
+          "date": "2024-01-24",
+          "sentiment": 0.7,
+          "salience": 0.35
+        },
+        {
+          "date": "2024-01-25",
+          "sentiment": 0.8,
+          "salience": 0.22
+        },
+        {
+          "date": "2024-02-14",
+          "sentiment": 0.7,
+          "salience": 0.16
+        },
+        {
+          "date": "2024-03-13",
+          "sentiment": 0.3,
+          "salience": 0.08
+        },
+        {
+          "date": "2024-04-10",
+          "sentiment": 0.3,
+          "salience": 0.04
+        },
+        {
+          "date": "2024-06-12",
+          "sentiment": 0.6,
+          "salience": 0.1
+        },
+        {
+          "date": "2024-06-26",
+          "sentiment": 0.6,
+          "salience": 0.08
+        },
+        {
+          "date": "2024-07-10",
+          "sentiment": 0.6,
+          "salience": 0.04
+        },
+        {
+          "date": "2024-07-24",
+          "sentiment": 0.7,
+          "salience": 0.09
+        },
+        {
+          "date": "2024-08-14",
+          "sentiment": 0.6,
+          "salience": 0.3
+        },
+        {
+          "date": "2024-09-11",
+          "sentiment": 0.3,
+          "salience": 0.5
+        },
+        {
+          "date": "2024-09-25",
+          "sentiment": 0.3,
+          "salience": 0.08
+        },
+        {
+          "date": "2024-10-09",
+          "sentiment": 0.4,
+          "salience": 0.4
+        },
+        {
+          "date": "2024-10-23",
+          "sentiment": 0.3,
+          "salience": 0.5
+        },
+        {
+          "date": "2024-11-20",
+          "sentiment": 0.0,
+          "salience": 0.1
+        },
+        {
+          "date": "2024-12-11",
+          "sentiment": 0.1,
+          "salience": 0.03
+        },
+        {
+          "date": "2025-01-08",
+          "sentiment": 0.4,
+          "salience": 0.07
+        },
+        {
+          "date": "2025-01-22",
+          "sentiment": 0.65,
+          "salience": 0.12
+        },
+        {
+          "date": "2025-02-12",
+          "sentiment": 0.4,
+          "salience": 0.22
+        },
+        {
+          "date": "2025-02-26",
+          "sentiment": 0.5,
+          "salience": 0.05
+        },
+        {
+          "date": "2025-03-12",
+          "sentiment": 0.6,
+          "salience": 0.12
+        },
+        {
+          "date": "2025-04-09",
+          "sentiment": 0.5,
+          "salience": 0.12
+        },
+        {
+          "date": "2025-04-23",
+          "sentiment": 0.4,
+          "salience": 0.2
+        },
+        {
+          "date": "2025-05-14",
+          "sentiment": 0.4,
+          "salience": 0.08
+        },
+        {
+          "date": "2025-05-28",
+          "sentiment": 0.5,
+          "salience": 0.25
+        },
+        {
+          "date": "2025-06-11",
+          "sentiment": 0.6,
+          "salience": 0.08
+        },
+        {
+          "date": "2025-06-25",
+          "sentiment": 0.6,
+          "salience": 0.06
+        },
+        {
+          "date": "2025-07-23",
+          "sentiment": 0.4,
+          "salience": 0.1
+        },
+        {
+          "date": "2025-08-13",
+          "sentiment": 0.3,
+          "salience": 0.14
+        },
+        {
+          "date": "2025-09-10",
+          "sentiment": 0.4,
+          "salience": 0.12
+        },
+        {
+          "date": "2025-09-30",
+          "sentiment": 0.85,
+          "salience": 0.14
+        },
+        {
+          "date": "2025-10-22",
+          "sentiment": 0.6,
+          "salience": 0.12
+        },
+        {
+          "date": "2025-11-12",
+          "sentiment": 0.4,
+          "salience": 0.03
+        },
+        {
+          "date": "2025-11-19",
+          "sentiment": 0.6,
+          "salience": 0.08
+        },
+        {
+          "date": "2025-12-10",
+          "sentiment": 0.45,
+          "salience": 0.09
+        },
+        {
+          "date": "2026-01-14",
+          "sentiment": 0.8,
+          "salience": 0.8
+        },
+        {
+          "date": "2026-02-11",
+          "sentiment": 0.8,
+          "salience": 0.25
+        },
+        {
+          "date": "2026-03-11",
+          "sentiment": 0.55,
+          "salience": 0.13
+        },
+        {
+          "date": "2026-04-22",
+          "sentiment": 0.6,
+          "salience": 0.05
+        },
+        {
+          "date": "2026-05-27",
+          "sentiment": 0.35,
+          "salience": 0.15
+        },
+        {
+          "date": "2026-06-10",
+          "sentiment": 0.5,
+          "salience": 0.04
+        },
+        {
+          "date": "2026-06-24",
+          "sentiment": 0.15,
+          "salience": 0.12
+        },
+        {
+          "date": "2026-07-15",
+          "sentiment": 0.6,
+          "salience": 0.5
+        },
+        {
+          "date": "2026-08-12",
+          "sentiment": 0.4,
+          "salience": 0.45
+        },
+        {
+          "date": "2026-09-09",
+          "sentiment": 0.4,
+          "salience": 0.15
+        },
+        {
+          "date": "2026-10-28",
+          "sentiment": 0.4,
+          "salience": 0.4
+        },
+        {
+          "date": "2026-11-18",
+          "sentiment": 0.4,
+          "salience": 0.25
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": -0.3,
+          "salience": 0.4
         }
       ]
     },
@@ -2834,274 +3133,6 @@
           "date": "2026-11-18",
           "sentiment": -0.23,
           "salience": 0.4
-        }
-      ]
-    },
-    {
-      "theme": "Water & sewer districts",
-      "meetings": 52,
-      "avgSentiment": 0.462,
-      "avgSalience": 0.194,
-      "timeline": [
-        {
-          "date": "2022-05-24",
-          "sentiment": 0.1,
-          "salience": 0.4
-        },
-        {
-          "date": "2022-11-30",
-          "sentiment": 0.5,
-          "salience": 0.5
-        },
-        {
-          "date": "2023-10-25",
-          "sentiment": 0.1,
-          "salience": 0.25
-        },
-        {
-          "date": "2023-11-29",
-          "sentiment": 0.1,
-          "salience": 0.2
-        },
-        {
-          "date": "2024-01-10",
-          "sentiment": 0.4,
-          "salience": 0.2
-        },
-        {
-          "date": "2024-01-24",
-          "sentiment": 0.7,
-          "salience": 0.35
-        },
-        {
-          "date": "2024-01-25",
-          "sentiment": 0.8,
-          "salience": 0.22
-        },
-        {
-          "date": "2024-02-14",
-          "sentiment": 0.7,
-          "salience": 0.16
-        },
-        {
-          "date": "2024-03-13",
-          "sentiment": 0.3,
-          "salience": 0.08
-        },
-        {
-          "date": "2024-04-10",
-          "sentiment": 0.3,
-          "salience": 0.04
-        },
-        {
-          "date": "2024-06-12",
-          "sentiment": 0.6,
-          "salience": 0.1
-        },
-        {
-          "date": "2024-06-26",
-          "sentiment": 0.6,
-          "salience": 0.08
-        },
-        {
-          "date": "2024-07-10",
-          "sentiment": 0.6,
-          "salience": 0.04
-        },
-        {
-          "date": "2024-07-24",
-          "sentiment": 0.7,
-          "salience": 0.09
-        },
-        {
-          "date": "2024-08-14",
-          "sentiment": 0.6,
-          "salience": 0.3
-        },
-        {
-          "date": "2024-09-11",
-          "sentiment": 0.3,
-          "salience": 0.5
-        },
-        {
-          "date": "2024-09-25",
-          "sentiment": 0.3,
-          "salience": 0.08
-        },
-        {
-          "date": "2024-10-09",
-          "sentiment": 0.4,
-          "salience": 0.4
-        },
-        {
-          "date": "2024-10-23",
-          "sentiment": 0.3,
-          "salience": 0.5
-        },
-        {
-          "date": "2024-11-20",
-          "sentiment": 0.0,
-          "salience": 0.1
-        },
-        {
-          "date": "2024-12-11",
-          "sentiment": 0.1,
-          "salience": 0.03
-        },
-        {
-          "date": "2025-01-08",
-          "sentiment": 0.4,
-          "salience": 0.07
-        },
-        {
-          "date": "2025-01-22",
-          "sentiment": 0.65,
-          "salience": 0.12
-        },
-        {
-          "date": "2025-02-12",
-          "sentiment": 0.4,
-          "salience": 0.22
-        },
-        {
-          "date": "2025-02-26",
-          "sentiment": 0.5,
-          "salience": 0.05
-        },
-        {
-          "date": "2025-03-12",
-          "sentiment": 0.6,
-          "salience": 0.12
-        },
-        {
-          "date": "2025-04-09",
-          "sentiment": 0.5,
-          "salience": 0.12
-        },
-        {
-          "date": "2025-04-23",
-          "sentiment": 0.4,
-          "salience": 0.2
-        },
-        {
-          "date": "2025-05-14",
-          "sentiment": 0.4,
-          "salience": 0.08
-        },
-        {
-          "date": "2025-05-28",
-          "sentiment": 0.5,
-          "salience": 0.25
-        },
-        {
-          "date": "2025-06-11",
-          "sentiment": 0.6,
-          "salience": 0.08
-        },
-        {
-          "date": "2025-06-25",
-          "sentiment": 0.6,
-          "salience": 0.06
-        },
-        {
-          "date": "2025-07-23",
-          "sentiment": 0.4,
-          "salience": 0.1
-        },
-        {
-          "date": "2025-08-13",
-          "sentiment": 0.3,
-          "salience": 0.14
-        },
-        {
-          "date": "2025-09-10",
-          "sentiment": 0.4,
-          "salience": 0.12
-        },
-        {
-          "date": "2025-09-30",
-          "sentiment": 0.85,
-          "salience": 0.14
-        },
-        {
-          "date": "2025-10-22",
-          "sentiment": 0.6,
-          "salience": 0.12
-        },
-        {
-          "date": "2025-11-12",
-          "sentiment": 0.4,
-          "salience": 0.03
-        },
-        {
-          "date": "2025-11-19",
-          "sentiment": 0.6,
-          "salience": 0.08
-        },
-        {
-          "date": "2025-12-10",
-          "sentiment": 0.45,
-          "salience": 0.09
-        },
-        {
-          "date": "2026-01-14",
-          "sentiment": 0.8,
-          "salience": 0.8
-        },
-        {
-          "date": "2026-02-11",
-          "sentiment": 0.8,
-          "salience": 0.25
-        },
-        {
-          "date": "2026-03-11",
-          "sentiment": 0.55,
-          "salience": 0.13
-        },
-        {
-          "date": "2026-04-22",
-          "sentiment": 0.6,
-          "salience": 0.05
-        },
-        {
-          "date": "2026-05-27",
-          "sentiment": 0.35,
-          "salience": 0.15
-        },
-        {
-          "date": "2026-06-10",
-          "sentiment": 0.5,
-          "salience": 0.04
-        },
-        {
-          "date": "2026-06-24",
-          "sentiment": 0.15,
-          "salience": 0.12
-        },
-        {
-          "date": "2026-07-15",
-          "sentiment": 0.6,
-          "salience": 0.5
-        },
-        {
-          "date": "2026-08-12",
-          "sentiment": 0.4,
-          "salience": 0.45
-        },
-        {
-          "date": "2026-09-09",
-          "sentiment": 0.4,
-          "salience": 0.15
-        },
-        {
-          "date": "2026-10-28",
-          "sentiment": 0.4,
-          "salience": 0.4
-        },
-        {
-          "date": "2026-11-18",
-          "sentiment": 0.4,
-          "salience": 0.25
         }
       ]
     },
@@ -3628,9 +3659,9 @@
     },
     {
       "theme": "Environment & conservation",
-      "meetings": 49,
-      "avgSentiment": 0.376,
-      "avgSalience": 0.241,
+      "meetings": 50,
+      "avgSentiment": 0.356,
+      "avgSalience": 0.254,
       "timeline": [
         {
           "date": "2022-01-12",
@@ -3876,6 +3907,11 @@
           "date": "2026-11-18",
           "sentiment": -0.02,
           "salience": 0.3
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": -0.6,
+          "salience": 0.9
         }
       ]
     },
@@ -4297,9 +4333,9 @@
     },
     {
       "theme": "Roads, highway & sidewalks",
-      "meetings": 28,
-      "avgSentiment": 0.275,
-      "avgSalience": 0.198,
+      "meetings": 29,
+      "avgSentiment": 0.252,
+      "avgSalience": 0.206,
       "timeline": [
         {
           "date": "2022-01-12",
@@ -4440,14 +4476,19 @@
           "date": "2026-11-18",
           "sentiment": -0.2,
           "salience": 0.2
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": -0.4,
+          "salience": 0.45
         }
       ]
     },
     {
       "theme": "Intermunicipal & county/state",
-      "meetings": 26,
-      "avgSentiment": 0.25,
-      "avgSalience": 0.142,
+      "meetings": 27,
+      "avgSentiment": 0.241,
+      "avgSalience": 0.146,
       "timeline": [
         {
           "date": "2022-05-19",
@@ -4578,6 +4619,11 @@
           "date": "2026-11-04",
           "sentiment": 0.3,
           "salience": 0.2
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": 0.0,
+          "salience": 0.25
         }
       ]
     },
@@ -7045,6 +7091,76 @@
       ]
     },
     {
+      "id": "1700-old-orchard-street-north-white-plains",
+      "name": "Sports Training Academy & Community Facility (STAC) District, 1700 Old Orchard Street: DEIS Public Scoping Session",
+      "address": "1700 Old Orchard Street, North White Plains (former St. Christopher's / Jennie Clarkson campus)",
+      "applicationType": "zoning text and map amendment petition (new zoning district) / SEQRA DEIS public scoping session",
+      "applicant": "Petitioning LLC (name not captured clearly by the ASR), represented by Zarin & Steinmetz counsel (surname unclear in the recording) of Zarin & Steinmetz; engineer Ed O'Hara (CHA); traffic consultant John Canning (Kimley-Horn)",
+      "themes": [
+        "Budget, taxes & finance",
+        "Environment & conservation",
+        "Land use, zoning & special permits",
+        "Open government & procedure",
+        "Public safety & police",
+        "Resident concerns & quality of life",
+        "Roads, highway & sidewalks",
+        "Water & sewer districts"
+      ],
+      "appearances": 4,
+      "firstSeen": "2026-09-09",
+      "lastSeen": "2026-12-02",
+      "lastStatus": "public scoping session held and closed by voice vote; written comments on the draft scope accepted by the Town Clerk until January 2, 2027; documents 2\u20136 received by voice vote",
+      "avgSentiment": -0.45,
+      "trajectory": [
+        {
+          "date": "2026-09-09",
+          "sentiment": -0.25,
+          "status": "petition and submissions received; intent to act as lead agency declared and referral to the town and county planning boards approved, each on a 3\u20132 roll call (Berra and DiGiacinto no)"
+        },
+        {
+          "date": "2026-09-23",
+          "sentiment": -0.6,
+          "status": "public comment only \u2014 not on this agenda; the speaker asked for a positive declaration and a full EIS"
+        },
+        {
+          "date": "2026-11-04",
+          "sentiment": -0.45,
+          "status": "Items 1\u20134 received by voice vote: letters from the County Planning Board (October 5, 2026), the NYS DEC (October 6, 2026), the 'New York State Department of Environmental Protection' (as read; context suggests NYC DEP) (October 16, 2026) and the Attorney General's Environmental Protection Bureau (October 16, 2026). Item 5, the positive declaration, adopted by voice vote. Item 6, the draft scoping document, received on a 4\u20131 roll call (Berra no). Item 7, notice of the scoping session for December 2, 2026, approved on a 3\u20132 roll call ('So motion carries'; Berra and, by elimination, DiGiacinto no). A later motion to return the petition was put to a roll call. Berra voted yes, and DiGiacinto's yes is implied. Hussain, Vataj and Rende voted no, so it failed, though the result was not announced in the recording."
+        },
+        {
+          "date": "2026-12-02",
+          "sentiment": -0.5,
+          "status": "public scoping session held and closed by voice vote; written comments on the draft scope accepted by the Town Clerk until January 2, 2027; documents 2\u20136 received by voice vote"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-09",
+          "status": "petition and submissions received; intent to act as lead agency declared and referral to the town and county planning boards approved, each on a 3\u20132 roll call (Berra and DiGiacinto no)",
+          "sentiment": -0.25,
+          "summary": "The petitioner proposes a new STAC zoning district for the roughly 36-acre former St. Christopher's / Jennie Clarkson campus, in the R-1 and R-2A districts between Route 22 and the reservoir, next to BOCES and Cranberry Lake Preserve and off the tax rolls for decades. Phase one would build five lit turf fields (one enclosed), a 2,000-seat stadium field, about 780 parking spaces and housing for 60 staff and minor-league-level players; phase two, three to five years out, would enclose a second field and add a dormitory for up to 150 of a maximum 300 academy students. Non-sporting, non-community events would need a special event permit from the town. Counsel said the code does not contemplate this use, so the petitioner drafted its own district. The principal, a Westchester resident and chair of New York Soccer Club, said the project would serve local programmes and schools as well as elite athletes, would be a tax-paying LLC, and would avoid crumb-rubber infill and add solar. A new driveway would be cut on Old Orchard Street because the existing Route 22 corner access belongs to New York City; water would come by extending the Westchester Joint Water Works main about a thousand feet, possibly picking up two homes that want service. The traffic consultant said Route 22 volumes are about 15% below their 2001 peak and peak activity would fall on weekends, though a left-turn lane would probably be needed. Supervisor Rende asked about phasing, market demand and DEP consultation. Councilman Berra objected that the project offers only incidental benefit to residents while removing 15 acres of forest in a sensitive area, with traffic, noise, lighting above 25 feet, a 13-foot wall on Route 22, 85\u201390-foot buildings the volunteer fire department cannot ladder, and limited tax yield from fields. Councilwoman DiGiacinto, a former teacher, praised the mix of academics and athletics but said the location was wrong, recalling a 40-minute jam near the County Center during a graduation. Rende urged the board to look at the petition closely rather than with a narrow mind, suggested North White Plains businesses could benefit, and said the Valhalla school district is more worried about residential redevelopment of the site, such as the earlier Vue proposal. After the receipt vote, Old Orchard Street neighbour Brad Aiken said the applicant's traffic counts seemed to have been taken in summer, missing BOCES traffic on a road that ices over, and that no neighbour had been contacted."
+        },
+        {
+          "date": "2026-09-23",
+          "status": "public comment only \u2014 not on this agenda; the speaker asked for a positive declaration and a full EIS",
+          "sentiment": -0.6,
+          "summary": "A resident of 9 William Street, whose name was not captured, spoke against the petition to create a STAC zoning district on the former St. Christopher's/Jennie Clarkson property at 1700 Old Orchard Street, which the board received on September 9. She asked the board to issue a positive declaration and require a full environmental impact statement. Her argument was that a stadium seating about 3,000 would bring thousands of cars, buses and pedestrians onto residential streets in Old Orchard Street and Cory Heights that the town has only just placed under new one-way and no-parking controls. She said Route 22's pavement, sight lines, speed and volume are already dangerous, and described witnessing a fatal motorcycle crash on Route 22 last year. In her view, the applicant's environmental assessment form and assumed traffic counts do not study real event-night volumes. She also contrasted staff time spent on a private stadium review with Quarry Heights families who still lack finished water service, and asked that the land not be rezoned until the full study is done and the public has been heard. The board did not respond on the merits."
+        },
+        {
+          "date": "2026-11-04",
+          "status": "Items 1\u20134 received by voice vote: letters from the County Planning Board (October 5, 2026), the NYS DEC (October 6, 2026), the 'New York State Department of Environmental Protection' (as read; context suggests NYC DEP) (October 16, 2026) and the Attorney General's Environmental Protection Bureau (October 16, 2026). Item 5, the positive declaration, adopted by voice vote. Item 6, the draft scoping document, received on a 4\u20131 roll call (Berra no). Item 7, notice of the scoping session for December 2, 2026, approved on a 3\u20132 roll call ('So motion carries'; Berra and, by elimination, DiGiacinto no). A later motion to return the petition was put to a roll call. Berra voted yes, and DiGiacinto's yes is implied. Hussain, Vataj and Rende voted no, so it failed, though the result was not announced in the recording.",
+          "sentiment": -0.45,
+          "summary": "Preface (before the agenda): Before the agenda, the supervisor noted that many people were present for item 4B. He said it is not a public hearing and no votes would be taken. The Town Planner, Adam Kaufman, would explain the item, the board would receive documents already on the website, and a date would be set for a full scoping session. That session will be a public hearing with a court stenographer, followed by about 30 days for written comments, all of which the applicant must answer in its environmental assessment. Asked whether the board could just return the petition, he said it could do so at any point by a 'concurrent decision', without a formal vote. He said the applicant would have no Article 78 remedy, which answers social-media claims that the town would be sued. He said 'there's been a lot of misinformation circulated'. He believed most members were 'very concerned about this project' but felt it deserved to go through the process as 'a fact-finding exercise'. One member preferred to comment after hearing the public. Another wanted to wait for the agenda item but said 'I would not oppose returning the petition.' A third was okay waiting. A fourth raised the entry point, fire department capacity and mutual aid (having met with North White Plains), and traffic as the three issues to resolve early. Item 4B: The supervisor took up item B, the STAC zoning district and its mapping on 1700 Old Orchard Street. Town Clerk Allison Simon read the four agency letters. Before the motions, a member identified from a later reference as Councilman Berra asked that the draft scoping document be received separately: 'that implies that we're moving forward with that.' Another member asked counsel whether receiving it was a vote to move forward. Town Attorney Roland Baroni (addressed as 'Roland') said item 7 would be the indication, 'because there you're setting a date', and that item 5, the positive declaration, should also be taken separately. Items 1\u20134 were received. The scoping document was received 4\u20131, with Berra voting no ('I wouldn't move ahead with that'), and the positive declaration was then adopted by voice vote. On item 7, a member credited at medium confidence as Councilman Hussain said the vote was about giving the community a forum and that 'any of us 100% disagreeing with this project is fully compatible with us voting yes.' A staff voice clarified that scoping decides only what is to be studied. It is not a forum for or against the application, and returning the petition 'would be the mechanism' for that. The scoping document, roughly 43\u201345 pages, lists alternatives including scaling back, building height and a residential development. The supervisor then asked Director of Planning Adam Kaufman to explain the process. Kaufman said the board is lead agency after 30 days with no objections. The positive declaration means an EIS is required, the draft scope goes to involved and interested agencies for a month, and there will be a public scoping meeting. The board then votes on a final scope, and later comes a hearing on the draft EIS and responses in a final EIS. The board does not have to adopt the scope. Councilman Vataj's suggestion to hear the public and the applicant first was welcomed by another member, who said the public could tell the board 'it's a non-starter for us, and we should return the petition.' Item 7 then carried 3\u20132 on a roll call. Nearly an hour and a half of public comment followed, almost all of it opposed (see publicComment). The supervisor answered residents at length. He said the agency letters say what the board is saying, that 'unless the applicant can find ways to resolve those concerns \u2026 we're not going to approve it', and that he would be 'the first one to hand back the petition' if sensitive resources were in jeopardy, but that returning it now would be 'myopic'. He recalled Jennie Clarkson's drain on police, fire and ambulance services and its illegal landfill, and said the current owners pay taxes and are funding the cleanup. He also said two DEP representatives meeting him and the Town Administrator about another parcel had told him the DEP was not interested in this one. Two residents disputed that, and one said a bankruptcy filing shows DEP interest frustrated by a government shutdown. A woman resident asked members to raise their hands if they would want the complex two miles from home. A member who had voted yes objected to the tactic and said 'I'm definitely not for against this project yet'; that member is not credited. Councilwoman DiGiacinto said that in her years on the board since 2014 she had never seen such site-specific agency letters. She quoted the County Planning Board ('may not be appropriate for this site'), the DEP and the watershed inspector general, and said she saw no benefit justifying going forward. Councilman Berra said the DEP had been interested but lacked budget, and that the seller bore much of the cleanup cost. He argued that the EIS process gains momentum and carries real opportunity costs in residents' and staff time. He cited the town hall project and the budget, and estimated that one more police officer would cost about $250,000, or a 1% tax increase. Councilman Hussain told Berra he agreed the proposal is 'very much off the mark as it stands' but had not yet heard the other side. Councilman Vataj asked the applicant to respond to the residents, warning that otherwise 'this thing is gonna go nowhere.' The principal said the scale was not final and there is no indoor stadium, only covered fields and one field with up to 2,000 seats. He said the turf would contain no crumb rubber or PFAS and that traffic studies are under way. He said he would hire on-site security rather than rely on town police, that a 90-foot phase-two building might never be built, and that he had built facilities at Manhattanville. He offered to meet residents. The supervisor cut off further back-and-forth, stressing that this was not a public hearing. A suggestion that the applicant attend Councilwoman DiGiacinto's gathering was rejected as 'not a town board thing'. The motion to return the petition then failed on a roll call."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "public scoping session held and closed by voice vote; written comments on the draft scope accepted by the Town Clerk until January 2, 2027; documents 2\u20136 received by voice vote",
+          "sentiment": -0.5,
+          "summary": "The supervisor read a statement that the November 4 positive declaration had identified potentially significant impacts needing a DEIS, that tonight only decides the study's scope, and that the rezoning decision comes after the DEIS, FEIS and findings. The clerk listed what was received: the applicant's November 25 letter, a Conservation Board memo of November 4, a further County Planning Board letter, the draft scoping document dated December 1, a December 2 NYC DEP response, and resident emails. Earlier agency letters (County Planning Board, NYS DEC, NYC DEP and the Attorney General's Environmental Protection Bureau) were already on file. The applicant described three changes: field 1 seating cut from 2,000 to 1,800 (with a 10% cut in traffic and parking); building 1 over field 2 lowered from 85 to 50 feet after a fire department meeting, with tension-fabric field covers; and a smaller support building, with the fitness centre between fields 1 and 2 and the dorms attached, eliminating the north building. Eleven residents then spoke (see publicComment). Their main asks were to study effects on Kensico Reservoir and the filtration-avoidance waiver, on Cranberry Lake Preserve, and from stormwater, turf, PFAS, tree loss, blasting, noise, lighting, traffic, energy and town services. They also wanted a reasonable-worst-case analysis of the proposed zoning district and alternatives without a stadium; two asked the board to return or deny the petition. Asked whether the applicant writes the EIS, Town Planner Adam Kaufman explained that comments will be folded into the final scope, which the board adopts. The applicant prepares the DEIS, but staff and town consultants check that it answers the scope. Public and agency comments are then answered in an FEIS before the board makes findings and decides. He said each agency makes its own findings and outside permits would still be needed. Councilwoman DiGiacinto read 13 scoping requests into the record. They cover impacts on Kensico and Cranberry Lake; stormwater, turf, wetlands and buffers; construction impacts and a pre-blast survey of nearby homes; the Watershed Inspector General's discharge concern; remediation of the illegal fill left by the previous owner; and Route 22, Old Orchard Street and Kensico Dam Plaza traffic during events. They also cover the water supply the site would need and the new water district it would require; Sewer District 4 capacity; police and fire equipment and staffing; parking for events, staff and deliveries; a smaller-footprint alternative; and community character in North White Plains. A second member (not identified) asked the scope to compare property taxes paid to the town, schools and special districts against the costs the project would bring. That member also asked for assurance the operator stays taxable, the effect on the town-owned IBM Park dome (about $400,000 a year in rent), the timing and transport for a proposed pre-K partnership, conservation easements on undeveloped land and pricing information. Further asks were a spot-zoning analysis, a 500-foot rather than 250-foot radius on maps, Armonk added to the surrounding uses, wetland buffers (100 feet in town) as well as wetlands, more specific traffic days and event-time traffic, actual summer counts rather than seasonal adjustments, volunteer firefighter sufficiency and NYC DEP purchase as an alternative. A third member said they would resubmit the same five comments made earlier and that the board 'will make the appropriate decision if and when the time is right'. A fourth said they do not yet support the proposal and have nothing negative to say about it either, that any approval must show benefits significantly outweighing negatives, and that the review is not wasted even if the answer is no. That member also mentioned Route 22 safety and walkability as needs the process could surface. The supervisor said the onus is now on the applicant, with 'a long road ahead', and the session was closed by voice vote."
+        }
+      ]
+    },
+    {
       "id": "100-business-park-drive-armonk",
       "name": "New Street Address Assignment \u2014 100 Business Park Drive Condominium Units",
       "address": "100 Business Park Drive (to 100, 112, 114, 116), Armonk",
@@ -8104,65 +8220,6 @@
           "status": "public hearing held and closed; local law adopted by voice vote",
           "sentiment": 0.55,
           "summary": "This was the public hearing on amending \u00a7233-13 to limit peddling, soliciting and canvassing to 10 a.m.\u20136 p.m. and to create a no-knock registry; the record included Chief Huffnagle's letter of July 28, 2026. The supervisor explained the background. Over the summer the clerk's and supervisor's offices had complaints about evening solicitors, including pest-control and roofing outfits, and he himself met a solicitor who said his permit was 'in the car' and never came back. A North White Plains resident asked whether the law covers political petitioners. The supervisor said political and religious canvassing is constitutionally protected and needs no town registration. A staff voice, apparently from the clerk's office, read the code's definition of canvassing and said 'it's not 100% clear what types of organizations are allowed to canvas. Perhaps we need to clarify that definition within our town code.' A member asked that the registry sign-up page tell residents plainly that it does not cover political or religious callers. Another resident asked whether the hours apply to canvassing, and counsel confirmed the same time limit applies to canvassing. A member then pointed out that canvassers do not have to come to the town, so 'no one will know this information.' The board agreed to notify the local and county political party committees and post the change on the town website. Members also noted that the adopted text says nothing about sundown, although the supervisor had described it as doing so. The hearing was closed and the law adopted by voice vote. The supervisor said the town would watch how it works and amend it if needed."
-        }
-      ]
-    },
-    {
-      "id": "1700-old-orchard-street-north-white-plains",
-      "name": "Sports Training Academy & Community Facility (STAC) District, 1700 Old Orchard Street: Agency Letters Received, Positive Declaration, Draft Scoping Document Received, December 2 Scoping Session Noticed, Motion to Return the Petition Fails",
-      "address": "1700 Old Orchard Street, North White Plains (former St. Christopher's / Jennie Clarkson campus)",
-      "applicationType": "zoning text and map amendment petition (new zoning district) / SEQRA positive declaration, draft scoping document and scoping-session notice",
-      "applicant": "Petitioning LLC (name not captured clearly by the ASR), represented by Zarin & Steinmetz counsel (surname unclear in the recording) of Zarin & Steinmetz; engineer Ed O'Hara (CHA); traffic consultant John Canning (Kimley-Horn)",
-      "themes": [
-        "Budget, taxes & finance",
-        "Environment & conservation",
-        "Land use, zoning & special permits",
-        "Open government & procedure",
-        "Public safety & police",
-        "Resident concerns & quality of life",
-        "Roads, highway & sidewalks",
-        "Water & sewer districts"
-      ],
-      "appearances": 3,
-      "firstSeen": "2026-09-09",
-      "lastSeen": "2026-11-04",
-      "lastStatus": "Items 1\u20134 received by voice vote: letters from the County Planning Board (October 5, 2026), the NYS DEC (October 6, 2026), the 'New York State Department of Environmental Protection' (as read; context suggests NYC DEP) (October 16, 2026) and the Attorney General's Environmental Protection Bureau (October 16, 2026). Item 5, the positive declaration, adopted by voice vote. Item 6, the draft scoping document, received on a 4\u20131 roll call (Berra no). Item 7, notice of the scoping session for December 2, 2026, approved on a 3\u20132 roll call ('So motion carries'; Berra and, by elimination, DiGiacinto no). A later motion to return the petition was put to a roll call. Berra voted yes, and DiGiacinto's yes is implied. Hussain, Vataj and Rende voted no, so it failed, though the result was not announced in the recording.",
-      "avgSentiment": -0.433,
-      "trajectory": [
-        {
-          "date": "2026-09-09",
-          "sentiment": -0.25,
-          "status": "petition and submissions received; intent to act as lead agency declared and referral to the town and county planning boards approved, each on a 3\u20132 roll call (Berra and DiGiacinto no)"
-        },
-        {
-          "date": "2026-09-23",
-          "sentiment": -0.6,
-          "status": "public comment only \u2014 not on this agenda; the speaker asked for a positive declaration and a full EIS"
-        },
-        {
-          "date": "2026-11-04",
-          "sentiment": -0.45,
-          "status": "Items 1\u20134 received by voice vote: letters from the County Planning Board (October 5, 2026), the NYS DEC (October 6, 2026), the 'New York State Department of Environmental Protection' (as read; context suggests NYC DEP) (October 16, 2026) and the Attorney General's Environmental Protection Bureau (October 16, 2026). Item 5, the positive declaration, adopted by voice vote. Item 6, the draft scoping document, received on a 4\u20131 roll call (Berra no). Item 7, notice of the scoping session for December 2, 2026, approved on a 3\u20132 roll call ('So motion carries'; Berra and, by elimination, DiGiacinto no). A later motion to return the petition was put to a roll call. Berra voted yes, and DiGiacinto's yes is implied. Hussain, Vataj and Rende voted no, so it failed, though the result was not announced in the recording."
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-09-09",
-          "status": "petition and submissions received; intent to act as lead agency declared and referral to the town and county planning boards approved, each on a 3\u20132 roll call (Berra and DiGiacinto no)",
-          "sentiment": -0.25,
-          "summary": "The petitioner proposes a new STAC zoning district for the roughly 36-acre former St. Christopher's / Jennie Clarkson campus, in the R-1 and R-2A districts between Route 22 and the reservoir, next to BOCES and Cranberry Lake Preserve and off the tax rolls for decades. Phase one would build five lit turf fields (one enclosed), a 2,000-seat stadium field, about 780 parking spaces and housing for 60 staff and minor-league-level players; phase two, three to five years out, would enclose a second field and add a dormitory for up to 150 of a maximum 300 academy students. Non-sporting, non-community events would need a special event permit from the town. Counsel said the code does not contemplate this use, so the petitioner drafted its own district. The principal, a Westchester resident and chair of New York Soccer Club, said the project would serve local programmes and schools as well as elite athletes, would be a tax-paying LLC, and would avoid crumb-rubber infill and add solar. A new driveway would be cut on Old Orchard Street because the existing Route 22 corner access belongs to New York City; water would come by extending the Westchester Joint Water Works main about a thousand feet, possibly picking up two homes that want service. The traffic consultant said Route 22 volumes are about 15% below their 2001 peak and peak activity would fall on weekends, though a left-turn lane would probably be needed. Supervisor Rende asked about phasing, market demand and DEP consultation. Councilman Berra objected that the project offers only incidental benefit to residents while removing 15 acres of forest in a sensitive area, with traffic, noise, lighting above 25 feet, a 13-foot wall on Route 22, 85\u201390-foot buildings the volunteer fire department cannot ladder, and limited tax yield from fields. Councilwoman DiGiacinto, a former teacher, praised the mix of academics and athletics but said the location was wrong, recalling a 40-minute jam near the County Center during a graduation. Rende urged the board to look at the petition closely rather than with a narrow mind, suggested North White Plains businesses could benefit, and said the Valhalla school district is more worried about residential redevelopment of the site, such as the earlier Vue proposal. After the receipt vote, Old Orchard Street neighbour Brad Aiken said the applicant's traffic counts seemed to have been taken in summer, missing BOCES traffic on a road that ices over, and that no neighbour had been contacted."
-        },
-        {
-          "date": "2026-09-23",
-          "status": "public comment only \u2014 not on this agenda; the speaker asked for a positive declaration and a full EIS",
-          "sentiment": -0.6,
-          "summary": "A resident of 9 William Street, whose name was not captured, spoke against the petition to create a STAC zoning district on the former St. Christopher's/Jennie Clarkson property at 1700 Old Orchard Street, which the board received on September 9. She asked the board to issue a positive declaration and require a full environmental impact statement. Her argument was that a stadium seating about 3,000 would bring thousands of cars, buses and pedestrians onto residential streets in Old Orchard Street and Cory Heights that the town has only just placed under new one-way and no-parking controls. She said Route 22's pavement, sight lines, speed and volume are already dangerous, and described witnessing a fatal motorcycle crash on Route 22 last year. In her view, the applicant's environmental assessment form and assumed traffic counts do not study real event-night volumes. She also contrasted staff time spent on a private stadium review with Quarry Heights families who still lack finished water service, and asked that the land not be rezoned until the full study is done and the public has been heard. The board did not respond on the merits."
-        },
-        {
-          "date": "2026-11-04",
-          "status": "Items 1\u20134 received by voice vote: letters from the County Planning Board (October 5, 2026), the NYS DEC (October 6, 2026), the 'New York State Department of Environmental Protection' (as read; context suggests NYC DEP) (October 16, 2026) and the Attorney General's Environmental Protection Bureau (October 16, 2026). Item 5, the positive declaration, adopted by voice vote. Item 6, the draft scoping document, received on a 4\u20131 roll call (Berra no). Item 7, notice of the scoping session for December 2, 2026, approved on a 3\u20132 roll call ('So motion carries'; Berra and, by elimination, DiGiacinto no). A later motion to return the petition was put to a roll call. Berra voted yes, and DiGiacinto's yes is implied. Hussain, Vataj and Rende voted no, so it failed, though the result was not announced in the recording.",
-          "sentiment": -0.45,
-          "summary": "Preface (before the agenda): Before the agenda, the supervisor noted that many people were present for item 4B. He said it is not a public hearing and no votes would be taken. The Town Planner, Adam Kaufman, would explain the item, the board would receive documents already on the website, and a date would be set for a full scoping session. That session will be a public hearing with a court stenographer, followed by about 30 days for written comments, all of which the applicant must answer in its environmental assessment. Asked whether the board could just return the petition, he said it could do so at any point by a 'concurrent decision', without a formal vote. He said the applicant would have no Article 78 remedy, which answers social-media claims that the town would be sued. He said 'there's been a lot of misinformation circulated'. He believed most members were 'very concerned about this project' but felt it deserved to go through the process as 'a fact-finding exercise'. One member preferred to comment after hearing the public. Another wanted to wait for the agenda item but said 'I would not oppose returning the petition.' A third was okay waiting. A fourth raised the entry point, fire department capacity and mutual aid (having met with North White Plains), and traffic as the three issues to resolve early. Item 4B: The supervisor took up item B, the STAC zoning district and its mapping on 1700 Old Orchard Street. Town Clerk Allison Simon read the four agency letters. Before the motions, a member identified from a later reference as Councilman Berra asked that the draft scoping document be received separately: 'that implies that we're moving forward with that.' Another member asked counsel whether receiving it was a vote to move forward. Town Attorney Roland Baroni (addressed as 'Roland') said item 7 would be the indication, 'because there you're setting a date', and that item 5, the positive declaration, should also be taken separately. Items 1\u20134 were received. The scoping document was received 4\u20131, with Berra voting no ('I wouldn't move ahead with that'), and the positive declaration was then adopted by voice vote. On item 7, a member credited at medium confidence as Councilman Hussain said the vote was about giving the community a forum and that 'any of us 100% disagreeing with this project is fully compatible with us voting yes.' A staff voice clarified that scoping decides only what is to be studied. It is not a forum for or against the application, and returning the petition 'would be the mechanism' for that. The scoping document, roughly 43\u201345 pages, lists alternatives including scaling back, building height and a residential development. The supervisor then asked Director of Planning Adam Kaufman to explain the process. Kaufman said the board is lead agency after 30 days with no objections. The positive declaration means an EIS is required, the draft scope goes to involved and interested agencies for a month, and there will be a public scoping meeting. The board then votes on a final scope, and later comes a hearing on the draft EIS and responses in a final EIS. The board does not have to adopt the scope. Councilman Vataj's suggestion to hear the public and the applicant first was welcomed by another member, who said the public could tell the board 'it's a non-starter for us, and we should return the petition.' Item 7 then carried 3\u20132 on a roll call. Nearly an hour and a half of public comment followed, almost all of it opposed (see publicComment). The supervisor answered residents at length. He said the agency letters say what the board is saying, that 'unless the applicant can find ways to resolve those concerns \u2026 we're not going to approve it', and that he would be 'the first one to hand back the petition' if sensitive resources were in jeopardy, but that returning it now would be 'myopic'. He recalled Jennie Clarkson's drain on police, fire and ambulance services and its illegal landfill, and said the current owners pay taxes and are funding the cleanup. He also said two DEP representatives meeting him and the Town Administrator about another parcel had told him the DEP was not interested in this one. Two residents disputed that, and one said a bankruptcy filing shows DEP interest frustrated by a government shutdown. A woman resident asked members to raise their hands if they would want the complex two miles from home. A member who had voted yes objected to the tactic and said 'I'm definitely not for against this project yet'; that member is not credited. Councilwoman DiGiacinto said that in her years on the board since 2014 she had never seen such site-specific agency letters. She quoted the County Planning Board ('may not be appropriate for this site'), the DEP and the watershed inspector general, and said she saw no benefit justifying going forward. Councilman Berra said the DEP had been interested but lacked budget, and that the seller bore much of the cleanup cost. He argued that the EIS process gains momentum and carries real opportunity costs in residents' and staff time. He cited the town hall project and the budget, and estimated that one more police officer would cost about $250,000, or a 1% tax increase. Councilman Hussain told Berra he agreed the proposal is 'very much off the mark as it stands' but had not yet heard the other side. Councilman Vataj asked the applicant to respond to the residents, warning that otherwise 'this thing is gonna go nowhere.' The principal said the scale was not final and there is no indoor stadium, only covered fields and one field with up to 2,000 seats. He said the turf would contain no crumb rubber or PFAS and that traffic studies are under way. He said he would hire on-site security rather than rely on town police, that a 90-foot phase-two building might never be built, and that he had built facilities at Manhattanville. He offered to meet residents. The supervisor cut off further back-and-forth, stressing that this was not a public hearing. A suggestion that the applicant attend Councilwoman DiGiacinto's gathering was rejected as 'not a town board thing'. The motion to return the petition then failed on a roll call."
         }
       ]
     },
@@ -32297,10 +32354,10 @@
   "members": [
     {
       "member": "Joseph Rende",
-      "totalPositions": 417,
-      "avgSentiment": 0.503,
+      "totalPositions": 418,
+      "avgSentiment": 0.502,
       "confidenceMix": {
-        "high": 350,
+        "high": 351,
         "medium": 67
       },
       "byTheme": [
@@ -32356,8 +32413,8 @@
         },
         {
           "theme": "Environment & conservation",
-          "count": 26,
-          "avgSentiment": 0.487
+          "count": 27,
+          "avgSentiment": 0.469
         },
         {
           "theme": "Resident concerns & quality of life",
@@ -32391,8 +32448,8 @@
         },
         {
           "theme": "Other",
-          "count": 10,
-          "avgSentiment": 0.545
+          "count": 11,
+          "avgSentiment": 0.495
         },
         {
           "theme": "Ethics & governance",
@@ -32465,6 +32522,11 @@
           "caseId": "west-side-of-main-street-armonk",
           "count": 3,
           "avgSentiment": 0.817
+        },
+        {
+          "caseId": "1700-old-orchard-street-north-white-plains",
+          "count": 3,
+          "avgSentiment": 0.2
         },
         {
           "caseId": "156-162-bedford-road-armonk",
@@ -32585,11 +32647,6 @@
           "caseId": "77-lafayette-avenue-or-901-north-broadway-north-white-plains",
           "count": 2,
           "avgSentiment": 0.05
-        },
-        {
-          "caseId": "1700-old-orchard-street-north-white-plains",
-          "count": 2,
-          "avgSentiment": 0.3
         },
         {
           "caseId": "35-bedford-banksville-road",
@@ -39496,16 +39553,29 @@
           ],
           "evidence": "Addressed by the liaison: 'sorry to interrupt you Joe,'. He said 'it was determined legally that we would have to put that out to bid', 'eliminate the two platform tennis courts at IBM Park.', 'there may be a deed restriction', 'the well system that's there.' and 'I think Barbara raises a good point.' Also 'We would schedule a work session, not Kevin.'",
           "confidence": "high"
+        },
+        {
+          "date": "2026-12-02",
+          "case": "Sports Training Academy & Community Facility (STAC) District, 1700 Old Orchard Street: DEIS Public Scoping Session",
+          "caseId": "1700-old-orchard-street-north-white-plains",
+          "stance": "neutral on the merits; framed the session as scope-only, ran the comment period and said the onus is on the applicant",
+          "score": 0.0,
+          "themes": [
+            "Environment & conservation",
+            "Other"
+          ],
+          "evidence": "Addressed by applicant's counsel as \"Mr. Supervisor\" (00:13:43). Presiding voice: \"Any decision on the proposed rezoning comes later in the process.\" (00:06:53) and, closing, \"So this is a long road ahead, I think, for the applicant.\" (01:21:27).",
+          "confidence": "high"
         }
       ]
     },
     {
       "member": "Barbara DiGiacinto",
-      "totalPositions": 339,
-      "avgSentiment": 0.217,
+      "totalPositions": 340,
+      "avgSentiment": 0.215,
       "confidenceMix": {
         "low": 2,
-        "high": 234,
+        "high": 235,
         "medium": 103
       },
       "byTheme": [
@@ -39520,14 +39590,14 @@
           "avgSentiment": -0.001
         },
         {
+          "theme": "Other",
+          "count": 49,
+          "avgSentiment": 0.065
+        },
+        {
           "theme": "Resident concerns & quality of life",
           "count": 49,
           "avgSentiment": 0.116
-        },
-        {
-          "theme": "Other",
-          "count": 48,
-          "avgSentiment": 0.077
         },
         {
           "theme": "Land use, zoning & special permits",
@@ -39536,8 +39606,8 @@
         },
         {
           "theme": "Public safety & police",
-          "count": 31,
-          "avgSentiment": 0.305
+          "count": 32,
+          "avgSentiment": 0.28
         },
         {
           "theme": "Legal, litigation & contracts",
@@ -39566,18 +39636,18 @@
         },
         {
           "theme": "Environment & conservation",
-          "count": 24,
-          "avgSentiment": 0.158
+          "count": 25,
+          "avgSentiment": 0.132
         },
         {
           "theme": "Water & sewer districts",
-          "count": 22,
-          "avgSentiment": 0.391
+          "count": 23,
+          "avgSentiment": 0.352
         },
         {
           "theme": "Roads, highway & sidewalks",
-          "count": 20,
-          "avgSentiment": 0.357
+          "count": 21,
+          "avgSentiment": 0.317
         },
         {
           "theme": "Local laws & legislation",
@@ -39655,6 +39725,11 @@
           "caseId": "north-castle-pool-and-tennis-club",
           "count": 3,
           "avgSentiment": 0.033
+        },
+        {
+          "caseId": "1700-old-orchard-street-north-white-plains",
+          "count": 3,
+          "avgSentiment": -0.65
         },
         {
           "caseId": "food-truck-permitting-special",
@@ -39760,11 +39835,6 @@
           "caseId": "tie-the-town-pink-campaign",
           "count": 2,
           "avgSentiment": 0.925
-        },
-        {
-          "caseId": "1700-old-orchard-street-north-white-plains",
-          "count": 2,
-          "avgSentiment": -0.725
         },
         {
           "caseId": "deputy-supervisor-annual-stipend",
@@ -45347,6 +45417,22 @@
           ],
           "evidence": "'I agree 100% this time.' 'Because those homes are a lot closer.' The supervisor then says 'I think Barbara raises a good point.' and restates the inform-the-neighbours point.",
           "confidence": "medium"
+        },
+        {
+          "date": "2026-12-02",
+          "case": "Sports Training Academy & Community Facility (STAC) District, 1700 Old Orchard Street: DEIS Public Scoping Session",
+          "caseId": "1700-old-orchard-street-north-white-plains",
+          "stance": "pressed for an exhaustive scope; said the site's sensitivity 'cannot be compromised'",
+          "score": -0.5,
+          "themes": [
+            "Environment & conservation",
+            "Other",
+            "Public safety & police",
+            "Roads, highway & sidewalks",
+            "Water & sewer districts"
+          ],
+          "evidence": "Introduced herself for the record (\"I've prepared comments of Barbara DeGicino, North Castle Tam Board\", 00:52:20) after the presiding voice said \"Barbara, there might be something you want to talk about.\" Her prepared comments say: \"The site's remoteness and environmentally sensitive nature regarding the Kensuko Reservoir and Cranberry Lake Preserve cannot be compromised.\" (00:54:02\u201300:54:12)",
+          "confidence": "high"
         }
       ]
     },
@@ -109597,6 +109683,174 @@
       ],
       "attributionCoverage": "good",
       "attributionNote": "Lines 1\u20131250 (00:00:12\u201301:29:16). This is an unverified machine (ASR) transcript with no speaker labels. It is not the official minutes. The presiding voice is Supervisor Joseph Rende, thanked as 'Supervisor Rendi' by the student and 'Supervisor Randy' by the finance director. He tells a resident who addressed him as 'Mr. Supervisor' that 'You can call me Joe'. He is credited at high confidence for the history-moment remarks (he passes the floor with 'I don't know if any other board members have any comments') and for the budget answers to Robert Parletta. Those follow 'I could have our finance officer answer it', and Mike Schiliro later refers to 'what the supervisor said earlier was budget to actual'. No council member is named or addressed in this range, and no roll call was taken, so no council member is credited. Left unattributed: the two members who thanked the student after the supervisor; the board voice on the Thanksgiving service rotation; the voice that gave examples of equipment cost growth (about 40% since 2019) and police overtime; the voice that answered the 'stadium project' question ('it's not a stadium project'); the voice that described the two roof replacements and the AC unit (it refers to 'a boss' in the third person, so it is not the finance director, and is probably the supervisor, but there is no direct cue); the voice that answered Betty San Chorico about the $200 email figure and the neglected town hall; the member who said 'I've requested it, but I did not get the support of the rest of the board' about the Budget and Finance Committee (just past this range, at 01:31:07, a voice says it did not ask this year for lack of support, and the supervisor's voice, 'I took office in January of 24', calls dropping the committee a collective board decision, so the requester is evidently not Rende); and the member who said 'when you were supervisor Mike, we had one person that was active from that committee'. Councilman Berra is mentioned only in a resident's citation of his earlier police-cost estimate ('Councilman Berra', 'Jose'). He is not credited with any statement here. Staff: Abbas Sura is identified from 'Mr. Basser'/'Abasura' and director of finance; later answers are his from context ('boss', 'Mr. Globe and I went over the map'). Town Clerk Allison Simon is identified from the supervisor's 'our town clerk, Allison'. 'Mike Shaliro' is former Supervisor Michael Schiliro speaking as a private resident ('when I served'; 'when you were supervisor Mike'); he is recorded under public comment, not as a member. ASR renderings resolved: 'Rendi/Randy' to Rende; 'Abasura/Basser/boss/Vos' to Abbas Sura; 'Byron Hills/Byron Hill Science School' to Byram Hills High School; 'Northway Plains/North Way Plains/North by Plains' to North White Plains; 'Armock/Armunk/Armanc/Armonque' to Armonk; 'Mount Mistry/Misery/Mizzori' to Mount Misery; 'Middle Patton' to Middle Patent; 'North Gwyneth's Road' to North Greenwich Road; 'NYXL' to Nixle; 'Whipper World Club' to Whippoorwill Club; 'Brynwood/Brinwood' to the Summit Club; 'Wampusbrook' to Wampus Brook; 'Route 28' to Route 128 (from context); 'Engel Berman' to Engel Burman; 'Citibang' to Citibank. Kept as rendered and not reconstructed: Mason Blum/Blom; Sharon Tomak; 'Thomas Ray's Mill'/'Wright's Mill'; 'Goliagia Miller House'; '74 Dunlap White'; 'Jose Wilton'; 'Steve Dempsey'; 'Edward Deard' (Frosty); Jacqueline Paley-No-Gattigan; 'Tarramack', 'Standwich'; Stephane Martinovich; Ed Lubb (also rendered 'Ed Loherman', 'Ed Lovenman', 'Mr. Loberman', 'Mr. Globe'); Neil Bauman/Baumann/Balmin; Robert Parletta; Bonnie Fine ('small wood place'); Betty San Chorico; Mike Ferreri; 'Hurgenheim Community Center'; 'Verizon Parking Lot'; Larry Ramese (just past this range). Lines 1240\u20132290 (01:28:30\u201302:40:12). This is an unverified machine (ASR) transcript with no speaker labels; it is not the minutes. The presiding voice is Supervisor Joseph Rende. He refers to taking office in January 2024, is addressed as 'Joe', and calls on members and staff. Barbara DiGiacinto: high. The supervisor gave her the floor ('Barbara.') and she addressed him as 'Joe'. Jose Berra: high. He was called on ('Jose, do you have anything') and his continuation hands off to 'Sunny'. Sonny Vataj: high. Berra handed him the floor ('Sunny is chomping at the bit here') and he refers to himself as 'Sunny'. His earlier 'I'm only here 10 months, 11 months' remark is credited by tenure. Saleem Hussain is not credited in this range: the fourth member to speak in the round after 'Let each board member make their comments' (from 02:12:46) has no name cue, and credit by elimination is not given. Left unattributed: the member at 01:28:48 who said the committee had been used only selectively 'when you were supervisor Mike'; the member at 01:31:07 who had not asked for budget and finance this year (her voice by content); the voice that said 'That's not the only reason' (01:33:35); the member who asked whether the override could be voted at the adoption meeting, and the legal voice that answered (probably the Town Attorney, not named here); the speaker of 'I pushed for the bond' and the paving back-and-forth with Berra; the speaker of 'I don't agree' (02:26:49), after the supervisor's committee remarks; and the mover and seconder of the adjournment. ASR renderings resolved: 'Mike Shaliro' and 'supervisor Mike' \u2192 former supervisor Michael Schiliro, now speaking as a resident; 'a boss', 'a bus' and 'Abasura' \u2192 Abbas Sura; 'Sal'/'Sally' \u2192 Sal Mesiti; 'Sunny' \u2192 Sonny Vataj; 'Kevin Hare' \u2192 Kevin Hay; 'Reagan' \u2192 Chief Reagan Huffnagle; 'Peters since retired' \u2192 former Chief Peter Simonson; 'NY class', 'night-class' and 'Nye class' \u2192 NY CLASS. Kept as rendered: 'Larry Ramese' / 'Larry Ruisi's' (one person); 'Peter Jack'; 'Chris Katarina, Alexandria'; 'Remarinic' (a Westchester municipality, probably Mamaroneck); 'only on the Diaz' (deputy or assistant town administrator). Lines 2280\u20133668 (02:39:57\u201303:57:44). This is an unverified machine (ASR) transcript with no speaker labels. It is not the official minutes. The presiding voice is Supervisor Joseph Rende: he runs the agenda, calls on 'Jose', is addressed as 'Joe', and is called 'Supervisor Reddy', 'supervisor ending', 'Council President', 'supervisor Rindy' and 'supervise your Andy' in roll calls. Individual votes come only from the clerk's five named roll calls. On hearing B (adjourn) all five are clear. On rooster receipt, only DiGiacinto, Vataj and Rende responses are audible. On the later three rooster roll calls, DiGiacinto's name is garbled ('Councilman, do you just end up?', 'Councilman, did you just say no?', 'Councilman, did you send to?'), so her ayes are credited by call order (medium). Jose Berra: high (called on as 'Jose'; roll-call explanations as 'Vera/Barra/Verra'; 'second by Jose'). His rooster question is credited at medium only through 'Please, Jose, don't tell me how to speak'. Sonny Vataj: high, from the supervisor's direct follow-up 'Sunny, I really would appreciate', which recaps his budget points, and from 'a question by Sonny' / 'Sonny, the receipt is ministerial' on roosters. Barbara DiGiacinto: high for the closing ('turn it over to Barbara') and medium for the food-scrap comments ('what Barbara's saying') and the Winkler neighbours point ('Barbara raises a good point'). Saleem Hussain: credited only through roll calls. Left unattributed: the member who saw 'I don't see any downside to waiting' on the override and later 'I'm good with waiting' (that voice refers to 'the point that Joe just made', which may mean Jose); the member who summarised that the decision rests with the sustainability committee and asked whose decision it is; the member worried about rats who wanted all surplus bins sold; the liaison to the library and Parks and Recreation boards (the library-liaison role matches Hussain in earlier 2026 recordings, but there is no name cue); and the member who proposed the 684 side of Lombardi and a 250-foot buffer. Movers and seconders are not credited except where named ('motion made by Barbara, second by Jose'). The sustainability committee representative addressed as 'Neil' is not a member. The supervisor's remark 'a decision made by Neil and by Jose' suggests Berra was involved in the bin sale but gives no stance. ASR renderings resolved: 'Reddy/Rindy/Andy/ending' \u2192 Rende; 'Vera/Barra/Verra' \u2192 Berra; 'Vittage/Vintaj/Bhattaj/Taj/Vivetaz/Sunny' \u2192 Vataj; 'Di Giacinto/Dejecinto' \u2192 DiGiacinto; 'attacks. Levy limit' \u2192 tax levy limit; 'Armon/Armunk' \u2192 Armonk; 'Northway Plains/North Side Plains' \u2192 North White Plains; 'Matt trainer/Treanor' \u2192 Matt Traynor. Kept as rendered: Betty Centuri, Bonnie Fayette, Neil, Pepito Construction, Armark Services, Kaku Arma Inc., Michael Farucci, John D. Benedict, David Simons, Jeff Scott, Catherine Rhodes, Duroza, Josephine, Antimino Giglio, Rosalynn Austerley, Ileana/Iliana/Eliana."
+    },
+    {
+      "date": "2026-12-02",
+      "meetingSummary": "A special Town Board meeting, about 80 minutes long (00:02:36 to 01:22:33), held as the public scoping session for the draft environmental impact statement (DEIS) on the proposed sports complex at 1700 Old Orchard Street, the former St. Christopher's / Jennie Clarkson campus (the STAC rezoning petition). The meeting was opened and the Pledge said. The supervisor asked for a moment of silence for State Senate Majority Leader Andrea Stewart-Cousins, who he said had died the past week, and spoke of a relationship going back about 40 years. He then read a prepared statement. On November 4 the board, as SEQRA lead agency, issued a positive declaration. Tonight's purpose is only to decide what the environmental study must cover; any decision on the rezoning comes later. The board and the applicant would listen and not respond. Written comments on the draft scope go to Town Clerk Allison Simon by January 2, 2027. A stenographer was recording comments, with a three-to-five-minute guideline per speaker. The clerk listed the new documents and they were received by voice vote. Applicant's counsel Corey Salomon (Zarin & Steinmetz, as rendered) and Ed O'Hara of CHA Sports then described three changes made since November 4. Field 1 seating goes from 2,000 to 1,800, with a matching 10% cut in traffic and parking. Building 1 over field 2 drops from 85 to 50 feet after a meeting with the fire department, and both field covers become tension-fabric structures. The support building shrinks, the fitness centre moves between fields 1 and 2, and the dorms join the main building, so the separate north building is eliminated. The supervisor counted 11 residents (10 in person, one online), all critical of the project or asking for wide study. Their topics were Kensico Reservoir and New York City's filtration-avoidance waiver, Cranberry Lake Preserve, stormwater and impervious surfaces, artificial turf versus grass, PFAS already found in local wells, the loss of 10\u201315 acres of trees, blasting, crowd and whistle noise, stadium lighting, Route 22 and Kensico Dam traffic, energy use and town services. Some asked for a reasonable-worst-case analysis of the new zoning district and alternatives with no stadium. Two asked the board to return or deny the petition now. Town Planner Adam Kaufman explained the steps after scoping, from the final scope through the DEIS, FEIS and findings. Councilwoman DiGiacinto read 13 detailed scoping requests into the record. Three other members also spoke (none identified by name). One asked for a fiscal breakout of taxes and costs by town, school and special districts, the effect on the town's rented IBM Park dome (about $400,000 a year), a spot-zoning analysis, a 500-foot map radius, wetland buffers, more specific traffic study days and event-time traffic, and NYC DEP purchase as an alternative. One said only that the board would hear the public and decide when the time is right. One said they did not yet support or oppose the proposal and defended the process as useful. The supervisor said the onus now lies on the applicant, and the session was closed by voice vote. The board's next regular meeting is December 9.",
+      "durationNote": "The audio file is about 82.7 minutes long (4,960 seconds). The transcript runs from 00:02:33 to 01:22:33; the meeting itself opens at 00:02:36. This was a special meeting (agenda: \"Special Town Board Meeting - Scoping Session\"). Three motions were taken, all by voice vote (\"Aye\"): to open the meeting, to receive documents 2\u20136 under the public scoping item, and to close the scoping session. No roll call was taken and no member was polled. The phrase \"I'll be 4-0-2\" after the document vote (00:13:35) could not be interpreted and is not treated as a tally. A stenographer kept the official record of comments.",
+      "cases": [
+        {
+          "id": "opening-moment-of-silence-dec-2-2026",
+          "name": "Opening, Pledge of Allegiance and Moment of Silence for Andrea Stewart-Cousins",
+          "address": "",
+          "applicationType": "procedural",
+          "applicant": "",
+          "status": "meeting opened by voice vote; moment of silence observed",
+          "summary": "The meeting was opened by voice vote and the Pledge was said. The supervisor said the past week had seen the loss of State Senate Majority Leader Andrea Stewart-Cousins, whom he had known for about 40 years through the Westchester County Board of Legislators and Yonkers business circles. He described her as the first woman majority leader in New York State history and said it was invaluable for a local official to be able to call someone in higher government. He asked for a moment of silence.",
+          "themes": [
+            "Intermunicipal & county/state"
+          ],
+          "overallSentiment": "positive",
+          "sentimentScore": 0.6,
+          "publicComment": "",
+          "memberPositions": [
+            {
+              "member": "Joseph Rende",
+              "stance": "paid tribute to Andrea Stewart-Cousins and asked for a moment of silence",
+              "score": 0.7,
+              "themes": [
+                "tribute"
+              ],
+              "evidence": "Presiding voice: \"My relationship with Andrea goes back probably some 40 years.\" (00:03:54) and \"I would just ask if you indulge me for a moment of silence\" (00:05:12).",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "stac-old-orchard-street-jennie-clarkson-2026",
+          "name": "Sports Training Academy & Community Facility (STAC) District, 1700 Old Orchard Street: DEIS Public Scoping Session",
+          "address": "1700 Old Orchard Street, North White Plains (former St. Christopher's / Jennie Clarkson campus)",
+          "applicationType": "zoning text and map amendment petition (new zoning district) / SEQRA DEIS public scoping session",
+          "applicant": "Project North Sports Complex (as read; letter of November 25, 2026 from \"Maria doctors and Steven Feldgeuss\", as rendered), represented by Corey Salomon of Zarin & Steinmetz (\"Zarinen Stuymans\", as rendered) and Ed O'Hara of CHA Sports",
+          "status": "public scoping session held and closed by voice vote; written comments on the draft scope accepted by the Town Clerk until January 2, 2027; documents 2\u20136 received by voice vote",
+          "summary": "The supervisor read a statement that the November 4 positive declaration had identified potentially significant impacts needing a DEIS, that tonight only decides the study's scope, and that the rezoning decision comes after the DEIS, FEIS and findings. The clerk listed what was received: the applicant's November 25 letter, a Conservation Board memo of November 4, a further County Planning Board letter, the draft scoping document dated December 1, a December 2 NYC DEP response, and resident emails. Earlier agency letters (County Planning Board, NYS DEC, NYC DEP and the Attorney General's Environmental Protection Bureau) were already on file. The applicant described three changes: field 1 seating cut from 2,000 to 1,800 (with a 10% cut in traffic and parking); building 1 over field 2 lowered from 85 to 50 feet after a fire department meeting, with tension-fabric field covers; and a smaller support building, with the fitness centre between fields 1 and 2 and the dorms attached, eliminating the north building. Eleven residents then spoke (see publicComment). Their main asks were to study effects on Kensico Reservoir and the filtration-avoidance waiver, on Cranberry Lake Preserve, and from stormwater, turf, PFAS, tree loss, blasting, noise, lighting, traffic, energy and town services. They also wanted a reasonable-worst-case analysis of the proposed zoning district and alternatives without a stadium; two asked the board to return or deny the petition. Asked whether the applicant writes the EIS, Town Planner Adam Kaufman explained that comments will be folded into the final scope, which the board adopts. The applicant prepares the DEIS, but staff and town consultants check that it answers the scope. Public and agency comments are then answered in an FEIS before the board makes findings and decides. He said each agency makes its own findings and outside permits would still be needed. Councilwoman DiGiacinto read 13 scoping requests into the record. They cover impacts on Kensico and Cranberry Lake; stormwater, turf, wetlands and buffers; construction impacts and a pre-blast survey of nearby homes; the Watershed Inspector General's discharge concern; remediation of the illegal fill left by the previous owner; and Route 22, Old Orchard Street and Kensico Dam Plaza traffic during events. They also cover the water supply the site would need and the new water district it would require; Sewer District 4 capacity; police and fire equipment and staffing; parking for events, staff and deliveries; a smaller-footprint alternative; and community character in North White Plains. A second member (not identified) asked the scope to compare property taxes paid to the town, schools and special districts against the costs the project would bring. That member also asked for assurance the operator stays taxable, the effect on the town-owned IBM Park dome (about $400,000 a year in rent), the timing and transport for a proposed pre-K partnership, conservation easements on undeveloped land and pricing information. Further asks were a spot-zoning analysis, a 500-foot rather than 250-foot radius on maps, Armonk added to the surrounding uses, wetland buffers (100 feet in town) as well as wetlands, more specific traffic days and event-time traffic, actual summer counts rather than seasonal adjustments, volunteer firefighter sufficiency and NYC DEP purchase as an alternative. A third member said they would resubmit the same five comments made earlier and that the board 'will make the appropriate decision if and when the time is right'. A fourth said they do not yet support the proposal and have nothing negative to say about it either, that any approval must show benefits significantly outweighing negatives, and that the review is not wasted even if the answer is no. That member also mentioned Route 22 safety and walkability as needs the process could surface. The supervisor said the onus is now on the applicant, with 'a long road ahead', and the session was closed by voice vote.",
+          "themes": [
+            "Budget, taxes & finance",
+            "Environment & conservation",
+            "Land use, zoning & special permits",
+            "Open government & procedure",
+            "Public safety & police",
+            "Roads, highway & sidewalks",
+            "Water & sewer districts"
+          ],
+          "overallSentiment": "negative",
+          "sentimentScore": -0.5,
+          "publicComment": "Eleven residents spoke (the supervisor's count: 10 in person, one online), all critical or asking for broad study. Carolyn Cooper (North White Plains) cited water pollution from impervious surfaces affecting Kensico Reservoir and Cranberry Lake Preserve, air pollution from about 760 cars, and crowd noise. Carolyn Hoffman (5 Rockledge Road, North White Plains) asked to study Cranberry Lake with the County Parks Department; Kensico with NYC DEP and the Watershed Inspector General; steep slopes, blasting and bedrock; turf versus grass; 150 parking spaces for a training-only facility; a stadium of at most 1,000 seats or none; Route 22 and Kensico Dam traffic; energy; and town services. Ed Loberman (42 Nethermont Avenue, North White Plains) asked for a reasonable-worst-case development scenario under the proposed district's text, including alternative uses if the facility fails or changes hands, and a comprehensive-plan consistency review of replacing R-2A two-acre residential zoning. John Juncker (North White Plains, about 70 years) asked how far crowd and whistle noise would carry, recalling hearing a closed pool from more than a mile away. Susan Scheimer (Armonk, online) welcomed the concessions but stressed the agencies' warnings on the water supply and a 'moral obligation'. Nancy (surname unclear; North White Plains) feared reservoir pollution and noise. Nora Cairns Manueli (as rendered; North White Plains) asked to study light pollution, including its effect on wildlife, and the removal of 10\u201315 acres of trees. Brandon Sumpman (as rendered; Armonk) opposed sacrificing habitat and keystone trees. Nico Moreno (9 William Street, West Harrison) strongly opposed the project. He cited Kensico's role as the terminal reservoir, the 2027 filtration-avoidance determination, the city's purchase of 48 acres to block development, and PFAS contamination in local wells including his own. He asked for full PFAS soil and groundwater sampling and asked the board to return the proposal now, naming the supervisor, 'Sunny' and 'Salim' as keeping it alive. Greg Capra (as rendered) called clearing 10 acres irresponsible. Doug (surname unclear; address rendered '13-barre mill road'; 43\u201344 years in town) asked the board to deny the request. After the session, Carolyn Hoffman and Nora Manueli asked process questions, and Marilyn Marlow (as rendered) asked whether state permits are also needed.",
+          "memberPositions": [
+            {
+              "member": "Joseph Rende",
+              "stance": "neutral on the merits; framed the session as scope-only, ran the comment period and said the onus is on the applicant",
+              "score": 0.0,
+              "themes": [
+                "SEQRA scoping",
+                "process"
+              ],
+              "evidence": "Addressed by applicant's counsel as \"Mr. Supervisor\" (00:13:43). Presiding voice: \"Any decision on the proposed rezoning comes later in the process.\" (00:06:53) and, closing, \"So this is a long road ahead, I think, for the applicant.\" (01:21:27).",
+              "confidence": "high"
+            },
+            {
+              "member": "Barbara DiGiacinto",
+              "stance": "pressed for an exhaustive scope; said the site's sensitivity 'cannot be compromised'",
+              "score": -0.5,
+              "themes": [
+                "Kensico Reservoir",
+                "wetlands",
+                "water and sewer districts",
+                "emergency services",
+                "traffic"
+              ],
+              "evidence": "Introduced herself for the record (\"I've prepared comments of Barbara DeGicino, North Castle Tam Board\", 00:52:20) after the presiding voice said \"Barbara, there might be something you want to talk about.\" Her prepared comments say: \"The site's remoteness and environmentally sensitive nature regarding the Kensuko Reservoir and Cranberry Lake Preserve cannot be compromised.\" (00:54:02\u201300:54:12)",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "themes": [
+        {
+          "theme": "Land use, zoning & special permits",
+          "salience": 1.0,
+          "sentiment": -0.45,
+          "note": "The whole meeting was the DEIS public scoping session for the STAC rezoning of 1700 Old Orchard Street from R-2A residential. The applicant cut seating to 1,800, lowered building 1 to 50 feet and shrank the support building. Residents asked for a reasonable-worst-case analysis of the new district and for stadium-free alternatives. A member asked the scope to address spot zoning."
+        },
+        {
+          "theme": "Environment & conservation",
+          "salience": 0.9,
+          "sentiment": -0.6,
+          "note": "Kensico Reservoir and the 2027 filtration-avoidance determination, Cranberry Lake Preserve, stormwater, turf versus grass, PFAS, 10\u201315 acres of tree loss, blasting, light and noise, wetlands and 100-foot buffers, and the illegal fill left by the previous owner."
+        },
+        {
+          "theme": "Roads, highway & sidewalks",
+          "salience": 0.45,
+          "sentiment": -0.4,
+          "note": "Traffic on Route 22, Old Orchard Street and Reservoir Road, the Kensico Dam bottleneck and coinciding Kensico Dam Plaza events; members asked for more specific study days and event-time analysis. One member raised Route 22 safety and walkability as town needs."
+        },
+        {
+          "theme": "Water & sewer districts",
+          "salience": 0.4,
+          "sentiment": -0.3,
+          "note": "Councilwoman DiGiacinto asked the scope to cover the new water district the site would need and the capacity of Sewer District 4, with DEC and county roles. Another member asked for special-district tax and cost breakouts."
+        },
+        {
+          "theme": "Open government & procedure",
+          "salience": 0.35,
+          "sentiment": 0.1,
+          "note": "The SEQRA steps after scoping explained by the supervisor and the Town Planner; written comments until January 2, 2027; a stenographer keeping the record; and a member's request for a table of contents and bookmarked Word version of the documents."
+        },
+        {
+          "theme": "Public safety & police",
+          "salience": 0.3,
+          "sentiment": -0.2,
+          "note": "Police and the three volunteer fire departments: equipment, staffing, firehouse space, aerial reach for a 50-foot building and volunteer numbers."
+        },
+        {
+          "theme": "Budget, taxes & finance",
+          "salience": 0.3,
+          "sentiment": -0.1,
+          "note": "A member asked the scope to compare property taxes paid to the town, schools and special districts with the costs the project would bring; to examine the effect on the town's roughly $400,000-a-year IBM Park dome rent; and to show whether the operator stays taxable."
+        },
+        {
+          "theme": "Intermunicipal & county/state",
+          "salience": 0.25,
+          "sentiment": 0.0,
+          "note": "Letters from the County Planning Board, NYS DEC, NYC DEP and the Attorney General's Environmental Protection Bureau; state permits still needed; a tribute to Andrea Stewart-Cousins."
+        }
+      ],
+      "staffInput": [
+        {
+          "person": "Allison Simon",
+          "role": "Town Clerk",
+          "summary": "Called on as \"Allison\". She listed the documents already received with the November 18 agenda and those to be received at this meeting: the applicant's November 25 letter, a Conservation Board memo, a County Planning Board letter, the December 1 draft scoping document, a December 2 NYC DEP response and resident emails. The supervisor named her as the recipient of written scoping comments until January 2, 2027.",
+          "cases": [
+            "stac-old-orchard-street-jennie-clarkson-2026"
+          ]
+        },
+        {
+          "person": "Adam Kaufman",
+          "role": "Town Planner / Director of Planning",
+          "summary": "Called on by name (\"Adam Kaufman or a town planner\", \"Adam, what can you ask?\"). He explained that comments will be reviewed and either incorporated into the scope or answered. The board then adopts a final scope that becomes the applicant's blueprint. The applicant prepares the DEIS, which staff and town consultants check against the scope. Comments on the DEIS are answered in an FEIS, and the board then makes findings and decides. Asked about outside approvals, the reply was that each agency makes its own findings and outside permits would be needed.",
+          "cases": [
+            "stac-old-orchard-street-jennie-clarkson-2026"
+          ]
+        },
+        {
+          "person": "Corey Salomon",
+          "role": "Applicant's attorney (Zarin & Steinmetz)",
+          "summary": "Introduced himself for the applicant (\"Corey Salomon from Zarinen Stuymans\", as rendered), said the plans had been significantly revised since November 4, and handed over to Ed O'Hara. The applicant made no closing remarks.",
+          "cases": [
+            "stac-old-orchard-street-jennie-clarkson-2026"
+          ]
+        },
+        {
+          "person": "Ed O'Hara",
+          "role": "Applicant's designer (CHA Sports)",
+          "summary": "Described the three changes: field 1 seating from 2,000 to 1,800 with a 10% cut in traffic and parking; building 1 lowered from 85 to 50 feet after a fire department meeting, with tension-fabric field covers; and a smaller support building that eliminates the north building.",
+          "cases": [
+            "stac-old-orchard-street-jennie-clarkson-2026"
+          ]
+        }
+      ],
+      "attributionCoverage": "partial",
+      "attributionNote": "This is an unverified machine (ASR) transcript with no speaker labels. It is not the official minutes; a stenographer kept the official record of the comments. The presiding voice is Supervisor Joseph Rende: he runs the meeting, is addressed as \"Mr. Supervisor\" by the applicant's counsel, and calls on the clerk and the planner. Barbara DiGiacinto is credited at high confidence: she identifies herself for the record (\"Barbara DeGicino, North Castle Tam Board\") right after the supervisor says \"Barbara, there might be something you want to talk about.\" Three other members spoke and are left unattributed because no name cue was spoken. These are the member with the fiscal, spot-zoning, map-radius, wetland-buffer, traffic and DEP-alternative comments (01:00:00\u201301:13:36), who referred to \"something Barbara said\"; the member who said they would resubmit the same five comments (01:13:53); and the member who said they do not yet support or oppose the proposal (01:14:48). No one is credited by elimination. A resident's statement naming 'Joe Renee, Sunny, and Salim' as supporters is recorded under public comment only and is not used to attribute positions. All three motions were voice votes, so no individual votes, movers or seconders are credited. ASR renderings resolved: \"Zarinen Stuymans\" = Zarin & Steinmetz; \"Secra\"/\"CEQRA\" = SEQR/SEQRA; \"Kensiko/Kensuko/Kensigal/Kentsgo/Kinsigal/Kancicote\" = Kensico; \"Armunk/Armock\" = Armonk; \"Northway Plains/North by Plains\" = North White Plains; \"aseiman\" = the clerk's email address as read. Kept as rendered: \"Maria doctors and Steven Feldgeuss\" (the applicant letter's signatories), \"Nora, Cairns, Manueli\", \"Brandon Sumpman\", \"Greg Capra\", \"Marilyn Marlow\" and \"13-barre mill road\"."
     }
   ]
 }
