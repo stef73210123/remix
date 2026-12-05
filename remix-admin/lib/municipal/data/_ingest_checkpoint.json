@@ -1,6 +1,6 @@
 {
-  "last_consumed_sweep_id": "2026-11-28",
-  "last_consumed_completed_at": "2026-11-28T09:04:52-05:00",
+  "last_consumed_sweep_id": "2026-12-05",
+  "last_consumed_completed_at": "2026-12-05T09:11:40-05:00",
   "processed_files": {
     "13YlajNSzh1gCZd2sEJpjrpTto4Vu44BD": "2026-10-11T18:01:35.363Z",
     "12Wq27JKB9dx8DlIIFDGAma6m1TagOodk": "2026-10-11T18:01:37.873Z",
@@ -14,11 +14,13 @@
     "1UIKLQFY_vnodjxi0LqBnkiu28fG0phvx": "2026-11-07T14:17:20.304Z",
     "1aDGhTIt_JJURenbbqPmHc2GCnYLWhx97": "2026-11-14T14:04:43.958Z",
     "1ewEF1t0q_Rqo3PrgGW5s4FSygPQ_PPOU": "2026-11-21T14:14:33.383Z",
-    "11HnMpVMiENE6LjT3cz6MPwRgQB2kWVge": "2026-11-28T14:04:37.181Z"
+    "11HnMpVMiENE6LjT3cz6MPwRgQB2kWVge": "2026-11-28T14:04:37.181Z",
+    "13xhQmM6fg4bGNXMXjl7eV9djHP0h1Aoo": "2026-12-05T14:11:13.263Z",
+    "1B5imynO0CYJljI9IZG5hEnwj4jVmiZQn": "2026-12-05T14:11:15.165Z"
   },
   "pre_checkpoint_baseline": {
     "covered_through_modified_time": "2026-08-18T12:00:00Z",
     "note": "First run (sweep 2026-10-10). Every Drive full-meeting transcript modified at or before this time was ingested before the checkpoint existed (PRs #200/#204) and is already in remix-admin/lib/municipal/data/<board>/transcripts/. Treat those as processed unless their modifiedTime is later than this value. 1p8_2uUx (PB 2026-09-14) was ingested in #209 and is byte-identical to the Drive copy. Skipped and not recorded: 18MAvMl1 (Board of Ethics 2026-08-13; no manifest row and not a pipeline board)."
   },
-  "last_pr": "https://github.com/stef73210123/remix/pull/223"
+  "last_pr": "https://github.com/stef73210123/remix/pull/228"
 }
